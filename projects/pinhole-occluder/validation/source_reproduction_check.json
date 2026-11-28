@@ -1,0 +1,15 @@
+{
+  "release_tag": "pinhole-v0.1.0",
+  "checked_date": "2026-11-28",
+  "scope": "Regeneration of the included digital source; not independent replication or physical measurement.",
+  "python_version": "3.12.14",
+  "numpy_version": "2.3.5",
+  "pillow_version": "13.0.0",
+  "single_stl_byte_identical": true,
+  "neutral_3mf_entries_byte_identical": true,
+  "geometry_report_values_identical": true,
+  "source_sha256": "0fd0ac43c292322dfa675a1955aa98b27f759a8fa9f5ba171faeda1f2ded10d4",
+  "single_stl_sha256": "2f10d7f66dfbe1989f0453b79d517e555bc5fdc0732b1088e2515a93751d88d0",
+  "neutral_3mf_sha256": "b0658a4725180d4cc548dbdbdebb21c0909507e807251c1f0797186b7f7adebe",
+  "passed": true
+}

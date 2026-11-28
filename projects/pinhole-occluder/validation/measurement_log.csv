@@ -1,0 +1,11 @@
+specimen_id,design_version,print_batch_id,measured_date,printer,nozzle_mm,material_brand_type,material_colour,material_batch,slicer_version,profile_changes,aperture_x_mm,aperture_y_mm,outside_diameter_x_mm,outside_diameter_y_mm,rim_thickness_mm,membrane_thickness_mm,measurement_instrument,instrument_resolution_mm,measurement_method,measurement_uncertainty_mm,trial_frame_make_model,fit_observation,light_source_and_method,light_leak_observation,edge_surface_observation,disposition,notes
+PH-001,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-002,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-003,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-004,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-005,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-006,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-007,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-008,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-009,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,
+PH-010,,,,,,,,,,,,,,,,,,,,,,,,,,not_measured,

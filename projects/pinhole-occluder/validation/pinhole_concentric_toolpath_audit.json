@@ -1,0 +1,35 @@
+{
+  "scope": "Idealized geometric path clearance; physical FDM dimensions require measurement.",
+  "gcode": "Pinhole_10x_Black_U1_008_Concentric.gcode",
+  "objects": 10,
+  "moving_extrusion_tools_zero_based": [
+    3
+  ],
+  "layer_count": 29,
+  "lowest_layer_mm": 0.16,
+  "highest_layer_mm": 2.4,
+  "aperture_minimum_path_clearance_diameter_mm": [
+    1.22599,
+    1.2256,
+    1.22563,
+    1.22555,
+    1.22555,
+    1.22556,
+    1.22555,
+    1.22556,
+    1.22555,
+    1.22556
+  ],
+  "extruding_segments": 570085,
+  "features": [
+    "Bottom surface",
+    "Gap infill",
+    "Inner wall",
+    "Internal solid infill",
+    "Outer wall",
+    "Top surface"
+  ],
+  "pass": true,
+  "gcode_sha256": "83cd7ec43263aff077be7c1b8da33761849612bf089bc1f635ef9fb7c64f931e",
+  "note": "Historical audit of the original U1 machine file, identified by its SHA-256. That machine-specific G-code is not included in this public release; this audit does not verify new slices or printed parts."
+}

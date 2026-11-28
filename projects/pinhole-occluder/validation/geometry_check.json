@@ -1,0 +1,71 @@
+{
+  "units": "mm",
+  "diameter_nominal": 37.9,
+  "aperture_nominal": 1.25,
+  "membrane": 0.96,
+  "rim_thickness": 2.4,
+  "handle_width": 9,
+  "overall_length": 49.9,
+  "vertices": 15840,
+  "triangles": 31680,
+  "watertight": true,
+  "oriented": true,
+  "connected_components": 1,
+  "euler_characteristic": 0,
+  "volume_mm3": 1676.1185676861944,
+  "approximate_PLA_mass_10x_g": 20.78387023930881,
+  "quantity": 10,
+  "layout_offsets": [
+    [
+      100,
+      47,
+      0
+    ],
+    [
+      158,
+      47,
+      0
+    ],
+    [
+      100,
+      91,
+      0
+    ],
+    [
+      158,
+      91,
+      0
+    ],
+    [
+      100,
+      135,
+      0
+    ],
+    [
+      158,
+      135,
+      0
+    ],
+    [
+      100,
+      179,
+      0
+    ],
+    [
+      158,
+      179,
+      0
+    ],
+    [
+      100,
+      223,
+      0
+    ],
+    [
+      158,
+      223,
+      0
+    ]
+  ],
+  "physical_dimensions_verified": false
+}
