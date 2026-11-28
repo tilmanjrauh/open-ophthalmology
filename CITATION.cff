@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the exact source release used, including its repository URL and version."
+title: "Open Ophthalmology: trial-frame pinhole occluder"
+type: dataset
+authors:
+  - family-names: "Rauh"
+    given-names: "Tilman Julian"
+version: "0.1.0"
+date-released: "2026-11-28"
+repository-code: "https://github.com/tilmanjrauh/open-ophthalmology"
+url: "https://github.com/tilmanjrauh/open-ophthalmology/tree/pinhole-v0.1.0"
+license:
+  - CERN-OHL-S-2.0
+  - CC-BY-SA-4.0
+abstract: "Editable design and prototype manufacturing documentation for a 37.9 mm trial-frame pinhole occluder with a nominal 1.25 mm aperture. Physical measurements, clinical validation and regulatory conformity are not established by this release."
+keywords:
+  - ophthalmology
+  - open hardware
+  - additive manufacturing
+  - pinhole occluder

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+generated/
+private/
+*.gcode
+*.gcode.3mf
