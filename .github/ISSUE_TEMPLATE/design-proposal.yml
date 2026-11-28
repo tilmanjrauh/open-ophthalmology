@@ -1,0 +1,35 @@
+name: Design or software proposal
+description: Propose a new project or an improvement to an existing one.
+title: "[Proposal] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem and intended use
+      description: Who needs this, what task should it support, and in what setting?
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Proposed approach
+      description: Describe the change, editable source format, required parts or software dependencies, and expected practical benefit.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How could we check it?
+      description: Suggest reproducible checks and comparison methods. Distinguish existing evidence from planned work.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Related designs and rights
+      description: Link existing projects and state the origin and licence of material you would reuse.
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Constraints and possible failure modes
+      description: Include compatibility, durability, cleaning, measurement or data-handling concerns relevant to this proposal.

@@ -1,0 +1,46 @@
+name: Print or build report
+description: Record a reproduction, measurements or a failed build.
+title: "[Build report] "
+body:
+  - type: input
+    id: project_version
+    attributes:
+      label: Project and version
+      description: Include the release, commit or exact file version used.
+    validations:
+      required: true
+  - type: textarea
+    id: equipment
+    attributes:
+      label: Printer, material and settings
+      description: Printer, nozzle, slicer version, filament type/colour, layer height, orientation and changes from the supplied profile.
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Build outcome
+      options:
+        - Printed; measurements pending
+        - Printed; measurements attached
+        - Failed or rejected part
+        - Other reproducibility problem
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Measurements and method
+      description: Attach the log or report individual values, units, instrument resolution and method. Mark estimates and missing measurements explicitly.
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Observations and photographs
+      description: Fit, aperture, light leakage, edges, defects and proposed improvements. Do not include patient or personal information.
+  - type: textarea
+    id: time_cost
+    attributes:
+      label: Time and material, if recorded
+      description: Separate actual observations from slicer estimates; state cost assumptions.
