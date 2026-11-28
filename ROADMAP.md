@@ -1,24 +1,22 @@
 # Roadmap
 
-## Make the pinhole reproducible
+Open Ophthalmology develops tools for eye care that other people can make, inspect and improve. The [release list](https://github.com/tilmanjrauh/open-ophthalmology/releases) identifies what is available to build today.
 
-The immediate goal is an independently reproducible physical prototype. Measure the initial parts, document failures, compare the actual aperture and outside dimensions with their nominal values, and record fit and opacity using repeatable methods. Define acceptance criteria before judging a build. Repeat the build on another printer and retain the exact settings with its results.
+## Directions for new projects
 
-Clinical performance is a separate stage. Before making patient-care or equivalence claims, establish the appropriate evaluation and regulatory route for the intended use, including cleaning/disinfection and durability where relevant.
-
-## Keep the collection maintainable
-
-Publish editable source and neutral geometry together with versioned documentation. Link model-database mirrors to the corresponding source release and preserve licence notices. Archive stable releases when a persistent research citation is useful. No archive DOI is claimed until one is actually issued.
-
-Project pages belong within Tilman Julian Rauh's existing personal website. The repository remains usable independently, so other people can clone it, build locally and submit improvements.
-
-## Candidate projects
-
-| Candidate | Next useful step |
+| Area | Questions a first contribution could answer |
 | --- | --- |
-| Training fixtures and simple clinic accessories | Identify a specific task, then document a reproducible design and checks. |
-| Printed Hertel-style exophthalmometer | Develop and evaluate the separate prototype, including optical alignment, dimensions and a planned comparison with a reference instrument. No performance claim is made here. |
-| EyeRef or related software | Review ownership, dependencies, data handling and licence compatibility before deciding which components to release. |
-| Repair parts and adaptable holders | Document compatibility, loading, failure modes and design provenance. |
+| Examination instruments | Can a locally built instrument produce repeatable readings? For the proposed Hertel-style exophthalmometer, how do alignment and readings compare with a reference instrument? |
+| Teaching models and fixtures | Which examination skill is difficult to practise? Could a reusable model let a learner repeat the task and check their result? |
+| Repair parts and adaptable mounts | Which small part keeps an otherwise serviceable tool out of use? What dimensions, loads and interfaces would a replacement need to match? |
+| Software for vision care and research | Which repeated calculation, teaching task or analysis could someone reproduce with an open tool? A proposal can start with sample inputs and expected outputs. EyeRef is one possible direction, subject to a review of ownership and dependencies. |
 
-These are directions for future work, not included or validated products. Add projects when there is capacity to maintain their instructions and respond to problems.
+## Next steps for released hardware
+
+For the trial-frame accessories, independent builds can answer practical questions. Do the slits and pinholes stay open at their intended dimensions? Do the opaque regions block light? Do the inserts fit different frames, and do the empty carriers retain a measured test blank? Record the design version, material, print settings and measurement method alongside each result.
+
+## From proposal to release
+
+Describe the intended user and task. Share editable source, build or installation instructions and enough detail for a second person to repeat a check. Record observed failures and the conditions under which the tool was tested. Projects intended for patient care also need evidence appropriate to their intended use.
+
+[Propose a project or report a build](https://github.com/tilmanjrauh/open-ophthalmology/issues/new/choose)

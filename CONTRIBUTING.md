@@ -1,27 +1,23 @@
-# Contributing
+# Contributing to Open Ophthalmology
 
-Independent builds, failed-print reports, measurements, simpler designs, clearer instructions and useful software are welcome. A report of a poorly fitting part or a partly closed aperture helps improve the project just as much as a successful build.
+Clinicians, optometrists, educators, engineers and people building or repairing their own equipment are welcome to contribute. You can start with a practical problem, a reproducible observation, an improvement to the instructions, a hardware design or a software tool.
 
-## Report a build
+## Propose a project
 
-Use the print-report issue template and attach the completed measurement log when possible. Include the source version, printer and nozzle, slicer version, material, profile changes and orientation. Report measured values with units, method and instrument resolution. Distinguish actual results from slicer estimates.
+Describe who would use the tool, what they are trying to do and what makes the task difficult now. Include relevant constraints such as cost, local materials, available equipment or the need to work offline. For a change to an existing project, identify the version and the behaviour you want to improve. [Open a design or software proposal](https://github.com/tilmanjrauh/open-ophthalmology/issues/new/choose)
 
-Photographs should show the relevant geometry or defect without patient information or unnecessary personal details. Identify which specimen each measurement concerns. Keep original records; mark corrections with the reason rather than replacing them silently.
+## Share a build or repair
 
-## Propose a design change
+Identify the project, release tag, specimen and equipment used. Include the materials, settings or assembly steps that could affect the result. For measurements, give the units, method and instrument resolution. For print reports, include the printer, nozzle, slicer version and orientation. Attach the project’s measurement log when available. Report failures along with successful builds. [File a build report](https://github.com/tilmanjrauh/open-ophthalmology/issues/new/choose)
 
-1. Describe the problem, intended use and proposed improvement in a design-proposal issue.
-2. Work on a branch or copy, preserving the editable source and its version.
-3. Include updated neutral exports and a short explanation of the changed parameters.
-4. Repeat the checks affected by the change and attach results for that exact geometry and process.
-5. Submit a pull request with before/after evidence and remaining limitations.
+## Contribute software
 
-Changes to diagnostic claims or patient-facing use need explicit review of the intended use and supporting evidence. A successful print does not by itself establish clinical performance, and a “research only” label does not substitute for that assessment.
+Explain what the program does, how to run it and which dependencies it needs. Supply a small example with synthetic or openly licensed data and the expected output. For a bug report, include the version, a minimal input, the actual result and the result you expected.
 
-## Rights, dependencies and attribution
+## Submit a change
 
-Submit only material you have the right to share. Contributions to existing files are made under the applicable licence in [LICENSE.md](LICENSE.md). Record the author, source version and provenance of borrowed material, and preserve its notices. Do not include third-party code, CAD or profiles with incompatible or unknown redistribution terms.
+Work from the editable source. In a pull request, explain the change, include updated outputs where relevant, and describe the checks you repeated. Keep physical measurements, calculated results and clinical evidence clearly identified. Document outstanding questions about intended use, cleaning, durability or performance where they affect the project.
 
-The Python pinhole generator is hardware design source under CERN-OHL-S-2.0. For a new standalone software project, propose an explicit software licence and dependency notices as part of the contribution. No existing EyeRef software is released by this repository.
+## Rights and attribution
 
-Prefer accessible formats and tools that can run without paid accounts. Include dependency information and a minimal reproducible example. Keep credentials, printer connection details and patient data out of submitted files. AI-assisted work is welcome when its origin is described and its design and evidence receive the same review as other contributions.
+Record authorship, dependencies and the origin of contributed material. Existing files retain their applicable licences. The current hardware generators are part of the editable hardware design. A new standalone software project should specify its software licence and dependency notices. Keep patient information, credentials and printer connection details out of files, images and examples. For AI-assisted contributions, describe the assistance and how the result was checked. [Licence details](LICENSE.md)

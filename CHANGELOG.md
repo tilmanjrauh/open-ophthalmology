@@ -1,11 +1,10 @@
-# Changelog
+# Release history
 
-## 0.1.0 — 28 November 2026
+Each project has its own version numbers. Use its full tag when reporting a build or citing a design.
 
-- Released original parametric pinhole design source, a single-part STL and neutral ten-part 3MF geometry.
-- Documented manufacturing settings, nominal dimensions, provenance, digital checks and known limitations.
-- Added contribution forms and a blank ten-specimen measurement log.
-- Applied CERN-OHL-S-2.0 to original hardware source and geometry, and CC-BY-SA-4.0 to original documentation and illustrations.
-- Excluded OEM-derived slicer projects and machine G-code from the public release.
-- Added a portable output-directory option to the generator; the nominal geometry is unchanged from the initial manufacturing design.
-- No physical measurements, print-completion claim, clinical validation, DOI or regulatory conformity is asserted by this release.
+| Released | Project and version | Contents |
+| --- | --- | --- |
+| 28 November 2026 | [Trial-frame accessory collection v0.1.0](https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/trial-frame-accessories-v0.1.0) | Twenty inserts and three two-piece lens carriers, with editable generators, printable models, an illustrated guide and digital checks. |
+| 28 November 2026 | [Pinhole occluder v0.1.0](https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/pinhole-v0.1.0) | First release of the parametric 1.25 mm insert. Includes a single-part STL, ten-part 3MF, print settings, geometry checks and a measurement log. |
+
+The first release also introduced the contribution forms and the hardware and documentation licences. Each tagged release retains its original notes and files.

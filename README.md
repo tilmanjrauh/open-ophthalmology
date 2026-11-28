@@ -1,44 +1,28 @@
 # Open Ophthalmology
 
-Editable designs and practical evidence for affordable, repairable ophthalmic tools.
+Open Ophthalmology is an open-source initiative for the tools people use to examine eyes, teach vision care and study how sight works. The aim is to make those tools more affordable and to give the people who use them the freedom to build, repair and adapt them locally.
 
-Maintained by **Tilman J Rauh** as part of [tilmanjrauh.com](https://tilmanjrauh.com). The aim is to make useful hardware and, in future, software easier to inspect, reproduce, adapt and maintain locally. The canonical source repository is [tilmanjrauh/open-ophthalmology](https://github.com/tilmanjrauh/open-ophthalmology); the first pinhole release is identified by tag `pinhole-v0.1.0`.
+The collection welcomes instrument designs, repair parts, teaching models and software. For hardware, that means sharing editable designs, dimensions and build instructions. For software, it means sharing source code, examples and a way to check the results.
 
-## Trial-frame accessory collection
+## Available to build
 
-Twenty printable masks and three two-piece carriers use the same 37.9 mm rim and rounded grip as the original pinhole. The collection includes a solid occluder, five slit sizes, single and multiple pinholes, a centering cross, a square grid, field masks and carriers for loose 21, 22 and 25 mm round optics.
+The first releases are accessories for a 38 mm trial frame. Each project page links to the source, printable files and checks for that design.
 
-[Browse the designs and illustrated guide](projects/trial-frame-accessories/) · [Download the prototype collection](https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/trial-frame-accessories-v0.1.0)
-
-## First project: trial-frame pinhole occluder
-
-A printable disc with a rounded grip, a **37.9 mm outside diameter** and a **nominal 1.25 mm aperture**. It is intended for the 38 mm trial-lens format.
-
-![Dimensioned pinhole design](projects/pinhole-occluder/docs/Pinhole_preview.png)
-
-[Read the build documentation](projects/pinhole-occluder/README.md) · [Download the single-part STL](projects/pinhole-occluder/models/Pinhole_38mm_1p25mm.stl) · [View the editable source](projects/pinhole-occluder/source/make_pinhole.py)
-
-| Evidence | Current status |
+| Project | What you can build |
 | --- | --- |
-| Editable design and neutral model exports | Included |
-| Digital geometry and original calculated toolpaths | Checked; scope and results included |
-| Measurements of printed parts | Not reported |
-| Independent reproduction | Not reported |
-| Clinical evaluation and regulatory conformity | Not established by this release |
+| [Trial-frame accessory collection](projects/trial-frame-accessories/) | 20 inserts, including slits, grids and field masks, plus three sizes of carrier for loose round lenses. [Illustrated file guide](https://github.com/tilmanjrauh/open-ophthalmology/releases/download/trial-frame-accessories-v0.1.0/occluder-file-guide.pdf) |
+| [Single pinhole insert](projects/pinhole-occluder/) | A 1.25 mm aperture insert with a parametric design and a ten-part print layout. |
 
-A ten-part print job was initiated on 26 November 2026. This repository does not report its completion or imply physical verification. The first useful contribution is a documented build with actual measurements, including failures.
+[Browse all releases](https://github.com/tilmanjrauh/open-ophthalmology/releases) · [Explore the roadmap](ROADMAP.md)
 
-## Build, inspect, improve
+## Contribute
 
-1. Read the [project page](projects/pinhole-occluder/README.md) and [print settings](projects/pinhole-occluder/PRINT_SETTINGS.md).
-2. Slice the neutral geometry for your own printer, material and build plate.
-3. Record each specimen in the [measurement log](projects/pinhole-occluder/validation/measurement_log.csv).
-4. Share a build report or proposed change using this repository's issue templates.
+If a tool is hard to obtain, costly to replace or difficult to repair, describe the task it needs to perform and the constraints you face. A sketch, a measurement or an example of where an existing tool falls short is enough to start a discussion.
 
-[Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Licence scope](LICENSE.md)
+If you build or adapt a design, share the version, the method you used to check it and what happened. Failed builds help others avoid the same problem. For a software contribution, a small example with an expected result gives others a way to test it. [Open an issue](https://github.com/tilmanjrauh/open-ophthalmology/issues/new/choose) · [Contribution guide](CONTRIBUTING.md)
 
-## Open licensing
+## Reuse and attribution
 
-Original hardware designs, their Python design source and geometric exports are released under **CERN-OHL-S-2.0**. Original documentation and illustrations are released under **CC-BY-SA-4.0**. The [licence map](LICENSE.md) identifies the scope and full texts. Future standalone software will receive an explicit project-specific licence when added.
+The current hardware designs use CERN-OHL-S-2.0. Original documentation and illustrations use CC BY-SA 4.0. Each project documents its verification status and any outstanding physical or clinical evaluation. When citing a particular tool, include its project name and release tag. [Licence details](LICENSE.md) · [Release history](CHANGELOG.md)
 
-Open licensing allows people to inspect, modify, make and share the design under the applicable terms. It does not establish that a particular printed object is clinically suitable. Keep physical verification, clinical evidence and regulatory status separate when describing a build.
+Maintained by [Tilman J Rauh](https://tilmanjrauh.com).
