@@ -4,6 +4,12 @@ Editable designs and practical evidence for affordable, repairable ophthalmic to
 
 Maintained by **Tilman J Rauh** as part of [tilmanjrauh.com](https://tilmanjrauh.com). The aim is to make useful hardware and, in future, software easier to inspect, reproduce, adapt and maintain locally. The canonical source repository is [tilmanjrauh/open-ophthalmology](https://github.com/tilmanjrauh/open-ophthalmology); the first pinhole release is identified by tag `pinhole-v0.1.0`.
 
+## Trial-frame accessory collection
+
+Twenty printable masks and three two-piece carriers use the same 37.9 mm rim and rounded grip as the original pinhole. The collection includes a solid occluder, five slit sizes, single and multiple pinholes, a centering cross, a square grid, field masks and carriers for loose 21, 22 and 25 mm round optics.
+
+[Browse the designs and illustrated guide](projects/trial-frame-accessories/) · [Download the prototype collection](https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/trial-frame-accessories-v0.1.0)
+
 ## First project: trial-frame pinhole occluder
 
 A printable disc with a rounded grip, a **37.9 mm outside diameter** and a **nominal 1.25 mm aperture**. It is intended for the 38 mm trial-lens format.
