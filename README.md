@@ -2,7 +2,7 @@
 
 Editable designs and practical evidence for affordable, repairable ophthalmic tools.
 
-Maintained by **Tilman Julian Rauh** as part of [tilmanjrauh.com](https://tilmanjrauh.com). The aim is to make useful hardware and, in future, software easier to inspect, reproduce, adapt and maintain locally. The canonical source repository is [tilmanjrauh/open-ophthalmology](https://github.com/tilmanjrauh/open-ophthalmology); the first pinhole release is identified by tag `pinhole-v0.1.0`.
+Maintained by **Tilman J Rauh** as part of [tilmanjrauh.com](https://tilmanjrauh.com). The aim is to make useful hardware and, in future, software easier to inspect, reproduce, adapt and maintain locally. The canonical source repository is [tilmanjrauh/open-ophthalmology](https://github.com/tilmanjrauh/open-ophthalmology); the first pinhole release is identified by tag `pinhole-v0.1.0`.
 
 ## First project: trial-frame pinhole occluder
 
