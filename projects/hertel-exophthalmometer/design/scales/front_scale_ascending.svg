@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42mm" height="8mm" viewBox="0 0 42 8">
+<title>Nominal bench scale V0.1; print at 100 percent; verify dimensions</title>
+<rect x="0.05" y="0.05" width="41.9" height="7.9" fill="none" stroke="#909090" stroke-width="0.1"/>
+<line x1="6.0000000" y1="0.45" x2="6.0000000" y2="2.70" stroke="#111111" stroke-width="0.10"/>
+<text x="6.0000000" y="4.8" font-family="DejaVu Sans,sans-serif" font-size="1.8" text-anchor="middle" fill="#111">0</text>
+<line x1="7.0000000" y1="0.45" x2="7.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="8.0000000" y1="0.45" x2="8.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="9.0000000" y1="0.45" x2="9.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="10.0000000" y1="0.45" x2="10.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="11.0000000" y1="0.45" x2="11.0000000" y2="2.70" stroke="#111111" stroke-width="0.10"/>
+<text x="11.0000000" y="4.8" font-family="DejaVu Sans,sans-serif" font-size="1.8" text-anchor="middle" fill="#111">5</text>
+<line x1="12.0000000" y1="0.45" x2="12.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="13.0000000" y1="0.45" x2="13.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="14.0000000" y1="0.45" x2="14.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="15.0000000" y1="0.45" x2="15.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="16.0000000" y1="0.45" x2="16.0000000" y2="2.70" stroke="#111111" stroke-width="0.10"/>
+<text x="16.0000000" y="4.8" font-family="DejaVu Sans,sans-serif" font-size="1.8" text-anchor="middle" fill="#111">10</text>
+<line x1="17.0000000" y1="0.45" x2="17.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="18.0000000" y1="0.45" x2="18.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="19.0000000" y1="0.45" x2="19.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="20.0000000" y1="0.45" x2="20.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="21.0000000" y1="0.45" x2="21.0000000" y2="2.70" stroke="#111111" stroke-width="0.10"/>
+<text x="21.0000000" y="4.8" font-family="DejaVu Sans,sans-serif" font-size="1.8" text-anchor="middle" fill="#111">15</text>
+<line x1="22.0000000" y1="0.45" x2="22.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="23.0000000" y1="0.45" x2="23.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="24.0000000" y1="0.45" x2="24.0000000" y2="1.60" stroke="#b3261e" stroke-width="0.10"/>
+<line x1="25.0000000" y1="0.45" x2="25.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="26.0000000" y1="0.45" x2="26.0000000" y2="2.70" stroke="#111111" stroke-width="0.10"/>
+<text x="26.0000000" y="4.8" font-family="DejaVu Sans,sans-serif" font-size="1.8" text-anchor="middle" fill="#111">20</text>
+<line x1="27.0000000" y1="0.45" x2="27.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="28.0000000" y1="0.45" x2="28.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="29.0000000" y1="0.45" x2="29.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="30.0000000" y1="0.45" x2="30.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="31.0000000" y1="0.45" x2="31.0000000" y2="2.70" stroke="#111111" stroke-width="0.10"/>
+<text x="31.0000000" y="4.8" font-family="DejaVu Sans,sans-serif" font-size="1.8" text-anchor="middle" fill="#111">25</text>
+<line x1="32.0000000" y1="0.45" x2="32.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="33.0000000" y1="0.45" x2="33.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="34.0000000" y1="0.45" x2="34.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="35.0000000" y1="0.45" x2="35.0000000" y2="1.60" stroke="#111111" stroke-width="0.10"/>
+<line x1="36.0000000" y1="0.45" x2="36.0000000" y2="2.70" stroke="#111111" stroke-width="0.10"/>
+<text x="36.0000000" y="4.8" font-family="DejaVu Sans,sans-serif" font-size="1.8" text-anchor="middle" fill="#111">30</text>
+</svg>
