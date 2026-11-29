@@ -11,3 +11,47 @@ path = ["*.md", "CITATION.cff", "REUSE.toml", ".gitignore", ".github/**", "docs/
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Tilman Julian Rauh"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Hertel V04: file-scoped annotations preserve the exported source bytes.
+# Functional scales are hardware markings; explanatory renders are documentation.
+[[annotations]]
+path = [
+  "projects/hertel-exophthalmometer/design/make_scale_assets.py",
+  "projects/hertel-exophthalmometer/design/cad/*.scad",
+  "projects/hertel-exophthalmometer/design/cad/*.py",
+  "projects/hertel-exophthalmometer/design/stl/*.stl",
+  "projects/hertel-exophthalmometer/design/scales/**",
+  "projects/hertel-exophthalmometer/design/tests/*.py",
+  "projects/hertel-exophthalmometer/layouts/*.3mf",
+  "projects/hertel-exophthalmometer/plans/*.json",
+  "projects/hertel-exophthalmometer/scripts/*.py",
+  "projects/hertel-exophthalmometer/reports/*.scad",
+  "projects/hertel-exophthalmometer/reports/**/*.scad",
+  "projects/hertel-exophthalmometer/reports/*.py",
+  "projects/hertel-exophthalmometer/reports/**/*.py"
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Tilman Julian Rauh"
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+path = [
+  "projects/hertel-exophthalmometer/MANIFEST.json",
+  "projects/hertel-exophthalmometer/project.json",
+  "projects/hertel-exophthalmometer/testing_status.json",
+  "projects/hertel-exophthalmometer/CITATION.cff",
+  "projects/hertel-exophthalmometer/SHA256SUMS.txt",
+  "projects/hertel-exophthalmometer/design/*.png",
+  "projects/hertel-exophthalmometer/design/*_sources.json",
+  "projects/hertel-exophthalmometer/design/cad/mesh_qa.json",
+  "projects/hertel-exophthalmometer/design/stl/EXPORT_RECORD.json",
+  "projects/hertel-exophthalmometer/layouts/*.png",
+  "projects/hertel-exophthalmometer/layouts/*.svg",
+  "projects/hertel-exophthalmometer/reports/*.json",
+  "projects/hertel-exophthalmometer/reports/**/*.json",
+  "projects/hertel-exophthalmometer/reports/*.csv",
+  "projects/hertel-exophthalmometer/reports/**/*.csv"
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Tilman Julian Rauh"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
