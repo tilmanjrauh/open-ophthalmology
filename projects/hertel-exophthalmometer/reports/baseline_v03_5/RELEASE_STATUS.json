@@ -1,0 +1,104 @@
+{
+  "design_version": "Hertel V3.5 — grippy screws and tighter lateral guides",
+  "date": "2026-11-29",
+  "scope": "Retained clamp-grip/fixture-removal revision plus horizontal-only guide tightening in both heads; same nine-item single-plate handoff",
+  "changed_geometry": "Cumulative from V3: clamp-knob texture and both head lateral guide walls. This increment re-exports only right_head and left_head.",
+  "removed_part": "fit_fixture: absent from active CAD module/selector, source STL inventory, BOM and plate",
+  "source_stl_types": 8,
+  "assembly_pieces": 8,
+  "test_pieces": 1,
+  "plates": 1,
+  "build_instances": 9,
+  "texture": {
+    "description": "Coarse crossed rounded helical grooves recessed into original clamp knob",
+    "grooves_per_direction": 18,
+    "nominal_maximum_radial_depth_mm": 0.75,
+    "nominal_knob_diameter_mm": 15,
+    "nominal_knob_height_mm": 4
+  },
+  "retained_thread_parameters": {
+    "thread_clearance_d_mm": 0.5,
+    "end_thread_clearance_d_mm": 0.5,
+    "pitch_mm": 2
+  },
+  "grip_checks": "Retained targeted PASS record for the earlier grip-only increment. Current clamp STL is byte-identical to that reviewed mesh; historical source/global-parameter statements remain scoped to that earlier source hash.",
+  "layout_checks": "PASS: nine separate build items on one plate; all 36 expanded-envelope pairs clear; 5-mm per-side reservations; source-local coordinates retained; no machine settings or G-code. See LAYOUT_QA.json.",
+  "source_cad_sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349",
+  "thread_library_sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058",
+  "changed_clamp_sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7",
+  "carried_forward_meshes": [
+    {
+      "part": "clamp_screw",
+      "sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7"
+    },
+    {
+      "part": "end_stop_screw",
+      "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a"
+    },
+    {
+      "part": "left_cap",
+      "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608"
+    },
+    {
+      "part": "rail",
+      "sha256": "febf63f2a74d52fe151552621af43b217ddc264dae8461e845e140dea6577ce8"
+    },
+    {
+      "part": "right_cap",
+      "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9"
+    },
+    {
+      "part": "thread_fit_block",
+      "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08"
+    }
+  ],
+  "baseline_evidence": "Dated V3 mechanical records in reports/baseline_v03 and unchanged thread-library development records in reports/thread_tests; no broad rerun represented as new V3.5 work.",
+  "user_reported_history": "V2 and V3 printed; user generally happy, with best thread coupon fit at 0.50 mm for both sizes. Later report: vertical guide fit good, horizontal play permits slight locked yaw, described as less than 1 mm without supplied measurement conditions.",
+  "physical_test_status": {
+    "V3_thread_coupon": "User-reported qualitative result, 2026-11-29",
+    "V3_5_grip": "Not physically evaluated in this workspace",
+    "V3_5_strength_wear_optical_performance": "Not established by this targeted geometry revision",
+    "V3_5_lateral_fit": "Not yet physically evaluated; compare sliding/binding and residual locked movement using the existing printed rail and same process."
+  },
+  "machine_status": {
+    "scope": "Actions in this V3.5 package-authoring workspace",
+    "verified_current_U1_profile": false,
+    "sliced": false,
+    "gcode_generated": false,
+    "uploaded_to_printer": false,
+    "print_started": false
+  },
+  "upgrade_path": "This incremental fit adjustment needs the two revised heads. Reuse rail, caps, end stop and existing grippy screws. An original V3 owner may also print two clamp screws to add the retained V3.5 grip.",
+  "remaining_local_work": "Apply the actual successful V3/U1 material/process, inspect toolpaths, and assess free sliding plus locked Y/yaw motion on the printed heads. Avoid changing vertical fit or thread settings to compensate.",
+  "integrity": "MANIFEST.json records delivered file hashes. Run scripts/verify_package.py --require-manifest on a clean extraction.",
+  "revision": "V3.5 lateral-fit update, 29 November 2026",
+  "lateral_guide_fit": {
+    "rail_depth_mm": 12,
+    "horizontal_per_side_allowance_before_mm": 0.3,
+    "horizontal_per_side_allowance_now_mm": 0.15,
+    "horizontal_opening_before_mm": 12.6,
+    "horizontal_opening_now_mm": 12.3,
+    "vertical_per_side_allowance_mm": 0.3,
+    "vertical_opening_mm": 8.6,
+    "guide_floor_z_mm": 2.0,
+    "guide_roof_z_mm": 10.6,
+    "guide_y_bounds_mm": [
+      38.85,
+      51.15
+    ],
+    "rear_seated_rail_y_mm": 38.85,
+    "interpretation": "Nominal CAD settings; reduced total Y clearance0.60->0.30 mm. No positive lateral preload or established zero-play/measurement-accuracy result."
+  },
+  "head_checks": "PASS: each new head is exactly the prior triangle set with only 8 inner-wall vertex Y coordinates changed; outer bounds and every Z coordinate retained. Both head/rail and head/clamp nominal intersections are empty; intended clamp/rail pressure-tip contact is planar with zero volume. See LATERAL_FIT_CHANGE_QA.json.",
+  "new_head_exports": [
+    {
+      "part": "left_head",
+      "sha256": "7d4696f4fa3a091bdc879d40b408edb5d3295af2a028d13aedb5f1ba942a427b"
+    },
+    {
+      "part": "right_head",
+      "sha256": "c6af371b3f830141c5152283d05df247650c2bad045a75ca9abd7ab5248748c8"
+    }
+  ],
+  "previous_V3_5_zip_sha256": "d310fa290914942347c2e9c15af243f509d28d3cd67d180cc12762c2291e50be"
+}
