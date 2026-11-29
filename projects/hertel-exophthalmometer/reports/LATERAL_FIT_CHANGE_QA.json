@@ -1,0 +1,622 @@
+{
+  "design_version": "Hertel V03.5 - grippy thumbscrews and reduced lateral guide clearance",
+  "date": "2026-11-29",
+  "status": "PASS: targeted digital lateral-fit change checks",
+  "scope": "Only the two heads are re-exported for the narrower front/back guide. This is a provisional fit adjustment in response to user-reported horizontal play; it does not establish a physically play-free or no-yaw instrument.",
+  "baseline": {
+    "name": "Hertel V03.5 grip-only baseline",
+    "main_cad_sha256": "d1206026baab3120e8475657b3280f229494bbd20512dbb7a3cc7633063d9b8f"
+  },
+  "current_source": {
+    "path": "design/cad/hertel_bench_v03_5.scad",
+    "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349",
+    "dependency": {
+      "path": "design/cad/printed_threads.scad",
+      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+    },
+    "openscad_version": "OpenSCAD version 2021.01"
+  },
+  "nominal_guide_dimensions_mm": {
+    "coordinate_meaning": {
+      "X": "Rail travel",
+      "Y": "Front/back horizontal play; increasing Y points toward front film/observer",
+      "Z": "Vertical"
+    },
+    "rail_cross_section_Y_Z": [
+      12,
+      8
+    ],
+    "before": {
+      "rail_clearance_per_side_Y": 0.3,
+      "rail_clearance_per_side_Z": 0.3,
+      "passage_Y": 12.6,
+      "passage_Z": 8.6,
+      "rear": 38.7,
+      "front": 51.3,
+      "floor": 2.0,
+      "roof": 10.6
+    },
+    "after": {
+      "rail_clearance_per_side_Y": 0.15,
+      "rail_clearance_per_side_Z": 0.3,
+      "passage_Y": 12.3,
+      "passage_Z": 8.6,
+      "rear": 38.85,
+      "front": 51.15,
+      "floor": 2.0,
+      "roof": 10.6
+    },
+    "total_nominal_Y_gap_before_after": [
+      0.6,
+      0.3
+    ],
+    "total_nominal_Z_gap_before_after": [
+      0.6,
+      0.6
+    ],
+    "rear_seated_rail_Y_bounds": [
+      38.85,
+      50.85
+    ],
+    "rear_seated_rail_Z_bounds": [
+      2,
+      10
+    ],
+    "rear_seated_front_gap": 0.3,
+    "note": "Per-side clearances describe centered nominal geometry. Manual rear-wall seating puts the whole remaining Y gap at the opposite wall."
+  },
+  "source_change_boundary": {
+    "changed_module_bodies": [
+      "rail_passage"
+    ],
+    "all_other_module_bodies_verbatim_unchanged": [
+      "assembly",
+      "base_footprint",
+      "cap_print",
+      "clamp_grip",
+      "clamp_knurl_cut_mask",
+      "clamp_screw_placed",
+      "clamp_screw_print",
+      "clamp_screw_shape",
+      "clamp_thread_cut",
+      "end_stop_placed",
+      "end_stop_screw_print",
+      "end_stop_screw_shape",
+      "film_slots",
+      "front_support_blank",
+      "grip",
+      "guide_body",
+      "handed",
+      "head",
+      "head_unthreaded",
+      "mirror_pocket",
+      "mirror_preview",
+      "prism_x",
+      "rail",
+      "right_cap_at",
+      "rounded_contact",
+      "side_assembly",
+      "snap_stud",
+      "supported_studs",
+      "thread_with_lower_leadin",
+      "uv"
+    ],
+    "global_changes": "Replace shared rail_clearance with independent Y=0.15 and Z=0.30 parameters; connect front/rear to Y and floor/roof to Z. All other global assignments unchanged.",
+    "assembly_rear_seating": "Existing assembly derives rail/end-stop translation from guide_rear; it now follows38.85 automatically.",
+    "unchanged_datums": [
+      "mirror/film geometry and planes",
+      "contact datum",
+      "guide floor/roof and clamp tip height",
+      "clamp thread, diameter, pitch, handedness and both0.50-mm allowances",
+      "shaft, grippy clamp knob and end-stop screw"
+    ],
+    "positive_lateral_preload_added": false,
+    "new_parts_added": false,
+    "fit_fixture_reintroduced": false
+  },
+  "head_meshes": [
+    {
+      "part": "right_head",
+      "before_sha256": "cd109883f38fcff1ad1b11da1f0ff1168fe0ddbee297723dd7fc386d904ba7bb",
+      "after_sha256": "c6af371b3f830141c5152283d05df247650c2bad045a75ca9abd7ab5248748c8",
+      "mesh": {
+        "vertices": 5491,
+        "triangles": 10986,
+        "min_xyz_mm": [
+          -12.5,
+          -9.091882705688477,
+          0.0
+        ],
+        "max_xyz_mm": [
+          46.0,
+          64.0,
+          51.70000076293945
+        ],
+        "size_mm": [
+          58.5,
+          73.09188270568848,
+          51.70000076293945
+        ],
+        "signed_volume_mm3": 35539.087506352706,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_mesh_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 5491,
+        "triangle_count": 10986
+      },
+      "exact_outer_bounds_unchanged": true,
+      "added_volume_mm3": 150.92770368565834,
+      "nominal_added_volume_mm3": 150.93,
+      "exact_binary_plane_strip_volume_mm3": 150.92770368565834,
+      "mesh_delta_evidence": {
+        "changed_vertex_positions": 8,
+        "old_wall_vertices": [
+          [
+            -12.5,
+            38.70000076293945,
+            1.9999990463256836
+          ],
+          [
+            -12.5,
+            38.70000076293945,
+            10.59999942779541
+          ],
+          [
+            -12.5,
+            51.29999923706055,
+            1.9999990463256836
+          ],
+          [
+            -12.5,
+            51.29999923706055,
+            10.59999942779541
+          ],
+          [
+            46.0,
+            38.70000076293945,
+            1.9999990463256836
+          ],
+          [
+            46.0,
+            38.70000076293945,
+            10.59999942779541
+          ],
+          [
+            46.0,
+            51.29999923706055,
+            1.9999990463256836
+          ],
+          [
+            46.0,
+            51.29999923706055,
+            10.59999942779541
+          ]
+        ],
+        "new_wall_vertices": [
+          [
+            -12.5,
+            38.849998474121094,
+            1.9999990463256836
+          ],
+          [
+            -12.5,
+            38.849998474121094,
+            10.59999942779541
+          ],
+          [
+            -12.5,
+            51.150001525878906,
+            1.9999990463256836
+          ],
+          [
+            -12.5,
+            51.150001525878906,
+            10.59999942779541
+          ],
+          [
+            46.0,
+            38.849998474121094,
+            1.9999990463256836
+          ],
+          [
+            46.0,
+            38.849998474121094,
+            10.59999942779541
+          ],
+          [
+            46.0,
+            51.150001525878906,
+            1.9999990463256836
+          ],
+          [
+            46.0,
+            51.150001525878906,
+            10.59999942779541
+          ]
+        ],
+        "all_other_vertices_exactly_unchanged": true,
+        "all_Z_coordinates_exactly_unchanged": true,
+        "all_triangles_exactly_match_after_only_the_eight_wall_vertex_Y_changes": true,
+        "method": "Canonical face sets use exact exported float32 coordinates. Remapping only the eight guide-wall corner vertices reproduces every final triangle; no approximate mesh matching, repairs or smoothing."
+      },
+      "export": {
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "--hardwarnings",
+          "-D",
+          "part=\"right_head\"",
+          "-o",
+          "design/stl/right_head.stl",
+          "design/cad/hertel_bench_v03_5.scad"
+        ],
+        "working_directory": "Package root",
+        "openscad_output": "Geometries in cache: 54\nGeometry cache size in bytes: 1780184\nCGAL Polyhedrons in cache: 18\nCGAL cache size in bytes: 62895424\nTotal rendering time: 0:00:29.894\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     5491\n   Halfedges:   22932\n   Edges:       11466\n   Halffacets:  11978\n   Facets:       5989\n   Volumes:         2\n",
+        "returncode": 0,
+        "source_encoding": "binary",
+        "file_size_bytes": 549384
+      }
+    },
+    {
+      "part": "left_head",
+      "before_sha256": "918fa303c52ecbfed91fabf91db1ef9ab62988d3b27631d3339cfb750c7c41b0",
+      "after_sha256": "7d4696f4fa3a091bdc879d40b408edb5d3295af2a028d13aedb5f1ba942a427b",
+      "mesh": {
+        "vertices": 5491,
+        "triangles": 10986,
+        "min_xyz_mm": [
+          -46.0,
+          -9.091882705688477,
+          0.0
+        ],
+        "max_xyz_mm": [
+          12.5,
+          64.0,
+          51.70000076293945
+        ],
+        "size_mm": [
+          58.5,
+          73.09188270568848,
+          51.70000076293945
+        ],
+        "signed_volume_mm3": 35539.08750096524,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_mesh_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 5491,
+        "triangle_count": 10986
+      },
+      "exact_outer_bounds_unchanged": true,
+      "added_volume_mm3": 150.92770368566562,
+      "nominal_added_volume_mm3": 150.93,
+      "exact_binary_plane_strip_volume_mm3": 150.92770368565834,
+      "mesh_delta_evidence": {
+        "changed_vertex_positions": 8,
+        "old_wall_vertices": [
+          [
+            -46.0,
+            38.70000076293945,
+            1.9999990463256836
+          ],
+          [
+            -46.0,
+            38.70000076293945,
+            10.59999942779541
+          ],
+          [
+            -46.0,
+            51.29999923706055,
+            1.9999990463256836
+          ],
+          [
+            -46.0,
+            51.29999923706055,
+            10.59999942779541
+          ],
+          [
+            12.5,
+            38.70000076293945,
+            1.9999990463256836
+          ],
+          [
+            12.5,
+            38.70000076293945,
+            10.59999942779541
+          ],
+          [
+            12.5,
+            51.29999923706055,
+            1.9999990463256836
+          ],
+          [
+            12.5,
+            51.29999923706055,
+            10.59999942779541
+          ]
+        ],
+        "new_wall_vertices": [
+          [
+            -46.0,
+            38.849998474121094,
+            1.9999990463256836
+          ],
+          [
+            -46.0,
+            38.849998474121094,
+            10.59999942779541
+          ],
+          [
+            -46.0,
+            51.150001525878906,
+            1.9999990463256836
+          ],
+          [
+            -46.0,
+            51.150001525878906,
+            10.59999942779541
+          ],
+          [
+            12.5,
+            38.849998474121094,
+            1.9999990463256836
+          ],
+          [
+            12.5,
+            38.849998474121094,
+            10.59999942779541
+          ],
+          [
+            12.5,
+            51.150001525878906,
+            1.9999990463256836
+          ],
+          [
+            12.5,
+            51.150001525878906,
+            10.59999942779541
+          ]
+        ],
+        "all_other_vertices_exactly_unchanged": true,
+        "all_Z_coordinates_exactly_unchanged": true,
+        "all_triangles_exactly_match_after_only_the_eight_wall_vertex_Y_changes": true,
+        "method": "Canonical face sets use exact exported float32 coordinates. Remapping only the eight guide-wall corner vertices reproduces every final triangle; no approximate mesh matching, repairs or smoothing."
+      },
+      "export": {
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "--hardwarnings",
+          "-D",
+          "part=\"left_head\"",
+          "-o",
+          "design/stl/left_head.stl",
+          "design/cad/hertel_bench_v03_5.scad"
+        ],
+        "working_directory": "Package root",
+        "openscad_output": "Geometries in cache: 54\nGeometry cache size in bytes: 1780184\nCGAL Polyhedrons in cache: 19\nCGAL cache size in bytes: 66672528\nTotal rendering time: 0:00:29.356\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     5491\n   Halfedges:   22932\n   Edges:       11466\n   Halffacets:  11978\n   Facets:       5989\n   Volumes:         2\n",
+        "returncode": 0,
+        "source_encoding": "binary",
+        "file_size_bytes": 549384
+      }
+    }
+  ],
+  "unchanged_retained_STLs": [
+    {
+      "path": "design/stl/rail.stl",
+      "sha256": "febf63f2a74d52fe151552621af43b217ddc264dae8461e845e140dea6577ce8"
+    },
+    {
+      "path": "design/stl/right_cap.stl",
+      "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9"
+    },
+    {
+      "path": "design/stl/left_cap.stl",
+      "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608"
+    },
+    {
+      "path": "design/stl/clamp_screw.stl",
+      "sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7"
+    },
+    {
+      "path": "design/stl/end_stop_screw.stl",
+      "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a"
+    },
+    {
+      "path": "design/stl/thread_fit_block.stl",
+      "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08"
+    }
+  ],
+  "nominal_interface_checks": {
+    "all_pass": true,
+    "count": 6,
+    "cases": [
+      {
+        "id": "right_head_head_rail",
+        "scad_path": "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_head_rail.scad",
+        "source": "// Targeted diagnostic intersections only; never manufacture this file.\nmodule head_object(){ import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/right_head.stl\"); }\nmodule rail_object(){ translate([0,38.85,2]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/rail.stl\"); }\nmodule screw_object(){ translate([-4.5,45,10]) rotate([0,0,90])\n  translate([0,0,19]) rotate([180,0,0]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/clamp_screw.stl\"); }\nintersection(){head_object();rail_object();}\n",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_head_rail.stl",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_head_rail.scad"
+        ],
+        "returncode": 1,
+        "stderr": "Geometries in cache: 3\nGeometry cache size in bytes: 1571928\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 0\nTotal rendering time: 0:00:04.103\nCurrent top level object is empty.\n",
+        "stdout": "",
+        "empty_intersection": true,
+        "pass": true,
+        "result_kind": "Empty intersection; no positive-volume overlap"
+      },
+      {
+        "id": "right_head_head_clamp",
+        "scad_path": "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_head_clamp.scad",
+        "source": "// Targeted diagnostic intersections only; never manufacture this file.\nmodule head_object(){ import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/right_head.stl\"); }\nmodule rail_object(){ translate([0,38.85,2]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/rail.stl\"); }\nmodule screw_object(){ translate([-4.5,45,10]) rotate([0,0,90])\n  translate([0,0,19]) rotate([180,0,0]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/clamp_screw.stl\"); }\nintersection(){head_object();screw_object();}\n",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_head_clamp.stl",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_head_clamp.scad"
+        ],
+        "returncode": 1,
+        "stderr": "Geometries in cache: 6\nGeometry cache size in bytes: 13761264\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 0\nTotal rendering time: 0:00:15.272\nCurrent top level object is empty.\n",
+        "stdout": "",
+        "empty_intersection": true,
+        "pass": true,
+        "result_kind": "Empty intersection; no positive-volume overlap"
+      },
+      {
+        "id": "right_head_clamp_rail",
+        "scad_path": "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_clamp_rail.scad",
+        "source": "// Targeted diagnostic intersections only; never manufacture this file.\nmodule head_object(){ import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/right_head.stl\"); }\nmodule rail_object(){ translate([0,38.85,2]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/rail.stl\"); }\nmodule screw_object(){ translate([-4.5,45,10]) rotate([0,0,90])\n  translate([0,0,19]) rotate([180,0,0]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/clamp_screw.stl\"); }\nintersection(){screw_object();rail_object();}\n",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_clamp_rail.stl",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/right_head_clamp_rail.scad"
+        ],
+        "returncode": 0,
+        "stderr": "Geometries in cache: 7\nGeometry cache size in bytes: 13750904\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 41280\nTotal rendering time: 0:00:10.390\n   Top level object is a 3D object:\n   Simple:         no\n   Vertices:       64\n   Halfedges:     128\n   Edges:          64\n   Halffacets:      2\n   Facets:          1\n   Volumes:         1\nWARNING: Object may not be a valid 2-manifold and may need repair!\nEXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair\n",
+        "stdout": "",
+        "empty_intersection": false,
+        "pass": true,
+        "result_kind": "Expected planar pressure-tip contact; no positive-volume overlap",
+        "contact_patch": {
+          "z_mm": 10.0,
+          "nominal_tip_diameter_mm": 7.5,
+          "bounds_mm": {
+            "min": [
+              -8.25,
+              41.25,
+              10.0
+            ],
+            "max": [
+              -0.75,
+              48.75,
+              10.0
+            ]
+          },
+          "signed_volume_mm3": 0.0,
+          "vertex_count": 64
+        },
+        "diagnostic_export_warning_explanation": "The intersection is a zero-thickness contact surface. OpenSCAD warns that this diagnostic surface is not a closed manufacturing solid; the actual source part meshes are closed/manifold."
+      },
+      {
+        "id": "left_head_head_rail",
+        "scad_path": "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_head_rail.scad",
+        "source": "// Targeted diagnostic intersections only; never manufacture this file.\nmodule head_object(){ import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/left_head.stl\"); }\nmodule rail_object(){ translate([0,38.85,2]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/rail.stl\"); }\nmodule screw_object(){ translate([4.5,45,10]) rotate([0,0,90])\n  translate([0,0,19]) rotate([180,0,0]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/clamp_screw.stl\"); }\nintersection(){head_object();rail_object();}\n",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_head_rail.stl",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_head_rail.scad"
+        ],
+        "returncode": 1,
+        "stderr": "Geometries in cache: 3\nGeometry cache size in bytes: 1571928\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 0\nTotal rendering time: 0:00:02.873\nCurrent top level object is empty.\n",
+        "stdout": "",
+        "empty_intersection": true,
+        "pass": true,
+        "result_kind": "Empty intersection; no positive-volume overlap"
+      },
+      {
+        "id": "left_head_head_clamp",
+        "scad_path": "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_head_clamp.scad",
+        "source": "// Targeted diagnostic intersections only; never manufacture this file.\nmodule head_object(){ import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/left_head.stl\"); }\nmodule rail_object(){ translate([0,38.85,2]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/rail.stl\"); }\nmodule screw_object(){ translate([4.5,45,10]) rotate([0,0,90])\n  translate([0,0,19]) rotate([180,0,0]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/clamp_screw.stl\"); }\nintersection(){head_object();screw_object();}\n",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_head_clamp.stl",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_head_clamp.scad"
+        ],
+        "returncode": 1,
+        "stderr": "Geometries in cache: 6\nGeometry cache size in bytes: 13761264\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 0\nTotal rendering time: 0:00:11.267\nCurrent top level object is empty.\n",
+        "stdout": "",
+        "empty_intersection": true,
+        "pass": true,
+        "result_kind": "Empty intersection; no positive-volume overlap"
+      },
+      {
+        "id": "left_head_clamp_rail",
+        "scad_path": "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_clamp_rail.scad",
+        "source": "// Targeted diagnostic intersections only; never manufacture this file.\nmodule head_object(){ import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/left_head.stl\"); }\nmodule rail_object(){ translate([0,38.85,2]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/rail.stl\"); }\nmodule screw_object(){ translate([4.5,45,10]) rotate([0,0,90])\n  translate([0,0,19]) rotate([180,0,0]) import(\"/workspace/scratch/d48e6b635c62/Hertel_Codex_Handoff_v03_5_GrippyThumbscrews/design/stl/clamp_screw.stl\"); }\nintersection(){screw_object();rail_object();}\n",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_clamp_rail.stl",
+          "/workspace/scratch/d48e6b635c62/v35_lateral_qa_work/left_head_clamp_rail.scad"
+        ],
+        "returncode": 0,
+        "stderr": "Geometries in cache: 7\nGeometry cache size in bytes: 13750904\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 41280\nTotal rendering time: 0:00:08.793\n   Top level object is a 3D object:\n   Simple:         no\n   Vertices:       64\n   Halfedges:     128\n   Edges:          64\n   Halffacets:      2\n   Facets:          1\n   Volumes:         1\nWARNING: Object may not be a valid 2-manifold and may need repair!\nEXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair\n",
+        "stdout": "",
+        "empty_intersection": false,
+        "pass": true,
+        "result_kind": "Expected planar pressure-tip contact; no positive-volume overlap",
+        "contact_patch": {
+          "z_mm": 10.0,
+          "nominal_tip_diameter_mm": 7.5,
+          "bounds_mm": {
+            "min": [
+              0.75,
+              41.25,
+              10.0
+            ],
+            "max": [
+              8.25,
+              48.75,
+              10.0
+            ]
+          },
+          "signed_volume_mm3": 0.0,
+          "vertex_count": 64
+        },
+        "diagnostic_export_warning_explanation": "The intersection is a zero-thickness contact surface. OpenSCAD warns that this diagnostic surface is not a closed manufacturing solid; the actual source part meshes are closed/manifold."
+      }
+    ],
+    "interpretation": "Each head has empty positive-volume intersection with the correctly rear-seated rail and its clamp screw. The pressure tip meets the rail only in the expected planar7.5-mm-diameter patch atZ10; those zero-thickness diagnostic contact exports are intentionally not manufacturing solids."
+  },
+  "limits": [
+    "Actual printed dimensions, sliding resistance and residual yaw need a physical check with the successful process.",
+    "The vertical clamp still does not actively preload the guide against a lateral wall.",
+    "No broad optical calibration or thread-library test was rerun; those underlying geometries and mating threads are preserved.",
+    "No printer communication, slicing, mesh repair or print start was performed by this CAD change."
+  ]
+}

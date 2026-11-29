@@ -1,0 +1,1409 @@
+{
+  "status": "PASS: geometry preparation checks only",
+  "scope": "This report records digital layout generation, not a print run, calibration or clinical study. Physical V2–V4 prototyping is documented in testing_status.json.",
+  "format_reference": "https://github.com/3MFConsortium/spec_core/blob/master/3MF%20Core%20Specification.md",
+  "format": "Minimal standard 3MF core OPC package; geometry only; millimeter units",
+  "source_stl_count": 13,
+  "assembly_instances": 12,
+  "test_instances": 0,
+  "total_build_instances": 12,
+  "source_meshes": {
+    "right_head": {
+      "vertices": 9239,
+      "triangles": 18482,
+      "min_xyz_mm": [
+        -12.5,
+        -9.091882705688477,
+        0.0
+      ],
+      "max_xyz_mm": [
+        46.0,
+        64.0,
+        49.0
+      ],
+      "size_mm": [
+        58.5,
+        73.09188270568848,
+        49.0
+      ],
+      "signed_volume_mm3": 35005.113294972194,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/right_head.stl",
+      "sha256": "28619a122ed1f2a4f24bcf3833b1ee4cef88ba9ebdb282748c25b36535105969"
+    },
+    "left_head": {
+      "vertices": 9239,
+      "triangles": 18482,
+      "min_xyz_mm": [
+        -46.0,
+        -9.091882705688477,
+        0.0
+      ],
+      "max_xyz_mm": [
+        12.5,
+        64.0,
+        49.0
+      ],
+      "size_mm": [
+        58.5,
+        73.09188270568848,
+        49.0
+      ],
+      "signed_volume_mm3": 35005.11328897802,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/left_head.stl",
+      "sha256": "13ca4d26d76575cfe80683b708c8f117db190d92c6e79b44fa1e36226e32ad05"
+    },
+    "right_cap": {
+      "vertices": 492,
+      "triangles": 988,
+      "min_xyz_mm": [
+        -0.5060958862304688,
+        -35.50609588623047,
+        0.0
+      ],
+      "max_xyz_mm": [
+        43.89188003540039,
+        8.891881942749023,
+        4.0
+      ],
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "signed_volume_mm3": 1453.376398807301,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/right_cap.stl",
+      "sha256": "b56365078a83be3f394bf7876eda6bc1f55c32edc96bf2b13a30441ec251790e"
+    },
+    "left_cap": {
+      "vertices": 492,
+      "triangles": 988,
+      "min_xyz_mm": [
+        -43.89188003540039,
+        -35.50609588623047,
+        0.0
+      ],
+      "max_xyz_mm": [
+        0.5060958862304688,
+        8.891881942749023,
+        4.0
+      ],
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "signed_volume_mm3": 1453.3763988073008,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/left_cap.stl",
+      "sha256": "d817a41e453641d00cb8ba15dd2548f445817b14e8fccdf743bd5d21d75fefb1"
+    },
+    "mirror_cap_screw": {
+      "vertices": 4563,
+      "triangles": 9122,
+      "min_xyz_mm": [
+        -4.9474968910217285,
+        -4.9474968910217285,
+        0.0
+      ],
+      "max_xyz_mm": [
+        4.9474968910217285,
+        4.9474968910217285,
+        14.0
+      ],
+      "size_mm": [
+        9.894993782043457,
+        9.894993782043457,
+        14.0
+      ],
+      "signed_volume_mm3": 451.7443426798706,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/mirror_cap_screw.stl",
+      "sha256": "8fe0170401fc6156fce14bb1b86ae2789e15ec7ea378f33a32d46e251ae61ff6"
+    },
+    "right_head_snap": {
+      "vertices": 5491,
+      "triangles": 10986,
+      "min_xyz_mm": [
+        -12.5,
+        -9.091882705688477,
+        0.0
+      ],
+      "max_xyz_mm": [
+        46.0,
+        64.0,
+        51.70000076293945
+      ],
+      "size_mm": [
+        58.5,
+        73.09188270568848,
+        51.70000076293945
+      ],
+      "signed_volume_mm3": 35539.087506352706,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/right_head_snap.stl",
+      "sha256": "c6af371b3f830141c5152283d05df247650c2bad045a75ca9abd7ab5248748c8"
+    },
+    "left_head_snap": {
+      "vertices": 5491,
+      "triangles": 10986,
+      "min_xyz_mm": [
+        -46.0,
+        -9.091882705688477,
+        0.0
+      ],
+      "max_xyz_mm": [
+        12.5,
+        64.0,
+        51.70000076293945
+      ],
+      "size_mm": [
+        58.5,
+        73.09188270568848,
+        51.70000076293945
+      ],
+      "signed_volume_mm3": 35539.08750096524,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/left_head_snap.stl",
+      "sha256": "7d4696f4fa3a091bdc879d40b408edb5d3295af2a028d13aedb5f1ba942a427b"
+    },
+    "right_cap_snap": {
+      "vertices": 676,
+      "triangles": 1348,
+      "min_xyz_mm": [
+        -0.5060958862304688,
+        -35.50609588623047,
+        0.0
+      ],
+      "max_xyz_mm": [
+        43.89188003540039,
+        8.891881942749023,
+        4.0
+      ],
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "signed_volume_mm3": 1424.1516029946274,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/right_cap_snap.stl",
+      "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9"
+    },
+    "left_cap_snap": {
+      "vertices": 676,
+      "triangles": 1348,
+      "min_xyz_mm": [
+        -43.89188003540039,
+        -35.50609588623047,
+        0.0
+      ],
+      "max_xyz_mm": [
+        0.5060958862304688,
+        8.891881942749023,
+        4.0
+      ],
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "signed_volume_mm3": 1424.1516029946267,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/left_cap_snap.stl",
+      "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608"
+    },
+    "rail": {
+      "vertices": 2710,
+      "triangles": 5420,
+      "min_xyz_mm": [
+        -122.0,
+        -2.0,
+        0.0
+      ],
+      "max_xyz_mm": [
+        122.0,
+        14.0,
+        14.0
+      ],
+      "size_mm": [
+        244.0,
+        16.0,
+        14.0
+      ],
+      "signed_volume_mm3": 23551.985168343377,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/rail.stl",
+      "sha256": "febf63f2a74d52fe151552621af43b217ddc264dae8461e845e140dea6577ce8"
+    },
+    "clamp_screw": {
+      "vertices": 18015,
+      "triangles": 36026,
+      "min_xyz_mm": [
+        -7.466044902801514,
+        -7.466044902801514,
+        0.0
+      ],
+      "max_xyz_mm": [
+        7.466044902801514,
+        7.466044902801514,
+        19.0
+      ],
+      "size_mm": [
+        14.932089805603027,
+        14.932089805603027,
+        19.0
+      ],
+      "signed_volume_mm3": 1618.7139011675122,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/clamp_screw.stl",
+      "sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7"
+    },
+    "end_stop_screw": {
+      "vertices": 3378,
+      "triangles": 6752,
+      "min_xyz_mm": [
+        -7.9660444259643555,
+        -7.9660444259643555,
+        0.0
+      ],
+      "max_xyz_mm": [
+        7.9660444259643555,
+        7.9660444259643555,
+        11.600000381469727
+      ],
+      "size_mm": [
+        15.932088851928711,
+        15.932088851928711,
+        11.600000381469727
+      ],
+      "signed_volume_mm3": 1081.4206414342796,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/end_stop_screw.stl",
+      "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a"
+    },
+    "thread_fit_block": {
+      "vertices": 16000,
+      "triangles": 32020,
+      "min_xyz_mm": [
+        -25.0,
+        -11.0,
+        0.0
+      ],
+      "max_xyz_mm": [
+        55.0,
+        36.0,
+        8.0
+      ],
+      "size_mm": [
+        80.0,
+        47.0,
+        8.0
+      ],
+      "signed_volume_mm3": 27039.519314231613,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "source_path": "design/stl/thread_fit_block.stl",
+      "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08"
+    }
+  },
+  "plates": [
+    {
+      "file": "V04_complete_build.geometry-only.3mf",
+      "object_count": 12,
+      "build_item_count": 12,
+      "core_subset_verified": true,
+      "translations_only_verified": true,
+      "local_source_vertices_preserved": true,
+      "placement_encoding": "Identity linear matrix plus build-item translation; source vertices remain local.",
+      "settings_or_gcode_present": false,
+      "placement": {
+        "pass": true,
+        "objects": [
+          {
+            "instance_id": "V04_complete_build_01_rail",
+            "part": "rail",
+            "min_xyz_mm": [
+              13.0,
+              44.0,
+              0.0
+            ],
+            "max_xyz_mm": [
+              257.0,
+              60.0,
+              14.0
+            ],
+            "size_mm": [
+              244.0,
+              16.0,
+              14.0
+            ],
+            "translation_mm": [
+              135.0,
+              46.0,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              8.0,
+              39.0,
+              262.0,
+              65.0
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_02_right_head",
+            "part": "right_head",
+            "min_xyz_mm": [
+              16.0,
+              80.00000000000003,
+              0.0
+            ],
+            "max_xyz_mm": [
+              74.5,
+              153.0918827056885,
+              49.0
+            ],
+            "size_mm": [
+              58.5,
+              73.09188270568848,
+              49.0
+            ],
+            "translation_mm": [
+              28.5,
+              89.09188270568848,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              11.0,
+              75.00000000000003,
+              79.5,
+              158.0918827056885
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_03_left_head",
+            "part": "left_head",
+            "min_xyz_mm": [
+              96.0,
+              80.00000000000003,
+              0.0
+            ],
+            "max_xyz_mm": [
+              154.5,
+              153.0918827056885,
+              49.0
+            ],
+            "size_mm": [
+              58.5,
+              73.09188270568848,
+              49.0
+            ],
+            "translation_mm": [
+              142.0,
+              89.09188270568848,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              91.0,
+              75.00000000000003,
+              159.5,
+              158.0918827056885
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_04_right_cap",
+            "part": "right_cap",
+            "min_xyz_mm": [
+              16.000000000000032,
+              180.99999999999952,
+              0.0
+            ],
+            "max_xyz_mm": [
+              60.3979759216309,
+              225.39797782897904,
+              4.0
+            ],
+            "size_mm": [
+              44.397975921630874,
+              44.39797782897952,
+              4.0
+            ],
+            "translation_mm": [
+              16.50609588623047,
+              216.50609588623047,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              11.000000000000032,
+              175.99999999999952,
+              65.3979759216309,
+              230.39797782897904
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_05_left_cap",
+            "part": "left_cap",
+            "min_xyz_mm": [
+              95.9999999999996,
+              180.99999999999952,
+              0.0
+            ],
+            "max_xyz_mm": [
+              140.39797592163046,
+              225.39797782897904,
+              4.0
+            ],
+            "size_mm": [
+              44.39797592163086,
+              44.39797782897952,
+              4.0
+            ],
+            "translation_mm": [
+              139.8918800354004,
+              216.50609588623047,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              90.9999999999996,
+              175.99999999999952,
+              145.39797592163046,
+              230.39797782897904
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_06_mirror_cap_screw",
+            "part": "mirror_cap_screw",
+            "min_xyz_mm": [
+              176.00000000000028,
+              79.99999999999997,
+              0.0
+            ],
+            "max_xyz_mm": [
+              185.89499378204374,
+              89.89499378204343,
+              14.0
+            ],
+            "size_mm": [
+              9.894993782043457,
+              9.894993782043457,
+              14.0
+            ],
+            "translation_mm": [
+              180.94749689102173,
+              84.94749689102173,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              171.00000000000028,
+              74.99999999999997,
+              190.89499378204374,
+              94.89499378204343
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_07_mirror_cap_screw",
+            "part": "mirror_cap_screw",
+            "min_xyz_mm": [
+              211.00000000000028,
+              79.99999999999997,
+              0.0
+            ],
+            "max_xyz_mm": [
+              220.89499378204374,
+              89.89499378204343,
+              14.0
+            ],
+            "size_mm": [
+              9.894993782043457,
+              9.894993782043457,
+              14.0
+            ],
+            "translation_mm": [
+              215.94749689102173,
+              84.94749689102173,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              206.00000000000028,
+              74.99999999999997,
+              225.89499378204374,
+              94.89499378204343
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_08_mirror_cap_screw",
+            "part": "mirror_cap_screw",
+            "min_xyz_mm": [
+              176.00000000000028,
+              115.00000000000027,
+              0.0
+            ],
+            "max_xyz_mm": [
+              185.89499378204374,
+              124.89499378204373,
+              14.0
+            ],
+            "size_mm": [
+              9.894993782043457,
+              9.894993782043457,
+              14.0
+            ],
+            "translation_mm": [
+              180.94749689102173,
+              119.94749689102173,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              171.00000000000028,
+              110.00000000000027,
+              190.89499378204374,
+              129.89499378204374
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_09_mirror_cap_screw",
+            "part": "mirror_cap_screw",
+            "min_xyz_mm": [
+              211.00000000000028,
+              115.00000000000027,
+              0.0
+            ],
+            "max_xyz_mm": [
+              220.89499378204374,
+              124.89499378204373,
+              14.0
+            ],
+            "size_mm": [
+              9.894993782043457,
+              9.894993782043457,
+              14.0
+            ],
+            "translation_mm": [
+              215.94749689102173,
+              119.94749689102173,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              206.00000000000028,
+              110.00000000000027,
+              225.89499378204374,
+              129.89499378204374
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_10_clamp_screw",
+            "part": "clamp_screw",
+            "min_xyz_mm": [
+              176.00000000000048,
+              155.00000000000048,
+              0.0
+            ],
+            "max_xyz_mm": [
+              190.9320898056035,
+              169.9320898056035,
+              19.0
+            ],
+            "size_mm": [
+              14.932089805603027,
+              14.932089805603027,
+              19.0
+            ],
+            "translation_mm": [
+              183.4660449028015,
+              162.4660449028015,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              171.00000000000048,
+              150.00000000000048,
+              195.9320898056035,
+              174.9320898056035
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_11_clamp_screw",
+            "part": "clamp_screw",
+            "min_xyz_mm": [
+              211.00000000000048,
+              155.00000000000048,
+              0.0
+            ],
+            "max_xyz_mm": [
+              225.9320898056035,
+              169.9320898056035,
+              19.0
+            ],
+            "size_mm": [
+              14.932089805603027,
+              14.932089805603027,
+              19.0
+            ],
+            "translation_mm": [
+              218.4660449028015,
+              162.4660449028015,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              206.00000000000048,
+              150.00000000000048,
+              230.9320898056035,
+              174.9320898056035
+            ]
+          },
+          {
+            "instance_id": "V04_complete_build_12_end_stop_screw",
+            "part": "end_stop_screw",
+            "min_xyz_mm": [
+              175.99999999999963,
+              194.99999999999963,
+              0.0
+            ],
+            "max_xyz_mm": [
+              191.93208885192834,
+              210.93208885192834,
+              11.6000003814697
+            ],
+            "size_mm": [
+              15.932088851928711,
+              15.932088851928711,
+              11.6000003814697
+            ],
+            "translation_mm": [
+              183.96604442596436,
+              202.96604442596436,
+              -0.0
+            ],
+            "reserved_xy_envelope_mm": [
+              170.99999999999963,
+              189.99999999999963,
+              196.93208885192834,
+              215.93208885192834
+            ]
+          }
+        ],
+        "pairwise_reserved_envelope_checks": 66,
+        "method": "Conservative XY bounding boxes expanded by 5 mm on each side; no overlaps.",
+        "nominal_build_volume_mm": [
+          270,
+          270,
+          270
+        ],
+        "scope": "Nominal build volume only; actual keep-outs, toolhead clearance, generated supports/brims and profile remain unverified."
+      },
+      "sha256": "9ce6c65e17814a529219b8e41a3d22861eebad156f18b04b31ede9a061e5a218",
+      "lib3mf_readback": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "strict_reader": true,
+        "warnings": [],
+        "object_count": 12,
+        "build_item_count": 12,
+        "objects": [
+          {
+            "instance_id": "V04_complete_build_01_rail",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 5420,
+            "solid_volume_mm3": 23551.985168343377,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_02_right_head",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 18482,
+            "solid_volume_mm3": 35005.113294972194,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_03_left_head",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 18482,
+            "solid_volume_mm3": 35005.11328897802,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_04_right_cap",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 988,
+            "solid_volume_mm3": 1453.376398807301,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_05_left_cap",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 988,
+            "solid_volume_mm3": 1453.3763988073008,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_06_mirror_cap_screw",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 9122,
+            "solid_volume_mm3": 451.7443426798706,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_07_mirror_cap_screw",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 9122,
+            "solid_volume_mm3": 451.7443426798706,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_08_mirror_cap_screw",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 9122,
+            "solid_volume_mm3": 451.7443426798706,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_09_mirror_cap_screw",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 9122,
+            "solid_volume_mm3": 451.7443426798706,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_10_clamp_screw",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 36026,
+            "solid_volume_mm3": 1618.7139011675122,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_11_clamp_screw",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 36026,
+            "solid_volume_mm3": 1618.7139011675122,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_12_end_stop_screw",
+            "is_valid": true,
+            "is_manifold_and_oriented": true,
+            "triangles": 6752,
+            "solid_volume_mm3": 1081.4206414342796,
+            "degenerate_faces": 0,
+            "maximum_local_vertex_error_mm": 0.0
+          }
+        ],
+        "build_translations": [
+          {
+            "instance_id": "V04_complete_build_01_rail",
+            "translation_mm": [
+              135.0,
+              46.0,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 0.0
+          },
+          {
+            "instance_id": "V04_complete_build_02_right_head",
+            "translation_mm": [
+              28.5,
+              89.09188079833984,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 1.9073486328125e-06
+          },
+          {
+            "instance_id": "V04_complete_build_03_left_head",
+            "translation_mm": [
+              142.0,
+              89.09188079833984,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 1.9073486328125e-06
+          },
+          {
+            "instance_id": "V04_complete_build_04_right_cap",
+            "translation_mm": [
+              16.50609588623047,
+              216.50608825683594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 7.62939453125e-06
+          },
+          {
+            "instance_id": "V04_complete_build_05_left_cap",
+            "translation_mm": [
+              139.89187622070312,
+              216.50608825683594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 7.62939453125e-06
+          },
+          {
+            "instance_id": "V04_complete_build_06_mirror_cap_screw",
+            "translation_mm": [
+              180.94749450683594,
+              84.94749450683594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 2.384185791015625e-06
+          },
+          {
+            "instance_id": "V04_complete_build_07_mirror_cap_screw",
+            "translation_mm": [
+              215.94749450683594,
+              84.94749450683594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 2.384185791015625e-06
+          },
+          {
+            "instance_id": "V04_complete_build_08_mirror_cap_screw",
+            "translation_mm": [
+              180.94749450683594,
+              119.94749450683594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 2.384185791015625e-06
+          },
+          {
+            "instance_id": "V04_complete_build_09_mirror_cap_screw",
+            "translation_mm": [
+              215.94749450683594,
+              119.94749450683594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 2.384185791015625e-06
+          },
+          {
+            "instance_id": "V04_complete_build_10_clamp_screw",
+            "translation_mm": [
+              183.46604919433594,
+              162.46604919433594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 4.291534423828125e-06
+          },
+          {
+            "instance_id": "V04_complete_build_11_clamp_screw",
+            "translation_mm": [
+              218.46604919433594,
+              162.46604919433594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 4.291534423828125e-06
+          },
+          {
+            "instance_id": "V04_complete_build_12_end_stop_screw",
+            "translation_mm": [
+              183.96604919433594,
+              202.96604919433594,
+              -0.0
+            ],
+            "maximum_translation_error_mm": 4.76837158203125e-06
+          }
+        ],
+        "placement": {
+          "pass": true,
+          "objects": [
+            {
+              "instance_id": "V04_complete_build_01_rail",
+              "part": "rail",
+              "min_xyz_mm": [
+                13.0,
+                44.0,
+                0.0
+              ],
+              "max_xyz_mm": [
+                257.0,
+                60.0,
+                14.0
+              ],
+              "size_mm": [
+                244.0,
+                16.0,
+                14.0
+              ],
+              "translation_mm": [
+                135.0,
+                46.0,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                8.0,
+                39.0,
+                262.0,
+                65.0
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_02_right_head",
+              "part": "right_head",
+              "min_xyz_mm": [
+                16.0,
+                79.99999809265137,
+                0.0
+              ],
+              "max_xyz_mm": [
+                74.5,
+                153.09188079833984,
+                49.0
+              ],
+              "size_mm": [
+                58.5,
+                73.09188270568848,
+                49.0
+              ],
+              "translation_mm": [
+                28.5,
+                89.09188079833984,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                11.0,
+                74.99999809265137,
+                79.5,
+                158.09188079833984
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_03_left_head",
+              "part": "left_head",
+              "min_xyz_mm": [
+                96.0,
+                79.99999809265137,
+                0.0
+              ],
+              "max_xyz_mm": [
+                154.5,
+                153.09188079833984,
+                49.0
+              ],
+              "size_mm": [
+                58.5,
+                73.09188270568848,
+                49.0
+              ],
+              "translation_mm": [
+                142.0,
+                89.09188079833984,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                91.0,
+                74.99999809265137,
+                159.5,
+                158.09188079833984
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_04_right_cap",
+              "part": "right_cap",
+              "min_xyz_mm": [
+                16.0,
+                180.99999237060547,
+                0.0
+              ],
+              "max_xyz_mm": [
+                60.39797592163086,
+                225.39797019958496,
+                4.0
+              ],
+              "size_mm": [
+                44.39797592163086,
+                44.39797782897949,
+                4.0
+              ],
+              "translation_mm": [
+                16.50609588623047,
+                216.50608825683594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                11.0,
+                175.99999237060547,
+                65.39797592163086,
+                230.39797019958496
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_05_left_cap",
+              "part": "left_cap",
+              "min_xyz_mm": [
+                95.99999618530273,
+                180.99999237060547,
+                0.0
+              ],
+              "max_xyz_mm": [
+                140.3979721069336,
+                225.39797019958496,
+                4.0
+              ],
+              "size_mm": [
+                44.39797592163086,
+                44.39797782897949,
+                4.0
+              ],
+              "translation_mm": [
+                139.89187622070312,
+                216.50608825683594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                90.99999618530273,
+                175.99999237060547,
+                145.3979721069336,
+                230.39797019958496
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_06_mirror_cap_screw",
+              "part": "mirror_cap_screw",
+              "min_xyz_mm": [
+                175.9999976158142,
+                79.99999761581421,
+                0.0
+              ],
+              "max_xyz_mm": [
+                185.89499139785767,
+                89.89499139785767,
+                14.0
+              ],
+              "size_mm": [
+                9.894993782043457,
+                9.894993782043457,
+                14.0
+              ],
+              "translation_mm": [
+                180.94749450683594,
+                84.94749450683594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                170.9999976158142,
+                74.99999761581421,
+                190.89499139785767,
+                94.89499139785767
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_07_mirror_cap_screw",
+              "part": "mirror_cap_screw",
+              "min_xyz_mm": [
+                210.9999976158142,
+                79.99999761581421,
+                0.0
+              ],
+              "max_xyz_mm": [
+                220.89499139785767,
+                89.89499139785767,
+                14.0
+              ],
+              "size_mm": [
+                9.894993782043457,
+                9.894993782043457,
+                14.0
+              ],
+              "translation_mm": [
+                215.94749450683594,
+                84.94749450683594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                205.9999976158142,
+                74.99999761581421,
+                225.89499139785767,
+                94.89499139785767
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_08_mirror_cap_screw",
+              "part": "mirror_cap_screw",
+              "min_xyz_mm": [
+                175.9999976158142,
+                114.99999761581421,
+                0.0
+              ],
+              "max_xyz_mm": [
+                185.89499139785767,
+                124.89499139785767,
+                14.0
+              ],
+              "size_mm": [
+                9.894993782043457,
+                9.894993782043457,
+                14.0
+              ],
+              "translation_mm": [
+                180.94749450683594,
+                119.94749450683594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                170.9999976158142,
+                109.99999761581421,
+                190.89499139785767,
+                129.89499139785767
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_09_mirror_cap_screw",
+              "part": "mirror_cap_screw",
+              "min_xyz_mm": [
+                210.9999976158142,
+                114.99999761581421,
+                0.0
+              ],
+              "max_xyz_mm": [
+                220.89499139785767,
+                124.89499139785767,
+                14.0
+              ],
+              "size_mm": [
+                9.894993782043457,
+                9.894993782043457,
+                14.0
+              ],
+              "translation_mm": [
+                215.94749450683594,
+                119.94749450683594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                205.9999976158142,
+                109.99999761581421,
+                225.89499139785767,
+                129.89499139785767
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_10_clamp_screw",
+              "part": "clamp_screw",
+              "min_xyz_mm": [
+                176.00000429153442,
+                155.00000429153442,
+                0.0
+              ],
+              "max_xyz_mm": [
+                190.93209409713745,
+                169.93209409713745,
+                19.0
+              ],
+              "size_mm": [
+                14.932089805603027,
+                14.932089805603027,
+                19.0
+              ],
+              "translation_mm": [
+                183.46604919433594,
+                162.46604919433594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                171.00000429153442,
+                150.00000429153442,
+                195.93209409713745,
+                174.93209409713745
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_11_clamp_screw",
+              "part": "clamp_screw",
+              "min_xyz_mm": [
+                211.00000429153442,
+                155.00000429153442,
+                0.0
+              ],
+              "max_xyz_mm": [
+                225.93209409713745,
+                169.93209409713745,
+                19.0
+              ],
+              "size_mm": [
+                14.932089805603027,
+                14.932089805603027,
+                19.0
+              ],
+              "translation_mm": [
+                218.46604919433594,
+                162.46604919433594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                206.00000429153442,
+                150.00000429153442,
+                230.93209409713745,
+                174.93209409713745
+              ]
+            },
+            {
+              "instance_id": "V04_complete_build_12_end_stop_screw",
+              "part": "end_stop_screw",
+              "min_xyz_mm": [
+                176.00000476837158,
+                195.00000476837158,
+                0.0
+              ],
+              "max_xyz_mm": [
+                191.9320936203003,
+                210.9320936203003,
+                11.600000381469727
+              ],
+              "size_mm": [
+                15.932088851928711,
+                15.932088851928711,
+                11.600000381469727
+              ],
+              "translation_mm": [
+                183.96604919433594,
+                202.96604919433594,
+                -0.0
+              ],
+              "reserved_xy_envelope_mm": [
+                171.00000476837158,
+                190.00000476837158,
+                196.9320936203003,
+                215.9320936203003
+              ]
+            }
+          ],
+          "pairwise_reserved_envelope_checks": 66,
+          "method": "Conservative XY bounding boxes expanded by 5 mm on each side; no overlaps.",
+          "nominal_build_volume_mm": [
+            270,
+            270,
+            270
+          ],
+          "scope": "Nominal build volume only; actual keep-outs, toolhead clearance, generated supports/brims and profile remain unverified."
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Topology checks do not prove absence of all geometric self-intersections.",
+    "Solid mesh volume is not sliced filament consumption.",
+    "5-mm reservations are conservative XY envelopes, not actual brim/support geometry.",
+    "Actual machine keep-outs, tool mappings, materials, temperatures and toolpaths are intentionally absent."
+  ],
+  "job_kind": "complete_build",
+  "job_selection": "Alternative to the eight-piece upgrade plate; choose one job for a build, not both.",
+  "publication_layout_summary": {
+    "pieces": 12,
+    "active_part_types": 8,
+    "test_pieces": 0,
+    "total_triangles": 159652,
+    "xy_min_mm": [
+      13.0,
+      44.0
+    ],
+    "xy_max_mm": [
+      257.0,
+      225.39797782897904
+    ],
+    "extent_xyz_mm": [
+      244.0,
+      181.39797782897904,
+      49.0
+    ],
+    "minimum_reserved_envelope_bed_margin_mm": 8.0,
+    "upgrade_3mf_unchanged": true,
+    "upgrade_3mf_sha256": "8a460a20c985c3606a249d20478053e517335d27fc762054375d2c561c045a1e",
+    "complete_3mf_sha256": "9ce6c65e17814a529219b8e41a3d22861eebad156f18b04b31ede9a061e5a218",
+    "machine_settings_or_gcode": false
+  },
+  "preview": {
+    "file": "layouts/V04_complete_build.top-view.png",
+    "sha256": "e6699f933a6c764193f0883d5c54143f07e23505ee67abc9dcb404f8efaa41f8",
+    "visual_check": "PASS: twelve labelled bounding envelopes, readable legend and all annotations visible; exact mesh geometry is in the 3MF."
+  },
+  "plan_verification": {
+    "default_registry_check": "PASS: both alternative jobs, separately reported as 8 and 12 pieces, with exact known layout inventory.",
+    "explicit_complete_plan_check": "PASS: one selected job with 12 pieces; known two-file layout inventory still enforced.",
+    "unexpected_layout_rejection": "PASS: an isolated temporary registry/layout directory containing an extra uppercase-extension .3MF was rejected before mesh loading; no probe file was added to the publication module."
+  }
+}

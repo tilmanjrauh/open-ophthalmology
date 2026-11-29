@@ -1,0 +1,21 @@
+{
+  "project": "Open Ophthalmology Hertel-style exophthalmometer",
+  "design_version": "V04",
+  "publication_version": "0.4.0",
+  "release_tag": "hertel-v0.4.0",
+  "publication_state": "prerelease",
+  "release_date": "2026-11-29",
+  "release_url": "https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/hertel-v0.4.0",
+  "tagged_source_url": "https://github.com/tilmanjrauh/open-ophthalmology/tree/hertel-v0.4.0/projects/hertel-exophthalmometer",
+  "current_testing_status": "../testing_status.json",
+  "physical_prototyping": "Confirmed by maintainer for V2\u2013V4; revisions based on physical testing.",
+  "clinical_testing": "Not yet performed.",
+  "quantitative_performance_specification": "Not assigned by the supplied evidence.",
+  "source_cad_sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
+  "thread_library_sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058",
+  "preserved_upgrade_plate_sha256": "8a460a20c985c3606a249d20478053e517335d27fc762054375d2c561c045a1e",
+  "source_stl_types": 13,
+  "full_build_pieces": 12,
+  "upgrade_pieces": 8,
+  "scope": "The complete-build layout and public documentation do not change the frozen V04 hardware geometry. Historical digital checks and physical observations retain distinct scopes."
+}

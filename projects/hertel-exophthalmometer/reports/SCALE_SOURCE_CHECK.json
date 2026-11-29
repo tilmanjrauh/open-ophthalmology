@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "Recovered original generator reproduces all four supplied SVG scale texts exactly; no physical calibration or PDF byte-identity claim.",
+  "generator": "design/make_scale_assets.py",
+  "generator_sha256": "93665716fa0b633667d7c74d5344db3608015927df05977be16784471da90615",
+  "checks": [
+    {
+      "file": "design/scales/mirror_scale_ascending.svg",
+      "generated_text_equals_supplied_svg": true,
+      "sha256": "a24eb47ed6f12b5a8e1adec0d1c3cfaf12ad748585911f175d1a80352fe9adcc"
+    },
+    {
+      "file": "design/scales/mirror_scale_descending.svg",
+      "generated_text_equals_supplied_svg": true,
+      "sha256": "bd7756552ce3e4b43738f38420f91b45d56a499dc45cd0bbd1226f84dac239b7"
+    },
+    {
+      "file": "design/scales/front_scale_ascending.svg",
+      "generated_text_equals_supplied_svg": true,
+      "sha256": "2124f231e2b4ab92dcae81a1ca5658e7700b74f25a918cfbd467298c0933f8f8"
+    },
+    {
+      "file": "design/scales/front_scale_descending.svg",
+      "generated_text_equals_supplied_svg": true,
+      "sha256": "ee8a8541a70d65b08478752820e93b43cd4d8c2d4ce35cbbd954e2e5d96984b3"
+    }
+  ]
+}

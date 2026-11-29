@@ -1,0 +1,96 @@
+{
+  "project": "Open Ophthalmology Hertel V04",
+  "entries": [
+    {
+      "reported_date": "2026-11-29",
+      "source": "Maintainer-reported development feedback",
+      "test_type": "User-reported qualitative physical thread-fit-block comparison",
+      "thread_size_interpretation": "The user's '0.1 and 0.8' is interpreted as the two existing coupon rows D10 and D8 (nominal 10-mm and 8-mm custom threads). This is an interpretation of the size names, not a diameter measurement.",
+      "results_for_both_rows": [
+        {
+          "label": "0.35",
+          "nominal_diametral_allowance_mm": 0.35,
+          "user_assessment": "A bit too tight"
+        },
+        {
+          "label": "0.50",
+          "nominal_diametral_allowance_mm": 0.5,
+          "user_assessment": "Best fit",
+          "selected": true
+        },
+        {
+          "label": "0.65",
+          "nominal_diametral_allowance_mm": 0.65,
+          "user_assessment": "A bit too loose"
+        }
+      ],
+      "decision": "Retain the existing 0.50-mm diametral defaults for both thread sizes for the tested printing setup.",
+      "retained_cad_parameters": {
+        "thread_clearance_d": 0.5,
+        "end_thread_clearance_d": 0.5
+      },
+      "equivalent_nominal_radial_offset_mm": 0.25,
+      "geometry_change_required": false,
+      "process_context": "Snapmaker U1 project. Exact material, nozzle, layer height, slicer profile and test repetitions were not specified in this feedback.",
+      "scope": "Qualitative coupon fit only. Allowances are CAD settings, not measured printed gaps. Complete assembly function, retention, durability and optical performance were not assessed by this report.",
+      "date_scope": "Date recorded in project documentation, not necessarily the date of the physical print."
+    },
+    {
+      "reported_date": "2026-11-29",
+      "source": "Maintainer-reported development feedback",
+      "test_type": "Prototype experience and requested revision scope",
+      "user_reported_history": "The user reports having printed both V2 and V3 and is otherwise really happy with the prototype.",
+      "requested_version": "V3.5",
+      "requested_changes": [
+        "Remove the short-stemmed fit fixture from the package.",
+        "Make only the two moving-head clamp thumb screws really grippy without otherwise changing them."
+      ],
+      "explicitly_unchanged": "End-stop screw; the user notes it is normally installed once. Other successful prototype geometry is to remain unchanged.",
+      "decision": "Remove the fixture and add clamp-knob side texture only; retain the confirmed 0.50-mm thread settings for both sizes.",
+      "date_scope": "Date recorded in project documentation, not necessarily the date of the physical print.",
+      "original_authoring_status_new_grip_physically_tested": false
+    },
+    {
+      "reported_date": "2026-11-29",
+      "source": "Maintainer-reported development feedback",
+      "test_type": "Qualitative head/rail fit and requested V3.5 adjustment",
+      "user_report": "Vertical fit is good. Horizontal play allows slight rotation around the off-centre vertical clamp after tightening, described as less than a millimetre; this was not noticed with the V2 wedge/clip seating.",
+      "measurement_scope": "No measured gap, defined observation point, force, rail dimensions or calibrated displacement was supplied.",
+      "decision": "Reduce per-side horizontal/Y clearance from0.30 to0.15 mm, separating it from unchanged per-side vertical/Z clearance0.30 mm. Nominal passage12.30 by8.60 mm. Re-export only the two heads.",
+      "preserved": "Rail, grippy clamp screws, end-stop screw, caps, optical/contact features, vertical guide floor/roof, and0.50-mm diametral thread settings.",
+      "expected_effect": "Reduced available horizontal/yaw slack; not a positive preload or established zero-play result.",
+      "date_scope": "Date recorded in project documentation, not necessarily the date of the physical print.",
+      "original_authoring_status_physically_checked_after_change": false
+    },
+    {
+      "reported_date": "2026-11-29",
+      "source": "Maintainer-reported development feedback",
+      "test_type": "Qualitative snap failure report and requested V04 revision",
+      "user_report": "The top mirror clips are broken on the newest printed prototype. The existing printed screw solution works well. The user wants screw retention for these caps, with normal grip and the same 0.50 allowance.",
+      "scope_of_failure_report": "Exact failure location, load, material/process and exact newest printed release were not supplied. Do not infer which snap feature broke.",
+      "requested_changes": [
+        "Consolidate preceding improvements into V04.",
+        "Make printed screw-retained mirror caps the default, with the snap version optional.",
+        "Use the original normal grip on cap screws; no aggressive clamp texture is needed.",
+        "Use 0.50-mm thread allowance.",
+        "Supply one plate with only revised sliding heads, mirror caps and their cap screws."
+      ],
+      "reuse": "Existing V3 rail/stem, two V3 clamp thumb screws and end-stop screw; existing optical media if suitable.",
+      "implementation": "Two screws per cap, four identical custom right-handed nominal D6/pitch-2 screws total. Female allowance 0.50 mm diametral. Preserve 0.15-mm per-side Y and 0.30-mm per-side Z head-guide clearances. Keep optional matched snap meshes outside the default eight-item plate.",
+      "physical_scope": "Specific prior coupon preference covers the D10/D8 rows. The current maintainer clarification confirms physical prototype testing through V04; a quantitative per-feature dataset is not supplied.",
+      "date_scope": "Date recorded in project documentation, not necessarily the date of the physical print."
+    },
+    {
+      "reported_date": "2026-11-29",
+      "source": "Maintainer clarification for publication",
+      "test_type": "Current project-level physical-development status",
+      "statement": "V2 through V4 were physically prototyped and tested, and the changes were introduced in response to those physical revisions. They have not yet been tested clinically.",
+      "physical_prototyping_confirmed": true,
+      "clinical_testing_performed": false,
+      "quantitative_accuracy_dataset_supplied": false,
+      "scope": "This supersedes earlier global authoring-time wording that the new revisions had not been physically tested. It does not invent a separate measured result for each feature."
+    }
+  ],
+  "publication_status": "Physical prototype testing and revisions through V2–V4 confirmed by the maintainer; clinical validation pending.",
+  "current_status_reference": "../testing_status.json"
+}
