@@ -1,0 +1,102 @@
+{
+  "thread_library": "../../design/cad/printed_threads.scad",
+  "thread_library_sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058",
+  "openscad_version": "2021.01",
+  "cases": [
+    {
+      "name": "male_d10_l14",
+      "source": "probes/male_d10_l14.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "male_d8_l76_phase37",
+      "source": "probes/male_d8_l76_phase37.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "dual_block",
+      "source": "probes/dual_block.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "cutter_d8_l76",
+      "source": "probes/cutter_d8_l76.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "fit_d10_c35",
+      "source": "probes/fit_d10_c35.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "fit_d10_c50",
+      "source": "probes/fit_d10_c50.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "fit_d10_c65",
+      "source": "probes/fit_d10_c65.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "motion_d10_beta67",
+      "source": "probes/motion_d10_beta67.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "motion_d10_beta137",
+      "source": "probes/motion_d10_beta137.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "positive_control_d10",
+      "source": "probes/positive_control_d10.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "fit_d8_c35",
+      "source": "probes/fit_d8_c35.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "fit_d8_c50",
+      "source": "probes/fit_d8_c50.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "fit_d8_c65",
+      "source": "probes/fit_d8_c65.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "motion_d8_beta67",
+      "source": "probes/motion_d8_beta67.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "motion_d8_beta137",
+      "source": "probes/motion_d8_beta137.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "positive_control_d8",
+      "source": "probes/positive_control_d8.scad",
+      "export_format": "binstl"
+    },
+    {
+      "name": "male_raw",
+      "source": "probes/male_raw.scad",
+      "export_format": "asciistl"
+    },
+    {
+      "name": "male_coupon",
+      "source": "probes/male_coupon.scad",
+      "export_format": "asciistl"
+    },
+    {
+      "name": "nut_050",
+      "source": "probes/nut_050.scad",
+      "export_format": "binstl"
+    }
+  ]
+}
