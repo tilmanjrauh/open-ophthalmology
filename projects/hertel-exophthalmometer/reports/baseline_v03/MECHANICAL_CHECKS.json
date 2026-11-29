@@ -1,0 +1,226 @@
+{
+  "source_sha256": "3d7dc5c1c7c925650d7cf3a993196ddd5a5bb96410de78bc16873f0ab9c78889",
+  "threads_sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058",
+  "results": [
+    {
+      "name": "head_mirror",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "cap_mirror",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "cap_seated",
+      "returncode": 0,
+      "empty": false,
+      "triangles": 464,
+      "signed_volume_mm3": -4.547473508864641e-12,
+      "min_xyz": [
+        8.69335,
+        -8.89188,
+        49.0
+      ],
+      "max_xyz": [
+        43.8919,
+        26.3066,
+        49.0
+      ],
+      "expected": "contact only; zero volume within numerical tolerance"
+    },
+    {
+      "name": "cap_lift_024",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "cap_lift_030",
+      "returncode": 0,
+      "empty": false,
+      "triangles": 1304,
+      "signed_volume_mm3": 0.5012103959700008,
+      "min_xyz": [
+        10.636,
+        -7.09188,
+        50.25
+      ],
+      "max_xyz": [
+        42.0919,
+        24.364,
+        50.65
+      ],
+      "expected": "intentional retention interference"
+    },
+    {
+      "name": "head_rail",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "clamp_right_seated",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "clamp_left_seated",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "clamp_right_lift_1",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "rail_endstop_seated",
+      "returncode": 0,
+      "empty": false,
+      "triangles": 512,
+      "signed_volume_mm3": 1.5158245029548803e-13,
+      "min_xyz": [
+        108.601,
+        0.0,
+        8.0
+      ],
+      "max_xyz": [
+        122.0,
+        12.0,
+        8.0
+      ],
+      "expected": "contact only; zero volume within numerical tolerance"
+    },
+    {
+      "name": "head_film",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "forward_keepout",
+      "returncode": 0,
+      "empty": false,
+      "triangles": 8,
+      "signed_volume_mm3": 1.3831898589463283e-12,
+      "min_xyz": [
+        4.0,
+        44.48,
+        19.0
+      ],
+      "max_xyz": [
+        36.0,
+        59.6,
+        27.0
+      ],
+      "expected": "contact only; zero volume within numerical tolerance"
+    },
+    {
+      "name": "incoming_keepout",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "heads_base90",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "right_stop_base120",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "fixture_cap",
+      "returncode": 0,
+      "empty": false,
+      "triangles": 464,
+      "signed_volume_mm3": -1.5537201155287523e-12,
+      "min_xyz": [
+        8.69335,
+        -8.89188,
+        13.0
+      ],
+      "max_xyz": [
+        43.8919,
+        26.3066,
+        13.0
+      ],
+      "expected": "contact only; zero volume within numerical tolerance"
+    },
+    {
+      "name": "cap_print",
+      "returncode": 0,
+      "empty": false,
+      "triangles": 1348,
+      "signed_volume_mm3": 1424.1456389741418,
+      "min_xyz": [
+        -0.506096,
+        -35.5061,
+        0.0
+      ],
+      "max_xyz": [
+        43.8919,
+        8.89188,
+        4.0
+      ],
+      "unsupported_downward_area_beyond45_mm2": 3.785942814713755e-05,
+      "unsupported_triangles_beyond45": 3,
+      "steepest_nonbed_downward_normal_z": -0.7130725429250472,
+      "minimum_nonbed_normal_z_for_facets_over_0p001_mm2": -0.7069435055206866,
+      "note": "Three tiny finite-precision tessellation slivers total 0.00003786 mm\u00b2; no meaningful facet above the bed exceeds a 45-degree downward slope.",
+      "expected": "orientation mesh; not an intersection"
+    },
+    {
+      "name": "head_rail_rearseated",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    },
+    {
+      "name": "right_stop_base120_rearseated",
+      "returncode": 1,
+      "empty": true,
+      "intersection_volume_mm3": 0.0,
+      "expected": "clear"
+    }
+  ],
+  "note": "Affected clamp/head and thread entry cases rerun after adding plain upper shaft clearance and rotating female-entry chamfer facets. Other check geometries unchanged.",
+  "rounded_contact_mesh": {
+    "nominal_datum_y_mm": 0.0,
+    "front_facet_y_mm": 0.00616455,
+    "min_xyz_mm": [
+      -4.99383,
+      0.00616455,
+      3.50616
+    ],
+    "max_xyz_mm": [
+      4.99383,
+      6.99383,
+      13.9938
+    ],
+    "note": "Faceted sphere approximation shifts the nominal contact plane by approximately 6 micrometres. This is documented; frozen geometry was not changed."
+  }
+}

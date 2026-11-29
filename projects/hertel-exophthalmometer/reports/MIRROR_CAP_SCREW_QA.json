@@ -1,0 +1,935 @@
+{
+  "design_version": "Hertel V04 - screw-retained mirror caps",
+  "date": "2026-11-29",
+  "status": "PASS: targeted digital cap-fastening checks",
+  "scope": "Five new default meshes: two heads, two caps and one common cap-screw type, printed four times. Default upgrade plate has eight pieces and reuses the existing rail/head clamps/end stop. No physical V04 fit, tightening-force, wear or optical validation is claimed.",
+  "current_source": {
+    "path": "design/cad/hertel_bench_v04.scad",
+    "sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
+    "dependency": {
+      "path": "design/cad/printed_threads.scad",
+      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+    },
+    "openscad_version": "OpenSCAD version 2021.01"
+  },
+  "baseline": {
+    "release": "Latest V3.5 lateral-fit release",
+    "source_sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+  },
+  "new_cap_fastening_dimensions_mm": {
+    "pillar_diameter": 10,
+    "pillar_local_u_positions": [
+      -18,
+      18
+    ],
+    "pillar_local_n": 9,
+    "shoulder_z": 49,
+    "cap_roof_z": 53,
+    "cap_height": 4,
+    "cap_through_hole_diameter": 6.5,
+    "custom_thread_major_diameter": 6,
+    "thread_pitch": 2,
+    "radial_thread_depth": 0.75,
+    "male_minor_diameter": 4.5,
+    "female_diametral_allowance": 0.5,
+    "female_minor_radius": 2.5,
+    "female_major_radius": 3.25,
+    "female_top_entry_chamfer": 0.8,
+    "entry_chamfer_convention": "Measured from the female minor radius, as in the unchanged thread library.",
+    "female_mouth_radius_at_shoulder": 3.3,
+    "minimum_nominal_post_wall_at_mouth": 1.7,
+    "nominal_post_wall_at_thread_major": 1.75,
+    "blind_bore_z": [
+      41,
+      49
+    ],
+    "blind_bore_depth": 8,
+    "shaft_length": 11,
+    "screw_tip_seated_z": 42,
+    "nominal_insertion_length": 7,
+    "nominal_bottom_margin": 1,
+    "male_tip_leadin": 0.8,
+    "conservative_full_profile_engagement_length": 5.4,
+    "conservative_full_profile_turns": 2.7,
+    "normal_scalloped_knob_diameter": 10,
+    "knob_height": 3,
+    "total_screw_length": 14,
+    "knob_flat_bearing_outer_radius": 4.4,
+    "minimum_nominal_radial_bearing_width": 1.15,
+    "nominal_boss_wall_at_cap_throughhole": 1.55
+  },
+  "measured_axial_checks": {
+    "blind_floors": [
+      {
+        "side": "right",
+        "pillar_u_mm": -18,
+        "centre_xy_mm": [
+          13.63603896932107,
+          -4.091883092036785
+        ],
+        "measured_blind_floor_z_mm": 41.0,
+        "floor_face_triangles": 178
+      },
+      {
+        "side": "right",
+        "pillar_u_mm": 18,
+        "centre_xy_mm": [
+          39.09188309203678,
+          21.36396103067893
+        ],
+        "measured_blind_floor_z_mm": 41.0,
+        "floor_face_triangles": 178
+      },
+      {
+        "side": "left",
+        "pillar_u_mm": -18,
+        "centre_xy_mm": [
+          -13.63603896932107,
+          -4.091883092036785
+        ],
+        "measured_blind_floor_z_mm": 41.0,
+        "floor_face_triangles": 178
+      },
+      {
+        "side": "left",
+        "pillar_u_mm": 18,
+        "centre_xy_mm": [
+          -39.09188309203678,
+          21.36396103067893
+        ],
+        "measured_blind_floor_z_mm": 41.0,
+        "floor_face_triangles": 178
+      }
+    ],
+    "seated_tip_z_mm": 42.0,
+    "tip_to_blind_floor_gap_mm": 1.0,
+    "glass_ceiling_checks": [
+      {
+        "side": "right",
+        "nominal_ceiling_z_mm": 50.8,
+        "exported_mesh_ceiling_z_mm": 50.79999923706055,
+        "nominal_glass_top_z_mm": 50.0,
+        "nominal_top_gap_mm": 0.8,
+        "exported_mesh_top_gap_mm": 0.7999992370605469,
+        "same_as_baseline": true
+      },
+      {
+        "side": "left",
+        "nominal_ceiling_z_mm": 50.8,
+        "exported_mesh_ceiling_z_mm": 50.79999923706055,
+        "nominal_glass_top_z_mm": 50.0,
+        "nominal_top_gap_mm": 0.8,
+        "exported_mesh_top_gap_mm": 0.7999992370605469,
+        "same_as_baseline": true
+      }
+    ]
+  },
+  "mating_phase_and_hand": {
+    "all_female_bores": "Custom right-handed; bores are freshly cut after body reflection.",
+    "positioning": "pillar_world() computes final XY points; helical cutters/screws use translations and proper rotations only. The reflecting uv()/handed() transforms do not enclose new helical geometry.",
+    "seated_rotation_degrees": 180,
+    "relation": "rotation_degrees = 360 * (tip_z - 41) / 2",
+    "tested_release_motion": {
+      "positive_axial_lift_mm": 0.5,
+      "additional_rotation_degrees": 90
+    },
+    "male_print_orientation": "Knob down, shaft up via a 180-degree X rotation (determinant +1), preserving handedness.",
+    "not_an_ISO_thread": true
+  },
+  "source_preservation": {
+    "all_preexisting_global_assignments_unchanged": true,
+    "unchanged_module_bodies": [
+      "base_footprint",
+      "clamp_grip",
+      "clamp_knurl_cut_mask",
+      "clamp_screw_placed",
+      "clamp_screw_print",
+      "clamp_screw_shape",
+      "clamp_thread_cut",
+      "end_stop_placed",
+      "end_stop_screw_print",
+      "end_stop_screw_shape",
+      "film_slots",
+      "front_support_blank",
+      "grip",
+      "guide_body",
+      "handed",
+      "mirror_pocket",
+      "mirror_preview",
+      "prism_x",
+      "rail",
+      "rail_passage",
+      "rounded_contact",
+      "snap_stud",
+      "supported_studs",
+      "thread_with_lower_leadin",
+      "uv"
+    ],
+    "new_thread_library_code": false,
+    "cap_screw_grip": "Existing grip() function, unchanged; aggressive clamp_grip() is not used for cap screws.",
+    "old_clamp_grip_and_thread_geometry_unchanged": true,
+    "guide_allowances_Y_Z_per_side_mm": [
+      0.15,
+      0.3
+    ],
+    "guide_floor_roof_z_mm": [
+      2.0,
+      10.6
+    ],
+    "existing_clamp_and_end_thread_allowances_mm": [
+      0.5,
+      0.5
+    ],
+    "head_change_confinement": "Plain pillars reproduce the former solid pillars up to Z=49; only snap studs above Z=49 are removed, and new blind bores are subtracted in the existing pillars from Z=41 upward. No new material or cuts affect the head below Z=41.",
+    "retained_working_interfaces": "Original rail passage, clamp threading/tip/knob, contact lug, film supports/slots and lower mirror groove lie in unchanged geometry; their defining modules and parameters are preserved.",
+    "optical_datums": "Mirror/film coordinates, mirror lower seat, cap mirror ceiling and contact datum remain unchanged."
+  },
+  "optional_snap_preservation": {
+    "source_branch_equivalence_verified": true,
+    "method": "Static normalization of snaps=true branches reproduces the preceding head-body, threaded head, cap-body and roof-down cap-print constructions; all preexisting globals and thread library are unchanged.",
+    "snapshot_STLs": "Four optional *_snap STL files are byte-identical copies of the preceding V3.5 meshes.",
+    "selectors": [
+      "right_head_snap",
+      "left_head_snap",
+      "right_cap_snap",
+      "left_cap_snap",
+      "assembly_snap",
+      "exploded_snap"
+    ],
+    "default_mode": "Screw-retained caps"
+  },
+  "new_default_meshes": [
+    {
+      "part": "right_head",
+      "path": "design/stl/right_head.stl",
+      "sha256": "28619a122ed1f2a4f24bcf3833b1ee4cef88ba9ebdb282748c25b36535105969",
+      "file_size_bytes": 924184,
+      "mesh": {
+        "vertices": 9239,
+        "triangles": 18482,
+        "min_xyz_mm": [
+          -12.5,
+          -9.091882705688477,
+          0.0
+        ],
+        "max_xyz_mm": [
+          46.0,
+          64.0,
+          49.0
+        ],
+        "size_mm": [
+          58.5,
+          73.09188270568848,
+          49.0
+        ],
+        "signed_volume_mm3": 35005.113294972194,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_mesh_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 9239,
+        "triangle_count": 18482
+      },
+      "export": {
+        "part": "right_head",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "--hardwarnings",
+          "-D",
+          "part=\"right_head\"",
+          "-o",
+          "design/stl/right_head.stl",
+          "design/cad/hertel_bench_v04.scad"
+        ],
+        "working_directory": "Package root",
+        "source_sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 55\nGeometry cache size in bytes: 2049712\nCGAL Polyhedrons in cache: 16\nCGAL cache size in bytes: 87506576\nTotal rendering time: 0:00:28.355\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     9239\n   Halfedges:   39872\n   Edges:       19936\n   Halffacets:  21418\n   Facets:      10709\n   Volumes:         2\n"
+      }
+    },
+    {
+      "part": "left_head",
+      "path": "design/stl/left_head.stl",
+      "sha256": "13ca4d26d76575cfe80683b708c8f117db190d92c6e79b44fa1e36226e32ad05",
+      "file_size_bytes": 924184,
+      "mesh": {
+        "vertices": 9239,
+        "triangles": 18482,
+        "min_xyz_mm": [
+          -46.0,
+          -9.091882705688477,
+          0.0
+        ],
+        "max_xyz_mm": [
+          12.5,
+          64.0,
+          49.0
+        ],
+        "size_mm": [
+          58.5,
+          73.09188270568848,
+          49.0
+        ],
+        "signed_volume_mm3": 35005.11328897802,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_mesh_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 9239,
+        "triangle_count": 18482
+      },
+      "export": {
+        "part": "left_head",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "--hardwarnings",
+          "-D",
+          "part=\"left_head\"",
+          "-o",
+          "design/stl/left_head.stl",
+          "design/cad/hertel_bench_v04.scad"
+        ],
+        "working_directory": "Package root",
+        "source_sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 55\nGeometry cache size in bytes: 2049712\nCGAL Polyhedrons in cache: 17\nCGAL cache size in bytes: 89715936\nTotal rendering time: 0:00:24.729\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     9239\n   Halfedges:   39872\n   Edges:       19936\n   Halffacets:  21418\n   Facets:      10709\n   Volumes:         2\n"
+      }
+    },
+    {
+      "part": "right_cap",
+      "path": "design/stl/right_cap.stl",
+      "sha256": "b56365078a83be3f394bf7876eda6bc1f55c32edc96bf2b13a30441ec251790e",
+      "file_size_bytes": 49484,
+      "mesh": {
+        "vertices": 492,
+        "triangles": 988,
+        "min_xyz_mm": [
+          -0.5060958862304688,
+          -35.50609588623047,
+          0.0
+        ],
+        "max_xyz_mm": [
+          43.89188003540039,
+          8.891881942749023,
+          4.0
+        ],
+        "size_mm": [
+          44.39797592163086,
+          44.39797782897949,
+          4.0
+        ],
+        "signed_volume_mm3": 1453.376398807301,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_mesh_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 492,
+        "triangle_count": 988
+      },
+      "export": {
+        "part": "right_cap",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "--hardwarnings",
+          "-D",
+          "part=\"right_cap\"",
+          "-o",
+          "design/stl/right_cap.stl",
+          "design/cad/hertel_bench_v04.scad"
+        ],
+        "working_directory": "Package root",
+        "source_sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 23\nGeometry cache size in bytes: 143856\nCGAL Polyhedrons in cache: 10\nCGAL cache size in bytes: 4386048\nTotal rendering time: 0:00:02.093\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      492\n   Halfedges:    1476\n   Edges:         738\n   Halffacets:    498\n   Facets:        249\n   Volumes:         2\n"
+      }
+    },
+    {
+      "part": "left_cap",
+      "path": "design/stl/left_cap.stl",
+      "sha256": "d817a41e453641d00cb8ba15dd2548f445817b14e8fccdf743bd5d21d75fefb1",
+      "file_size_bytes": 49484,
+      "mesh": {
+        "vertices": 492,
+        "triangles": 988,
+        "min_xyz_mm": [
+          -43.89188003540039,
+          -35.50609588623047,
+          0.0
+        ],
+        "max_xyz_mm": [
+          0.5060958862304688,
+          8.891881942749023,
+          4.0
+        ],
+        "size_mm": [
+          44.39797592163086,
+          44.39797782897949,
+          4.0
+        ],
+        "signed_volume_mm3": 1453.3763988073008,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_mesh_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 492,
+        "triangle_count": 988
+      },
+      "export": {
+        "part": "left_cap",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "--hardwarnings",
+          "-D",
+          "part=\"left_cap\"",
+          "-o",
+          "design/stl/left_cap.stl",
+          "design/cad/hertel_bench_v04.scad"
+        ],
+        "working_directory": "Package root",
+        "source_sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 23\nGeometry cache size in bytes: 143856\nCGAL Polyhedrons in cache: 11\nCGAL cache size in bytes: 5095632\nTotal rendering time: 0:00:01.936\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      492\n   Halfedges:    1476\n   Edges:         738\n   Halffacets:    498\n   Facets:        249\n   Volumes:         2\n"
+      }
+    },
+    {
+      "part": "mirror_cap_screw",
+      "path": "design/stl/mirror_cap_screw.stl",
+      "sha256": "8fe0170401fc6156fce14bb1b86ae2789e15ec7ea378f33a32d46e251ae61ff6",
+      "file_size_bytes": 456184,
+      "mesh": {
+        "vertices": 4563,
+        "triangles": 9122,
+        "min_xyz_mm": [
+          -4.9474968910217285,
+          -4.9474968910217285,
+          0.0
+        ],
+        "max_xyz_mm": [
+          4.9474968910217285,
+          4.9474968910217285,
+          14.0
+        ],
+        "size_mm": [
+          9.894993782043457,
+          9.894993782043457,
+          14.0
+        ],
+        "signed_volume_mm3": 451.7443426798706,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_mesh_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 4563,
+        "triangle_count": 9122
+      },
+      "export": {
+        "part": "mirror_cap_screw",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "--hardwarnings",
+          "-D",
+          "part=\"mirror_cap_screw\"",
+          "-o",
+          "design/stl/mirror_cap_screw.stl",
+          "design/cad/hertel_bench_v04.scad"
+        ],
+        "working_directory": "Package root",
+        "source_sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 23\nGeometry cache size in bytes: 477160\nCGAL Polyhedrons in cache: 9\nCGAL cache size in bytes: 34334352\nTotal rendering time: 0:00:12.037\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     4565\n   Halfedges:   16852\n   Edges:        8426\n   Halffacets:   7728\n   Facets:       3864\n   Volumes:         2\n"
+      }
+    }
+  ],
+  "carried_forward_meshes": [
+    {
+      "path": "design/stl/right_head_snap.stl",
+      "baseline_path": "design/stl/right_head.stl",
+      "sha256": "c6af371b3f830141c5152283d05df247650c2bad045a75ca9abd7ab5248748c8",
+      "byte_identical": true
+    },
+    {
+      "path": "design/stl/left_head_snap.stl",
+      "baseline_path": "design/stl/left_head.stl",
+      "sha256": "7d4696f4fa3a091bdc879d40b408edb5d3295af2a028d13aedb5f1ba942a427b",
+      "byte_identical": true
+    },
+    {
+      "path": "design/stl/right_cap_snap.stl",
+      "baseline_path": "design/stl/right_cap.stl",
+      "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9",
+      "byte_identical": true
+    },
+    {
+      "path": "design/stl/left_cap_snap.stl",
+      "baseline_path": "design/stl/left_cap.stl",
+      "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608",
+      "byte_identical": true
+    },
+    {
+      "path": "design/stl/rail.stl",
+      "baseline_path": "design/stl/rail.stl",
+      "sha256": "febf63f2a74d52fe151552621af43b217ddc264dae8461e845e140dea6577ce8",
+      "byte_identical": true
+    },
+    {
+      "path": "design/stl/clamp_screw.stl",
+      "baseline_path": "design/stl/clamp_screw.stl",
+      "sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7",
+      "byte_identical": true
+    },
+    {
+      "path": "design/stl/end_stop_screw.stl",
+      "baseline_path": "design/stl/end_stop_screw.stl",
+      "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a",
+      "byte_identical": true
+    },
+    {
+      "path": "design/stl/thread_fit_block.stl",
+      "baseline_path": "design/stl/thread_fit_block.stl",
+      "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08",
+      "byte_identical": true
+    }
+  ],
+  "targeted_diagnostics": {
+    "file": "reports/mirror_cap_checks.scad",
+    "sha256": "8c74987ab020bb68d037a070bd165c8d07b72bb7f08896a070cc3f8f6edfa8b4",
+    "all_pass": true,
+    "case_count": 11,
+    "empty_clearance_cases": 6,
+    "planar_contact_cases": 4,
+    "positive_controls": 1,
+    "cases": [
+      {
+        "check": "right_threads_seated",
+        "expected": "empty",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"right_threads_seated\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/right_threads_seated.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Geometries in cache: 7\nGeometry cache size in bytes: 5272472\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 22588288\nTotal rendering time: 0:00:17.050\nCurrent top level object is empty.\n",
+        "result": "empty",
+        "pass": true
+      },
+      {
+        "check": "left_threads_seated",
+        "expected": "empty",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"left_threads_seated\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/left_threads_seated.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Geometries in cache: 7\nGeometry cache size in bytes: 5272472\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 22588288\nTotal rendering time: 0:00:17.132\nCurrent top level object is empty.\n",
+        "result": "empty",
+        "pass": true
+      },
+      {
+        "check": "right_threads_lift_0p5",
+        "expected": "empty",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"right_threads_lift_0p5\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/right_threads_lift_0p5.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Geometries in cache: 7\nGeometry cache size in bytes: 5272472\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 22588288\nTotal rendering time: 0:00:19.787\nCurrent top level object is empty.\n",
+        "result": "empty",
+        "pass": true
+      },
+      {
+        "check": "left_threads_lift_0p5",
+        "expected": "empty",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"left_threads_lift_0p5\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/left_threads_lift_0p5.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Geometries in cache: 7\nGeometry cache size in bytes: 5272472\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 22586560\nTotal rendering time: 0:00:19.570\nCurrent top level object is empty.\n",
+        "result": "empty",
+        "pass": true
+      },
+      {
+        "check": "right_wrong_phase_control",
+        "expected": "positive",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"right_wrong_phase_control\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/right_wrong_phase_control.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 7\nGeometry cache size in bytes: 5272472\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 44103264\nTotal rendering time: 0:00:20.459\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:    12014\n   Halfedges:   45800\n   Edges:       22900\n   Halffacets:  21780\n   Facets:      10890\n   Volumes:         3\n",
+        "diagnostic_mesh_stats": {
+          "vertices": 11423,
+          "triangles": 22838,
+          "min_xyz_mm": [
+            10.636038780212402,
+            -7.091882705688477,
+            42.29866027832031
+          ],
+          "max_xyz_mm": [
+            42.091880798339844,
+            24.36396026611328,
+            48.70160675048828
+          ],
+          "size_mm": [
+            31.45584201812744,
+            31.455842971801758,
+            6.402946472167969
+          ],
+          "signed_volume_mm3": 25.42229286543589,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_oriented_edges": 0,
+          "connected_shells": 2,
+          "degenerate_faces": 51,
+          "duplicate_faces": 0,
+          "topology_pass": false
+        },
+        "result": "positive-volume wrong-phase interference",
+        "pass": true
+      },
+      {
+        "check": "right_cap_post_contact",
+        "expected": "contact49",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"right_cap_post_contact\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/right_cap_post_contact.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 4\nGeometry cache size in bytes: 1544720\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 325792\nTotal rendering time: 0:00:07.854\n   Top level object is a 3D object:\n   Simple:         no\n   Vertices:      508\n   Halfedges:    1016\n   Edges:         508\n   Halffacets:      4\n   Facets:          2\n   Volumes:         1\nWARNING: Object may not be a valid 2-manifold and may need repair!\nEXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair\n",
+        "diagnostic_mesh_stats": {
+          "vertices": 508,
+          "triangles": 1016,
+          "min_xyz_mm": [
+            8.693354606628418,
+            -8.891881942749023,
+            49.0
+          ],
+          "max_xyz_mm": [
+            43.89188003540039,
+            26.306644439697266,
+            49.0
+          ],
+          "size_mm": [
+            35.19852542877197,
+            35.19852638244629,
+            0.0
+          ],
+          "signed_volume_mm3": 0.0,
+          "boundary_or_nonmanifold_edges": 448,
+          "inconsistent_oriented_edges": 0,
+          "connected_shells": 2,
+          "degenerate_faces": 0,
+          "duplicate_faces": 444,
+          "topology_pass": false
+        },
+        "result": "intended zero-thickness planar contact",
+        "warning_interpretation": "The contact diagnostic is a 2D surface, not a manufacturing mesh; its non-manifold export warning does not apply to the source part solids.",
+        "pass": true
+      },
+      {
+        "check": "left_cap_post_contact",
+        "expected": "contact49",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"left_cap_post_contact\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/left_cap_post_contact.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 4\nGeometry cache size in bytes: 1544720\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 325792\nTotal rendering time: 0:00:08.012\n   Top level object is a 3D object:\n   Simple:         no\n   Vertices:      508\n   Halfedges:    1016\n   Edges:         508\n   Halffacets:      4\n   Facets:          2\n   Volumes:         1\nWARNING: Object may not be a valid 2-manifold and may need repair!\nEXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair\n",
+        "diagnostic_mesh_stats": {
+          "vertices": 508,
+          "triangles": 1016,
+          "min_xyz_mm": [
+            -43.89188003540039,
+            -8.891881942749023,
+            49.0
+          ],
+          "max_xyz_mm": [
+            -8.693354606628418,
+            26.306644439697266,
+            49.0
+          ],
+          "size_mm": [
+            35.19852542877197,
+            35.19852638244629,
+            0.0
+          ],
+          "signed_volume_mm3": 0.0,
+          "boundary_or_nonmanifold_edges": 462,
+          "inconsistent_oriented_edges": 0,
+          "connected_shells": 2,
+          "degenerate_faces": 0,
+          "duplicate_faces": 458,
+          "topology_pass": false
+        },
+        "result": "intended zero-thickness planar contact",
+        "warning_interpretation": "The contact diagnostic is a 2D surface, not a manufacturing mesh; its non-manifold export warning does not apply to the source part solids.",
+        "pass": true
+      },
+      {
+        "check": "right_screw_cap_contact",
+        "expected": "contact53",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"right_screw_cap_contact\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/right_screw_cap_contact.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 9\nGeometry cache size in bytes: 4155480\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 22752800\nTotal rendering time: 0:00:15.700\n   Top level object is a 3D object:\n   Simple:         no\n   Vertices:      256\n   Halfedges:     512\n   Edges:         256\n   Halffacets:      4\n   Facets:          2\n   Volumes:         1\nWARNING: Object may not be a valid 2-manifold and may need repair!\nEXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair\n",
+        "diagnostic_mesh_stats": {
+          "vertices": 256,
+          "triangles": 512,
+          "min_xyz_mm": [
+            9.236039161682129,
+            -8.49188232421875,
+            53.0
+          ],
+          "max_xyz_mm": [
+            43.49188232421875,
+            25.763959884643555,
+            53.0
+          ],
+          "size_mm": [
+            34.25584316253662,
+            34.255842208862305,
+            0.0
+          ],
+          "signed_volume_mm3": 0.0,
+          "boundary_or_nonmanifold_edges": 252,
+          "inconsistent_oriented_edges": 0,
+          "connected_shells": 2,
+          "degenerate_faces": 0,
+          "duplicate_faces": 248,
+          "topology_pass": false
+        },
+        "result": "intended zero-thickness planar contact",
+        "warning_interpretation": "The contact diagnostic is a 2D surface, not a manufacturing mesh; its non-manifold export warning does not apply to the source part solids.",
+        "pass": true
+      },
+      {
+        "check": "left_screw_cap_contact",
+        "expected": "contact53",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"left_screw_cap_contact\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/left_screw_cap_contact.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Geometries in cache: 9\nGeometry cache size in bytes: 4155480\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 22752800\nTotal rendering time: 0:00:13.528\n   Top level object is a 3D object:\n   Simple:         no\n   Vertices:      256\n   Halfedges:     512\n   Edges:         256\n   Halffacets:      4\n   Facets:          2\n   Volumes:         1\nWARNING: Object may not be a valid 2-manifold and may need repair!\nEXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair\n",
+        "diagnostic_mesh_stats": {
+          "vertices": 256,
+          "triangles": 512,
+          "min_xyz_mm": [
+            -43.49188232421875,
+            -8.49188232421875,
+            53.0
+          ],
+          "max_xyz_mm": [
+            -9.236039161682129,
+            25.763959884643555,
+            53.0
+          ],
+          "size_mm": [
+            34.25584316253662,
+            34.255842208862305,
+            0.0
+          ],
+          "signed_volume_mm3": 0.0,
+          "boundary_or_nonmanifold_edges": 252,
+          "inconsistent_oriented_edges": 0,
+          "connected_shells": 2,
+          "degenerate_faces": 0,
+          "duplicate_faces": 248,
+          "topology_pass": false
+        },
+        "result": "intended zero-thickness planar contact",
+        "warning_interpretation": "The contact diagnostic is a 2D surface, not a manufacturing mesh; its non-manifold export warning does not apply to the source part solids.",
+        "pass": true
+      },
+      {
+        "check": "right_optical_clearance",
+        "expected": "empty",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"right_optical_clearance\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/right_optical_clearance.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Geometries in cache: 15\nGeometry cache size in bytes: 4159848\nCGAL Polyhedrons in cache: 4\nCGAL cache size in bytes: 45909968\nTotal rendering time: 0:00:12.825\nCurrent top level object is empty.\n",
+        "result": "empty",
+        "pass": true
+      },
+      {
+        "check": "left_optical_clearance",
+        "expected": "empty",
+        "command": [
+          "openscad",
+          "--export-format",
+          "binstl",
+          "-D",
+          "check=\"left_optical_clearance\"",
+          "-o",
+          "/workspace/scratch/d48e6b635c62/v04_cap_qa_work/left_optical_clearance.stl",
+          "reports/mirror_cap_checks.scad"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "Geometries in cache: 15\nGeometry cache size in bytes: 4159848\nCGAL Polyhedrons in cache: 4\nCGAL cache size in bytes: 45909968\nTotal rendering time: 0:00:11.257\nCurrent top level object is empty.\n",
+        "result": "empty",
+        "pass": true
+      }
+    ],
+    "interpretation": "Seated and coupled-motion thread cases have no positive-volume interference. The cap/post planes at Z=49 and screw/cap planes at Z=53 are intended contacts. The positive wrong-phase control interlocks. Cap/screw additions do not intersect the full nominal glass or film. Diagnostic surfaces are not manufacturing files."
+  },
+  "limits": [
+    "The 0.50-mm allowance was physically preferred for the prior D10/D8 coupons; the new custom D6 diameter has not been physically qualified here.",
+    "Insertion and full-profile engagement lengths are nominal geometric quantities, not measured pull-out strength.",
+    "Nominal glass clearance and a pillar load path do not validate deformation or glass loading under excessive tightening.",
+    "No printer interaction, slicing, clinical test or broad rerun of the unchanged optical/thread library suite was performed."
+  ],
+  "publication_context": {
+    "status_record": "testing_status.json at project root",
+    "physical_development": "Maintainer-confirmed physical prototyping/testing through V2–V4.",
+    "clinical_testing": "Not yet performed.",
+    "report_scope": "This report records digital geometry checks. Its physical-testing caveats are about what this report measured, not a denial of the project's physical development."
+  }
+}

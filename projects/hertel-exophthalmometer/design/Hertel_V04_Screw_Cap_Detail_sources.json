@@ -1,0 +1,42 @@
+{
+  "renderer": "Blender 4.3.2",
+  "script": "cad/render_v04_cap_detail.py",
+  "source_sha256": {
+    "cad/hertel_bench_v04.scad": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
+    "stl/right_head.stl": "28619a122ed1f2a4f24bcf3833b1ee4cef88ba9ebdb282748c25b36535105969",
+    "stl/right_cap.stl": "b56365078a83be3f394bf7876eda6bc1f55c32edc96bf2b13a30441ec251790e",
+    "stl/mirror_cap_screw.stl": "8fe0170401fc6156fce14bb1b86ae2789e15ec7ea378f33a32d46e251ae61ff6"
+  },
+  "CAD_scalar_parameters_used": {
+    "mirror_length": 50,
+    "mirror_height": 35,
+    "mirror_thickness": 3,
+    "mirror_cx": 20,
+    "mirror_cy": 15,
+    "mirror_bottom": 15,
+    "cap_bottom": 49,
+    "cap_height": 4,
+    "mirror_ceiling": 50.8,
+    "pillar_u": 18,
+    "pillar_n": 9,
+    "cap_screw_height": 14,
+    "cap_screw_shaft_length": 11,
+    "cap_screw_knob_h": 3,
+    "cap_thread_z0": 41,
+    "cap_screw_seated_tip_z": 42,
+    "thread_pitch": 2
+  },
+  "views": {
+    "assembled": {
+      "cap_lift_mm": 0,
+      "screw_lift_mm": 0
+    },
+    "exploded": {
+      "cap_lift_mm": 9,
+      "screw_lift_mm": 19
+    }
+  },
+  "scope": "Actual printed-part meshes, no geometry modifiers; nominal mirror reference; illustrative colours and exploded separation.",
+  "image": "Hertel_V04_Screw_Cap_Detail.png",
+  "image_sha256": "8a13db4996011c1712d8e6381edf0e1231558da99ad66da7572e114e4f20339e"
+}

@@ -1,0 +1,1010 @@
+{
+  "created_utc": "2026-11-29T14:31:44.361910+00:00",
+  "design_version": "Hertel bench V04 - screw-retained mirror caps",
+  "provenance_kind": "mixed_revision",
+  "status": "Five new screw-cap defaults; eight byte-identical carried-forward optional/reference meshes. Only eight replacement instances appear on the requested print plate.",
+  "openscad_version": "OpenSCAD version 2021.01",
+  "source_snapshot": [
+    {
+      "path": "design/cad/hertel_bench_v04.scad",
+      "sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8"
+    },
+    {
+      "path": "design/cad/printed_threads.scad",
+      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+    }
+  ],
+  "complete_inventory_selection": false,
+  "all_inventory_meshes_accounted_for": true,
+  "new_exported_stl_types": 5,
+  "carried_forward_stl_types": 8,
+  "exports": [
+    {
+      "part": "right_head",
+      "cad_selector": "right_head",
+      "file": "right_head.stl",
+      "sha256": "28619a122ed1f2a4f24bcf3833b1ee4cef88ba9ebdb282748c25b36535105969",
+      "size_bytes": 924184,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 9239,
+        "triangles": 18482,
+        "min_xyz_mm": [
+          -12.5,
+          -9.091882705688477,
+          0.0
+        ],
+        "max_xyz_mm": [
+          46.0,
+          64.0,
+          49.0
+        ],
+        "size_mm": [
+          58.5,
+          73.09188270568848,
+          49.0
+        ],
+        "signed_volume_mm3": 35005.113294972194,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 9239,
+        "triangle_count": 18482
+      },
+      "provenance": "new_export_from_V04_screw_mirror_cap_CAD",
+      "command": [
+        "openscad",
+        "--export-format",
+        "binstl",
+        "--hardwarnings",
+        "-D",
+        "part=\"right_head\"",
+        "-o",
+        "design/stl/right_head.stl",
+        "design/cad/hertel_bench_v04.scad"
+      ],
+      "working_directory": "Package root",
+      "openscad_output": "Geometries in cache: 55\nGeometry cache size in bytes: 2049712\nCGAL Polyhedrons in cache: 16\nCGAL cache size in bytes: 87506576\nTotal rendering time: 0:00:28.355\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     9239\n   Halfedges:   39872\n   Edges:       19936\n   Halffacets:  21418\n   Facets:      10709\n   Volumes:         2"
+    },
+    {
+      "part": "left_head",
+      "cad_selector": "left_head",
+      "file": "left_head.stl",
+      "sha256": "13ca4d26d76575cfe80683b708c8f117db190d92c6e79b44fa1e36226e32ad05",
+      "size_bytes": 924184,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 9239,
+        "triangles": 18482,
+        "min_xyz_mm": [
+          -46.0,
+          -9.091882705688477,
+          0.0
+        ],
+        "max_xyz_mm": [
+          12.5,
+          64.0,
+          49.0
+        ],
+        "size_mm": [
+          58.5,
+          73.09188270568848,
+          49.0
+        ],
+        "signed_volume_mm3": 35005.11328897802,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 9239,
+        "triangle_count": 18482
+      },
+      "provenance": "new_export_from_V04_screw_mirror_cap_CAD",
+      "command": [
+        "openscad",
+        "--export-format",
+        "binstl",
+        "--hardwarnings",
+        "-D",
+        "part=\"left_head\"",
+        "-o",
+        "design/stl/left_head.stl",
+        "design/cad/hertel_bench_v04.scad"
+      ],
+      "working_directory": "Package root",
+      "openscad_output": "Geometries in cache: 55\nGeometry cache size in bytes: 2049712\nCGAL Polyhedrons in cache: 17\nCGAL cache size in bytes: 89715936\nTotal rendering time: 0:00:24.729\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     9239\n   Halfedges:   39872\n   Edges:       19936\n   Halffacets:  21418\n   Facets:      10709\n   Volumes:         2"
+    },
+    {
+      "part": "right_cap",
+      "cad_selector": "right_cap",
+      "file": "right_cap.stl",
+      "sha256": "b56365078a83be3f394bf7876eda6bc1f55c32edc96bf2b13a30441ec251790e",
+      "size_bytes": 49484,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 492,
+        "triangles": 988,
+        "min_xyz_mm": [
+          -0.5060958862304688,
+          -35.50609588623047,
+          0.0
+        ],
+        "max_xyz_mm": [
+          43.89188003540039,
+          8.891881942749023,
+          4.0
+        ],
+        "size_mm": [
+          44.39797592163086,
+          44.39797782897949,
+          4.0
+        ],
+        "signed_volume_mm3": 1453.376398807301,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 492,
+        "triangle_count": 988
+      },
+      "provenance": "new_export_from_V04_screw_mirror_cap_CAD",
+      "command": [
+        "openscad",
+        "--export-format",
+        "binstl",
+        "--hardwarnings",
+        "-D",
+        "part=\"right_cap\"",
+        "-o",
+        "design/stl/right_cap.stl",
+        "design/cad/hertel_bench_v04.scad"
+      ],
+      "working_directory": "Package root",
+      "openscad_output": "Geometries in cache: 23\nGeometry cache size in bytes: 143856\nCGAL Polyhedrons in cache: 10\nCGAL cache size in bytes: 4386048\nTotal rendering time: 0:00:02.093\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      492\n   Halfedges:    1476\n   Edges:         738\n   Halffacets:    498\n   Facets:        249\n   Volumes:         2"
+    },
+    {
+      "part": "left_cap",
+      "cad_selector": "left_cap",
+      "file": "left_cap.stl",
+      "sha256": "d817a41e453641d00cb8ba15dd2548f445817b14e8fccdf743bd5d21d75fefb1",
+      "size_bytes": 49484,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 492,
+        "triangles": 988,
+        "min_xyz_mm": [
+          -43.89188003540039,
+          -35.50609588623047,
+          0.0
+        ],
+        "max_xyz_mm": [
+          0.5060958862304688,
+          8.891881942749023,
+          4.0
+        ],
+        "size_mm": [
+          44.39797592163086,
+          44.39797782897949,
+          4.0
+        ],
+        "signed_volume_mm3": 1453.3763988073008,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 492,
+        "triangle_count": 988
+      },
+      "provenance": "new_export_from_V04_screw_mirror_cap_CAD",
+      "command": [
+        "openscad",
+        "--export-format",
+        "binstl",
+        "--hardwarnings",
+        "-D",
+        "part=\"left_cap\"",
+        "-o",
+        "design/stl/left_cap.stl",
+        "design/cad/hertel_bench_v04.scad"
+      ],
+      "working_directory": "Package root",
+      "openscad_output": "Geometries in cache: 23\nGeometry cache size in bytes: 143856\nCGAL Polyhedrons in cache: 11\nCGAL cache size in bytes: 5095632\nTotal rendering time: 0:00:01.936\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:      492\n   Halfedges:    1476\n   Edges:         738\n   Halffacets:    498\n   Facets:        249\n   Volumes:         2"
+    },
+    {
+      "part": "mirror_cap_screw",
+      "cad_selector": "mirror_cap_screw",
+      "file": "mirror_cap_screw.stl",
+      "sha256": "8fe0170401fc6156fce14bb1b86ae2789e15ec7ea378f33a32d46e251ae61ff6",
+      "size_bytes": 456184,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 4563,
+        "triangles": 9122,
+        "min_xyz_mm": [
+          -4.9474968910217285,
+          -4.9474968910217285,
+          0.0
+        ],
+        "max_xyz_mm": [
+          4.9474968910217285,
+          4.9474968910217285,
+          14.0
+        ],
+        "size_mm": [
+          9.894993782043457,
+          9.894993782043457,
+          14.0
+        ],
+        "signed_volume_mm3": 451.7443426798706,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 4563,
+        "triangle_count": 9122
+      },
+      "provenance": "new_export_from_V04_screw_mirror_cap_CAD",
+      "command": [
+        "openscad",
+        "--export-format",
+        "binstl",
+        "--hardwarnings",
+        "-D",
+        "part=\"mirror_cap_screw\"",
+        "-o",
+        "design/stl/mirror_cap_screw.stl",
+        "design/cad/hertel_bench_v04.scad"
+      ],
+      "working_directory": "Package root",
+      "openscad_output": "Geometries in cache: 23\nGeometry cache size in bytes: 477160\nCGAL Polyhedrons in cache: 9\nCGAL cache size in bytes: 34334352\nTotal rendering time: 0:00:12.037\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     4565\n   Halfedges:   16852\n   Edges:        8426\n   Halffacets:   7728\n   Facets:       3864\n   Volumes:         2"
+    }
+  ],
+  "carried_forward": [
+    {
+      "sha256": "c6af371b3f830141c5152283d05df247650c2bad045a75ca9abd7ab5248748c8",
+      "size_bytes": 549384,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 5491,
+        "triangles": 10986,
+        "min_xyz_mm": [
+          -12.5,
+          -9.091882705688477,
+          0.0
+        ],
+        "max_xyz_mm": [
+          46.0,
+          64.0,
+          51.70000076293945
+        ],
+        "size_mm": [
+          58.5,
+          73.09188270568848,
+          51.70000076293945
+        ],
+        "signed_volume_mm3": 35539.087506352706,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 5491,
+        "triangle_count": 10986
+      },
+      "part": "right_head_snap",
+      "cad_selector": "right_head_snap",
+      "file": "right_head_snap.stl",
+      "provenance": "carried_forward_byte_identical_from_V3_5_lateral_fit_baseline",
+      "origin_part": "right_head",
+      "origin_file": "right_head.stl",
+      "origin_stl_sha256": "c6af371b3f830141c5152283d05df247650c2bad045a75ca9abd7ab5248748c8",
+      "previous_revision_lineage": {
+        "prior_revision_entry_type": "new_export",
+        "prior_revision_design_version": "Hertel bench V3.5 - lateral-fit update",
+        "prior_revision_provenance": "new_export_from_V3_5_lateral_fit_CAD",
+        "prior_revision_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "original_producer_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "original_export_record_created_utc": "2026-11-29T12:57:13.323599+00:00",
+        "openscad_version": "OpenSCAD version 2021.01"
+      }
+    },
+    {
+      "sha256": "7d4696f4fa3a091bdc879d40b408edb5d3295af2a028d13aedb5f1ba942a427b",
+      "size_bytes": 549384,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 5491,
+        "triangles": 10986,
+        "min_xyz_mm": [
+          -46.0,
+          -9.091882705688477,
+          0.0
+        ],
+        "max_xyz_mm": [
+          12.5,
+          64.0,
+          51.70000076293945
+        ],
+        "size_mm": [
+          58.5,
+          73.09188270568848,
+          51.70000076293945
+        ],
+        "signed_volume_mm3": 35539.08750096524,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 5491,
+        "triangle_count": 10986
+      },
+      "part": "left_head_snap",
+      "cad_selector": "left_head_snap",
+      "file": "left_head_snap.stl",
+      "provenance": "carried_forward_byte_identical_from_V3_5_lateral_fit_baseline",
+      "origin_part": "left_head",
+      "origin_file": "left_head.stl",
+      "origin_stl_sha256": "7d4696f4fa3a091bdc879d40b408edb5d3295af2a028d13aedb5f1ba942a427b",
+      "previous_revision_lineage": {
+        "prior_revision_entry_type": "new_export",
+        "prior_revision_design_version": "Hertel bench V3.5 - lateral-fit update",
+        "prior_revision_provenance": "new_export_from_V3_5_lateral_fit_CAD",
+        "prior_revision_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "original_producer_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "original_export_record_created_utc": "2026-11-29T12:57:13.323599+00:00",
+        "openscad_version": "OpenSCAD version 2021.01"
+      }
+    },
+    {
+      "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9",
+      "size_bytes": 67484,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 676,
+        "triangles": 1348,
+        "min_xyz_mm": [
+          -0.5060958862304688,
+          -35.50609588623047,
+          0.0
+        ],
+        "max_xyz_mm": [
+          43.89188003540039,
+          8.891881942749023,
+          4.0
+        ],
+        "size_mm": [
+          44.39797592163086,
+          44.39797782897949,
+          4.0
+        ],
+        "signed_volume_mm3": 1424.1516029946274,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 676,
+        "triangle_count": 1348
+      },
+      "part": "right_cap_snap",
+      "cad_selector": "right_cap_snap",
+      "file": "right_cap_snap.stl",
+      "provenance": "carried_forward_byte_identical_from_V3_5_lateral_fit_baseline",
+      "origin_part": "right_cap",
+      "origin_file": "right_cap.stl",
+      "origin_stl_sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9",
+      "previous_revision_lineage": {
+        "prior_revision_entry_type": "carried_forward",
+        "prior_revision_design_version": "Hertel bench V3.5 - lateral-fit update",
+        "prior_revision_provenance": "carried_forward_byte_identical_from_V3_5_grip_only_baseline",
+        "prior_revision_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "earlier_lineage": {
+          "prior_revision_entry_type": "carried_forward",
+          "prior_revision_design_version": "Hertel bench V3.5 - grippy clamp screws",
+          "prior_revision_provenance": "carried_forward_byte_identical_from_V03",
+          "original_producer_source_snapshot": [
+            {
+              "path": "design/cad/hertel_bench_v03.scad",
+              "sha256": "3d7dc5c1c7c925650d7cf3a993196ddd5a5bb96410de78bc16873f0ab9c78889"
+            },
+            {
+              "path": "design/cad/printed_threads.scad",
+              "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+            }
+          ],
+          "original_export_record_created_utc": "2026-11-28T11:11:29.260588+00:00",
+          "openscad_version": "OpenSCAD version 2021.01",
+          "scope": "Earlier provenance retained from the immutable grip-only baseline; file bytes are unchanged."
+        }
+      }
+    },
+    {
+      "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608",
+      "size_bytes": 67484,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 676,
+        "triangles": 1348,
+        "min_xyz_mm": [
+          -43.89188003540039,
+          -35.50609588623047,
+          0.0
+        ],
+        "max_xyz_mm": [
+          0.5060958862304688,
+          8.891881942749023,
+          4.0
+        ],
+        "size_mm": [
+          44.39797592163086,
+          44.39797782897949,
+          4.0
+        ],
+        "signed_volume_mm3": 1424.1516029946267,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 676,
+        "triangle_count": 1348
+      },
+      "part": "left_cap_snap",
+      "cad_selector": "left_cap_snap",
+      "file": "left_cap_snap.stl",
+      "provenance": "carried_forward_byte_identical_from_V3_5_lateral_fit_baseline",
+      "origin_part": "left_cap",
+      "origin_file": "left_cap.stl",
+      "origin_stl_sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608",
+      "previous_revision_lineage": {
+        "prior_revision_entry_type": "carried_forward",
+        "prior_revision_design_version": "Hertel bench V3.5 - lateral-fit update",
+        "prior_revision_provenance": "carried_forward_byte_identical_from_V3_5_grip_only_baseline",
+        "prior_revision_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "earlier_lineage": {
+          "prior_revision_entry_type": "carried_forward",
+          "prior_revision_design_version": "Hertel bench V3.5 - grippy clamp screws",
+          "prior_revision_provenance": "carried_forward_byte_identical_from_V03",
+          "original_producer_source_snapshot": [
+            {
+              "path": "design/cad/hertel_bench_v03.scad",
+              "sha256": "3d7dc5c1c7c925650d7cf3a993196ddd5a5bb96410de78bc16873f0ab9c78889"
+            },
+            {
+              "path": "design/cad/printed_threads.scad",
+              "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+            }
+          ],
+          "original_export_record_created_utc": "2026-11-28T11:11:29.260588+00:00",
+          "openscad_version": "OpenSCAD version 2021.01",
+          "scope": "Earlier provenance retained from the immutable grip-only baseline; file bytes are unchanged."
+        }
+      }
+    },
+    {
+      "sha256": "febf63f2a74d52fe151552621af43b217ddc264dae8461e845e140dea6577ce8",
+      "size_bytes": 271084,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 2710,
+        "triangles": 5420,
+        "min_xyz_mm": [
+          -122.0,
+          -2.0,
+          0.0
+        ],
+        "max_xyz_mm": [
+          122.0,
+          14.0,
+          14.0
+        ],
+        "size_mm": [
+          244.0,
+          16.0,
+          14.0
+        ],
+        "signed_volume_mm3": 23551.985168343377,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 2710,
+        "triangle_count": 5420
+      },
+      "part": "rail",
+      "cad_selector": "rail",
+      "file": "rail.stl",
+      "provenance": "carried_forward_byte_identical_from_V3_5_lateral_fit_baseline",
+      "origin_part": "rail",
+      "origin_file": "rail.stl",
+      "origin_stl_sha256": "febf63f2a74d52fe151552621af43b217ddc264dae8461e845e140dea6577ce8",
+      "previous_revision_lineage": {
+        "prior_revision_entry_type": "carried_forward",
+        "prior_revision_design_version": "Hertel bench V3.5 - lateral-fit update",
+        "prior_revision_provenance": "carried_forward_byte_identical_from_V3_5_grip_only_baseline",
+        "prior_revision_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "earlier_lineage": {
+          "prior_revision_entry_type": "carried_forward",
+          "prior_revision_design_version": "Hertel bench V3.5 - grippy clamp screws",
+          "prior_revision_provenance": "carried_forward_byte_identical_from_V03",
+          "original_producer_source_snapshot": [
+            {
+              "path": "design/cad/hertel_bench_v03.scad",
+              "sha256": "3d7dc5c1c7c925650d7cf3a993196ddd5a5bb96410de78bc16873f0ab9c78889"
+            },
+            {
+              "path": "design/cad/printed_threads.scad",
+              "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+            }
+          ],
+          "original_export_record_created_utc": "2026-11-28T11:11:29.260588+00:00",
+          "openscad_version": "OpenSCAD version 2021.01",
+          "scope": "Earlier provenance retained from the immutable grip-only baseline; file bytes are unchanged."
+        }
+      }
+    },
+    {
+      "sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7",
+      "size_bytes": 1801384,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 18015,
+        "triangles": 36026,
+        "min_xyz_mm": [
+          -7.466044902801514,
+          -7.466044902801514,
+          0.0
+        ],
+        "max_xyz_mm": [
+          7.466044902801514,
+          7.466044902801514,
+          19.0
+        ],
+        "size_mm": [
+          14.932089805603027,
+          14.932089805603027,
+          19.0
+        ],
+        "signed_volume_mm3": 1618.7139011675122,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 18015,
+        "triangle_count": 36026
+      },
+      "part": "clamp_screw",
+      "cad_selector": "clamp_screw",
+      "file": "clamp_screw.stl",
+      "provenance": "carried_forward_byte_identical_from_V3_5_lateral_fit_baseline",
+      "origin_part": "clamp_screw",
+      "origin_file": "clamp_screw.stl",
+      "origin_stl_sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7",
+      "previous_revision_lineage": {
+        "prior_revision_entry_type": "carried_forward",
+        "prior_revision_design_version": "Hertel bench V3.5 - lateral-fit update",
+        "prior_revision_provenance": "carried_forward_byte_identical_from_V3_5_grip_only_baseline",
+        "prior_revision_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "earlier_lineage": {
+          "prior_revision_entry_type": "exports",
+          "prior_revision_design_version": "Hertel bench V3.5 - grippy clamp screws",
+          "prior_revision_provenance": "new_export_from_V3_5_CAD",
+          "original_producer_source_snapshot": [
+            {
+              "path": "design/cad/hertel_bench_v03_5.scad",
+              "sha256": "d1206026baab3120e8475657b3280f229494bbd20512dbb7a3cc7633063d9b8f"
+            },
+            {
+              "path": "design/cad/printed_threads.scad",
+              "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+            }
+          ],
+          "original_export_record_created_utc": "2026-11-29T12:38:43.356704+00:00",
+          "openscad_version": "OpenSCAD version 2021.01",
+          "scope": "Earlier provenance retained from the immutable grip-only baseline; file bytes are unchanged.",
+          "command": [
+            "openscad",
+            "--export-format",
+            "binstl",
+            "--hardwarnings",
+            "-D",
+            "part=\"clamp_screw\"",
+            "-o",
+            "design/stl/clamp_screw.stl",
+            "design/cad/hertel_bench_v03_5.scad"
+          ],
+          "openscad_output": "Geometries in cache: 51\nGeometry cache size in bytes: 10111576\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 70325568\nTotal rendering time: 0:01:17.063\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:    18045\n   Halfedges:   75376\n   Edges:       37688\n   Halffacets:  39300\n   Facets:      19650\n   Volumes:         2\n"
+        }
+      }
+    },
+    {
+      "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a",
+      "size_bytes": 337684,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 3378,
+        "triangles": 6752,
+        "min_xyz_mm": [
+          -7.9660444259643555,
+          -7.9660444259643555,
+          0.0
+        ],
+        "max_xyz_mm": [
+          7.9660444259643555,
+          7.9660444259643555,
+          11.600000381469727
+        ],
+        "size_mm": [
+          15.932088851928711,
+          15.932088851928711,
+          11.600000381469727
+        ],
+        "signed_volume_mm3": 1081.4206414342796,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 3378,
+        "triangle_count": 6752
+      },
+      "part": "end_stop_screw",
+      "cad_selector": "end_stop_screw",
+      "file": "end_stop_screw.stl",
+      "provenance": "carried_forward_byte_identical_from_V3_5_lateral_fit_baseline",
+      "origin_part": "end_stop_screw",
+      "origin_file": "end_stop_screw.stl",
+      "origin_stl_sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a",
+      "previous_revision_lineage": {
+        "prior_revision_entry_type": "carried_forward",
+        "prior_revision_design_version": "Hertel bench V3.5 - lateral-fit update",
+        "prior_revision_provenance": "carried_forward_byte_identical_from_V3_5_grip_only_baseline",
+        "prior_revision_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "earlier_lineage": {
+          "prior_revision_entry_type": "carried_forward",
+          "prior_revision_design_version": "Hertel bench V3.5 - grippy clamp screws",
+          "prior_revision_provenance": "carried_forward_byte_identical_from_V03",
+          "original_producer_source_snapshot": [
+            {
+              "path": "design/cad/hertel_bench_v03.scad",
+              "sha256": "3d7dc5c1c7c925650d7cf3a993196ddd5a5bb96410de78bc16873f0ab9c78889"
+            },
+            {
+              "path": "design/cad/printed_threads.scad",
+              "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+            }
+          ],
+          "original_export_record_created_utc": "2026-11-28T11:11:29.260588+00:00",
+          "openscad_version": "OpenSCAD version 2021.01",
+          "scope": "Earlier provenance retained from the immutable grip-only baseline; file bytes are unchanged."
+        }
+      }
+    },
+    {
+      "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08",
+      "size_bytes": 1601084,
+      "source_encoding": "binary",
+      "mesh_checks": {
+        "vertices": 16000,
+        "triangles": 32020,
+        "min_xyz_mm": [
+          -25.0,
+          -11.0,
+          0.0
+        ],
+        "max_xyz_mm": [
+          55.0,
+          36.0,
+          8.0
+        ],
+        "size_mm": [
+          80.0,
+          47.0,
+          8.0
+        ],
+        "signed_volume_mm3": 27039.519314231613,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true
+      },
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 16000,
+        "triangle_count": 32020
+      },
+      "part": "thread_fit_block",
+      "cad_selector": "thread_fit_block",
+      "file": "thread_fit_block.stl",
+      "provenance": "carried_forward_byte_identical_from_V3_5_lateral_fit_baseline",
+      "origin_part": "thread_fit_block",
+      "origin_file": "thread_fit_block.stl",
+      "origin_stl_sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08",
+      "previous_revision_lineage": {
+        "prior_revision_entry_type": "carried_forward",
+        "prior_revision_design_version": "Hertel bench V3.5 - lateral-fit update",
+        "prior_revision_provenance": "carried_forward_byte_identical_from_V3_5_grip_only_baseline",
+        "prior_revision_source_snapshot": [
+          {
+            "path": "design/cad/hertel_bench_v03_5.scad",
+            "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+          },
+          {
+            "path": "design/cad/printed_threads.scad",
+            "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+          }
+        ],
+        "earlier_lineage": {
+          "prior_revision_entry_type": "carried_forward",
+          "prior_revision_design_version": "Hertel bench V3.5 - grippy clamp screws",
+          "prior_revision_provenance": "carried_forward_byte_identical_from_V03",
+          "original_producer_source_snapshot": [
+            {
+              "path": "design/cad/hertel_bench_v03.scad",
+              "sha256": "3d7dc5c1c7c925650d7cf3a993196ddd5a5bb96410de78bc16873f0ab9c78889"
+            },
+            {
+              "path": "design/cad/printed_threads.scad",
+              "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+            }
+          ],
+          "original_export_record_created_utc": "2026-11-28T11:11:29.260588+00:00",
+          "openscad_version": "OpenSCAD version 2021.01",
+          "scope": "Earlier provenance retained from the immutable grip-only baseline; file bytes are unchanged."
+        }
+      }
+    }
+  ],
+  "carried_forward_origin": {
+    "design_version": "Hertel bench V3.5 - lateral-fit update",
+    "record_created_utc": "2026-11-29T12:57:13.323599+00:00",
+    "source_snapshot": [
+      {
+        "path": "design/cad/hertel_bench_v03_5.scad",
+        "sha256": "3b1deb73c6c95a6d13e6b696adbd36390e26a417ceb3af501552e91026bd1349"
+      },
+      {
+        "path": "design/cad/printed_threads.scad",
+        "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+      }
+    ],
+    "origin_export_record_sha256": "1d221713583660f8df21491700fd1eb6c0fda481b69f9669e961d074b6613f4b",
+    "origin_package_zip_sha256": "c8859a29d8491721640c7900b928d69625ff9beeef521a574a2ce27420d7ab79",
+    "scope": "Previous-revision identity; each carried-forward row preserves producer lineage. Snap variants are renamed byte-identical meshes, without mirroring or alteration."
+  },
+  "geometry_transforms": "none; CAD selectors own print orientation",
+  "automatic_mesh_repairs": "none",
+  "printer_actions": "none",
+  "physical_scope": "Digital geometry checks only. New D6 cap screw fit, cap retention and revised lateral guide behavior require physical assessment. The user-preferred 0.50-mm allowance came from earlier D10/D8 thread feedback."
+}

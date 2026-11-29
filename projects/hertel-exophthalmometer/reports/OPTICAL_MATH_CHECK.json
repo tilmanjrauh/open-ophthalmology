@@ -1,0 +1,56 @@
+{
+  "status": "PASS: ideal mathematical consistency only",
+  "configurations_checked": 102114,
+  "ranges": {
+    "e_mm": "0..30, step 0.5",
+    "d_mm": "10..40, step 1",
+    "Y_mm": "150..1000, step 50"
+  },
+  "max_scalar_vs_vector_error_mm": 3.588240815588506e-13,
+  "max_specular_direction_residual": 1.583423062806455e-14,
+  "max_exact_matched_guide_error_mm": 2.2737367544323206e-13,
+  "max_nearest_1mm_guide_error_mm_in_this_grid": 0.19151670951157485,
+  "fixed18_example_d25_Y300": [
+    {
+      "true_e_mm": 0,
+      "apparent_p_mm": 1.730769,
+      "bias_mm": 1.730769
+    },
+    {
+      "true_e_mm": 10,
+      "apparent_p_mm": 10.993789,
+      "bias_mm": 0.993789
+    },
+    {
+      "true_e_mm": 15,
+      "apparent_p_mm": 15.412844,
+      "bias_mm": 0.412844
+    },
+    {
+      "true_e_mm": 18,
+      "apparent_p_mm": 18.0,
+      "bias_mm": 0.0
+    },
+    {
+      "true_e_mm": 20,
+      "apparent_p_mm": 19.698795,
+      "bias_mm": -0.301205
+    },
+    {
+      "true_e_mm": 25,
+      "apparent_p_mm": 23.857567,
+      "bias_mm": -1.142433
+    },
+    {
+      "true_e_mm": 30,
+      "apparent_p_mm": 27.894737,
+      "bias_mm": -2.105263
+    }
+  ],
+  "limitations": [
+    "Point target and perfectly flat first-surface mirror.",
+    "No finite-aperture visibility, component tolerance, refraction, diffraction, anatomical contour, visual acuity or usability validation.",
+    "An exactly matched guide assumes continuous positioning or a true value exactly on a guide tick.",
+    "Not experimental or clinical validation."
+  ]
+}

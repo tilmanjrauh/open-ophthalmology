@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "project": "Hertel-principle exophthalmometer prototype",
+  "current_design_version": "V04",
+  "documentation_status_updated_on": "2026-11-29",
+  "date_scope": "Date of the publication-status clarification, not the dates of all physical prints or tests.",
+  "publication_status": "Physically prototyped and tested through iterative development from V2 to V4; clinical validation pending.",
+  "physical_prototyping": {
+    "confirmed": true,
+    "version_scope": "V2–V4 development sequence",
+    "evidence_type": "Maintainer-reported hands-on physical prototyping and testing, with revisions based on that feedback.",
+    "statement_source": "Direct maintainer clarification supplied for this publication handoff.",
+    "normalized_statement": "Prototyping from V2 to V4 went through physical revisions based on testing that informed the introduced changes; the prototypes have been physically tested, although not yet clinically.",
+    "physical_build_dates": null,
+    "number_of_builds": null,
+    "number_of_test_repetitions": null,
+    "version_specific_raw_test_dataset_supplied": false,
+    "scope_note": "Confirmed physical development must not be described as CAD-only or physically untested. The statement does not supply a quantitative result for every feature or revision.",
+    "physical_build_file_hashes_supplied": false
+  },
+  "documented_physical_observations": [
+    {
+      "id": "physical_early_assembly",
+      "observation": "Overall early print success, with loose end retention, difficult cap overhangs, pointed contact features and fragile film supports reported.",
+      "evidence_type": "Qualitative maintainer feedback",
+      "source_paths": [
+        "reports/baseline_v03/CHANGES_V03.md"
+      ],
+      "resulting_revision": "V03 printed threads, rounded contacts, braced supports and revised cap printing geometry."
+    },
+    {
+      "id": "physical_thread_allowance",
+      "observation": "The 0.50-mm labelled allowance was preferred over 0.35 mm (too tight) and 0.65 mm (too loose) in both existing coupon rows.",
+      "cad_thread_rows": [
+        "D10 custom",
+        "D8 custom"
+      ],
+      "selected_nominal_diametral_allowance_mm": 0.5,
+      "evidence_type": "Qualitative physical coupon comparison",
+      "source_paths": [
+        "reports/PRINT_FEEDBACK.json"
+      ],
+      "scope_note": "This is not a measured printed gap or a universal material/printer tolerance. V04 uses the same requested allowance for its D6 cap threads."
+    },
+    {
+      "id": "physical_guide_play",
+      "observation": "Good vertical fit but slight horizontal/yaw movement after tightening was reported.",
+      "evidence_type": "Qualitative maintainer feedback",
+      "source_paths": [
+        "reports/PRINT_FEEDBACK.json"
+      ],
+      "resulting_revision": "Nominal horizontal clearance reduced from 0.30 to 0.15 mm per side, with 0.30 mm per side vertically retained.",
+      "measured_residual_yaw_after_revision": null
+    },
+    {
+      "id": "physical_mirror_cap_failure",
+      "observation": "Broken mirror-cap clips on the newest prototype were reported; printed screws were requested because the existing screw approach worked well.",
+      "evidence_type": "Qualitative maintainer feedback",
+      "source_paths": [
+        "reports/PRINT_FEEDBACK.json"
+      ],
+      "exact_failed_revision": null,
+      "identified_fracture_mechanism": null,
+      "resulting_revision": "V04 default mirror caps retained by two printed screws each, normal grip, 0.50-mm diametral allowance; optional matched snap set preserved."
+    }
+  ],
+  "recorded_digital_checks": {
+    "scope": "Reported results from the preserved V04 engineering records; these are distinct from physical testing.",
+    "mesh_inventory": {
+      "source_stl_types": 13,
+      "status": "PASS in recorded checks",
+      "closed_oriented_single_shell": true,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0,
+      "source_paths": [
+        "design/cad/mesh_qa.json",
+        "design/stl/EXPORT_RECORD.json"
+      ]
+    },
+    "cap_fastener_cases": {
+      "case_count": 11,
+      "status": "PASS in recorded checks",
+      "empty_clearance_cases": 6,
+      "intended_planar_contact_cases": 4,
+      "deliberate_wrong_phase_positive_controls": 1,
+      "source_paths": [
+        "reports/MIRROR_CAP_SCREW_QA.json",
+        "reports/mirror_cap_checks.scad"
+      ]
+    },
+    "upgrade_plate": {
+      "build_instances": 8,
+      "reserved_envelope_pair_checks": 28,
+      "status": "PASS in recorded geometry/readback checks",
+      "source_paths": [
+        "reports/LAYOUT_QA.json",
+        "plans/print_plan.json"
+      ]
+    },
+    "ideal_optics": {
+      "configurations_checked": 102114,
+      "status": "PASS: ideal mathematical consistency only",
+      "is_measured_device_accuracy": false,
+      "source_paths": [
+        "reports/OPTICAL_MATH_CHECK.json",
+        "design/docs/optics_check.md",
+        "design/tests/check_optics.py"
+      ],
+      "known_model_issue": "Fixed-18 alignment compresses apparent readings toward 18 mm. Corresponding nearby front/mirror ticks are the intended alignment method; practical optical performance remains to be characterized."
+    }
+  },
+  "quantitative_characterization": {
+    "structured_dataset_supplied": false,
+    "measurement_accuracy_specification_established": false,
+    "repeatability_specification_established": false,
+    "retention_or_torque_rating_established": false,
+    "service_life_established": false,
+    "industrial_comparator_results_supplied": false,
+    "scope_note": "These fields describe what is established by the supplied public documentation, not a denial that hands-on physical testing occurred."
+  },
+  "clinical_validation": {
+    "performed": false,
+    "clinical_dataset_supplied": false,
+    "status": "Not yet clinically tested or validated, according to the maintainer clarification."
+  },
+  "historical_status_interpretation": {
+    "rule": "Current project-level physical-testing status supersedes earlier authoring-time statements that a new revision had not been physically tested in the CAD-authoring workspace.",
+    "preserve": "Retain the original numerical digital results, source identities and report-specific scope.",
+    "do_not_infer": [
+      "Do not infer absence of physical testing from a digital report's limited scope.",
+      "Do not infer clinical validation or numerical accuracy from physical prototyping.",
+      "Do not invent per-feature V04 measurements or exact dates of physical builds."
+    ]
+  },
+  "recommended_short_description": "Physically prototyped and tested through iterative development from V2 to V4. Digital geometry and assembly checks are documented. Clinical validation is pending; no quantified measurement-accuracy specification is claimed.",
+  "digital_geometry_identity": {
+    "scope": "Identity of the preserved V04 digital release; no exact source hash was supplied with the retrospective physical-testing statement.",
+    "files": [
+      {
+        "path": "design/cad/hertel_bench_v04.scad",
+        "sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8"
+      },
+      {
+        "path": "design/cad/printed_threads.scad",
+        "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+      },
+      {
+        "path": "layouts/V04_mirror_caps_upgrade.geometry-only.3mf",
+        "sha256": "8a460a20c985c3606a249d20478053e517335d27fc762054375d2c561c045a1e"
+      }
+    ]
+  }
+}

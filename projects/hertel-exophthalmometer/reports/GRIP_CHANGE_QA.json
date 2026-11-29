@@ -1,0 +1,202 @@
+{
+  "design_version": "Hertel V03.5 - grippy clamp thumbscrews",
+  "date": "2026-11-29",
+  "status": "PASS: targeted digital grip-change checks",
+  "scope": "Texture only on two identical clamp thumbscrews. No physical V03.5 grip test or new complete-device validation.",
+  "baseline_release": "Hertel V03; recorded 0.50-mm coupon preference retained",
+  "texture": {
+    "kind": "Subtractive crossed rounded helical grooves over the original scalloped knob",
+    "grooves_per_direction": 18,
+    "total_helical_grooves": 36,
+    "groove_cutter_radius_mm": 0.7,
+    "groove_centre_radius_mm": 7.45,
+    "maximum_nominal_radial_depth_mm": 0.75,
+    "nominal_surface_course_degrees": 45,
+    "axial_cut_mask_mm": [
+      0.65,
+      3.35
+    ],
+    "mask_end_ramp_height_mm": 0.35,
+    "mask_core_radius_mm": 6.7,
+    "protective_face_bands": "Original chamfers and both flat faces retained",
+    "nominal_knob_diameter_mm": 15,
+    "nominal_knob_height_mm": 4,
+    "support_scope": "Coarse recessed texture with small local groove ceilings; the 45-degree course does not describe every ramp. Actual toolpaths/printing remain local checks."
+  },
+  "mesh": {
+    "vertices": 18015,
+    "triangles": 36026,
+    "min_xyz_mm": [
+      -7.466044902801514,
+      -7.466044902801514,
+      0.0
+    ],
+    "max_xyz_mm": [
+      7.466044902801514,
+      7.466044902801514,
+      19.0
+    ],
+    "size_mm": [
+      14.932089805603027,
+      14.932089805603027,
+      19.0
+    ],
+    "signed_volume_mm3": 1618.7139011675122,
+    "boundary_or_nonmanifold_edges": 0,
+    "inconsistent_oriented_edges": 0,
+    "connected_shells": 1,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "topology_pass": true
+  },
+  "independent_mesh_check": {
+    "status": "PASS",
+    "library_version": [
+      2,
+      5,
+      0
+    ],
+    "is_valid": true,
+    "is_manifold_and_oriented": true,
+    "vertex_count": 18015,
+    "triangle_count": 36026
+  },
+  "before_mesh": {
+    "sha256": "e6fcab97b0530c2b395bcf04a5415dc68ee35c707761dbbe9f5d4443f8579714",
+    "triangles": 11582,
+    "signed_volume_mm3": 1662.300469238124,
+    "size_mm": [
+      14.932089805603027,
+      14.932089805603027,
+      19.0
+    ]
+  },
+  "changed_clamp_sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7",
+  "material_removed_mm3": 43.58656807061175,
+  "unchanged_geometry_evidence": {
+    "source_global_parameters_identical": true,
+    "unchanged_source_modules": [
+      "assembly",
+      "base_footprint",
+      "cap_print",
+      "clamp_screw_placed",
+      "clamp_screw_print",
+      "clamp_thread_cut",
+      "end_stop_placed",
+      "end_stop_screw_print",
+      "end_stop_screw_shape",
+      "film_slots",
+      "front_support_blank",
+      "grip",
+      "guide_body",
+      "handed",
+      "head",
+      "head_unthreaded",
+      "mirror_pocket",
+      "mirror_preview",
+      "prism_x",
+      "rail",
+      "rail_passage",
+      "right_cap_at",
+      "rounded_contact",
+      "side_assembly",
+      "snap_stud",
+      "supported_studs",
+      "thread_with_lower_leadin",
+      "uv"
+    ],
+    "clamp_shape_change": "Only the knob call changes from grip() to clamp_grip(); original tip and thread expressions remain exact.",
+    "shared_end_stop_grip_module_identical": true,
+    "shaft_and_tip_surface_triangles": {
+      "test": "Every triangle with at least one vertex above print Z=4.00001 mm, canonicalized by exact float32 vertex coordinates",
+      "count": 10355,
+      "identical": true
+    },
+    "flat_knob_faces": [
+      {
+        "z_mm": 0.0,
+        "triangle_count": 62,
+        "canonical_triangles_exactly_equal": true
+      },
+      {
+        "z_mm": 4.0,
+        "triangle_count": 237,
+        "canonical_triangles_exactly_equal": true
+      }
+    ],
+    "mesh_bounds_exactly_identical": true,
+    "new_vertex_bounds": {
+      "minimum_z_mm": 0.6873311400413513,
+      "maximum_z_mm": 3.3126823902130127,
+      "minimum_radius_mm": 6.7498093834271735
+    },
+    "constructive_confinement": "clamp_grip = original grip minus cutters intersected with the sidewall mask. No positive volume is added. Thread, tip, face bands and outside envelope are protected by source construction and supported by exact mesh comparisons.",
+    "other_active_stls_byte_identical": [
+      {
+        "path": "design/stl/right_head.stl",
+        "sha256": "cd109883f38fcff1ad1b11da1f0ff1168fe0ddbee297723dd7fc386d904ba7bb"
+      },
+      {
+        "path": "design/stl/left_head.stl",
+        "sha256": "918fa303c52ecbfed91fabf91db1ef9ab62988d3b27631d3339cfb750c7c41b0"
+      },
+      {
+        "path": "design/stl/right_cap.stl",
+        "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9"
+      },
+      {
+        "path": "design/stl/left_cap.stl",
+        "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608"
+      },
+      {
+        "path": "design/stl/rail.stl",
+        "sha256": "febf63f2a74d52fe151552621af43b217ddc264dae8461e845e140dea6577ce8"
+      },
+      {
+        "path": "design/stl/end_stop_screw.stl",
+        "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a"
+      },
+      {
+        "path": "design/stl/thread_fit_block.stl",
+        "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08"
+      }
+    ],
+    "thread_library_sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058",
+    "mesh_repairs_or_smoothing": false
+  },
+  "removed_geometry": {
+    "fit_fixture_module_removed": true,
+    "fit_fixture_selector_removed": true
+  },
+  "export": {
+    "source_cad": "design/cad/hertel_bench_v03_5.scad",
+    "source_sha256": "d1206026baab3120e8475657b3280f229494bbd20512dbb7a3cc7633063d9b8f",
+    "source_dependency": {
+      "path": "design/cad/printed_threads.scad",
+      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+    },
+    "command": [
+      "openscad",
+      "--export-format",
+      "binstl",
+      "--hardwarnings",
+      "-D",
+      "part=\"clamp_screw\"",
+      "-o",
+      "design/stl/clamp_screw.stl",
+      "design/cad/hertel_bench_v03_5.scad"
+    ],
+    "working_directory": "Package root",
+    "openscad_version": "OpenSCAD version 2021.01",
+    "openscad_output": "Geometries in cache: 51\nGeometry cache size in bytes: 10111576\nCGAL Polyhedrons in cache: 2\nCGAL cache size in bytes: 70325568\nTotal rendering time: 0:01:17.063\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:    18045\n   Halfedges:   75376\n   Edges:       37688\n   Halffacets:  39300\n   Facets:      19650\n   Volumes:         2\n",
+    "source_encoding": "binary",
+    "file": "design/stl/clamp_screw.stl",
+    "file_size_bytes": 1801384
+  },
+  "limitations": [
+    "No tactile grip, torque, wear or loaded strength measurement has been performed on V03.5.",
+    "Exact mesh shaft/face preservation does not establish printer fit after a material or process change.",
+    "The supplied screw remains the custom V03 thread, not ISO M10 hardware."
+  ],
+  "retained_record_scope": "Historical initial V3.5 grip-only source/mesh check. Current clamp STL remains identical; later head-guide changes have separate LATERAL_FIT_CHANGE_QA.json. Original source hash and seven-part preservation evidence below refer to the earlier increment."
+}

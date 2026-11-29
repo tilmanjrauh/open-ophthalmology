@@ -1,0 +1,615 @@
+{
+  "design_version": "Hertel bench V04 - screw-retained mirror caps",
+  "reference_status": "Frozen after source mesh checks; CAD/dependency and STL hashes recorded.",
+  "scope": "Digital mesh checks only; no physical fit, thread engagement, strength, calibration or clinical validation.",
+  "source_cad": {
+    "path": "design/cad/hertel_bench_v04.scad",
+    "sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8"
+  },
+  "source_dependencies": [
+    {
+      "path": "design/cad/printed_threads.scad",
+      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+    }
+  ],
+  "method": "Exact vertex deduplication; edge incidence/winding/connectivity, bounds, faces and signed volume. No mesh repair or geometry transforms.",
+  "source_stl_count": 13,
+  "results": [
+    {
+      "vertices": 9239,
+      "triangles": 18482,
+      "min_xyz_mm": [
+        -12.5,
+        -9.091882705688477,
+        0.0
+      ],
+      "max_xyz_mm": [
+        46.0,
+        64.0,
+        49.0
+      ],
+      "size_mm": [
+        58.5,
+        73.09188270568848,
+        49.0
+      ],
+      "signed_volume_mm3": 35005.113294972194,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "right_head",
+      "file": "right_head.stl",
+      "path": "design/stl/right_head.stl",
+      "sha256": "28619a122ed1f2a4f24bcf3833b1ee4cef88ba9ebdb282748c25b36535105969",
+      "source_encoding": "binary",
+      "volume_mm3": 35005.113294972194,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 9239,
+        "triangle_count": 18482
+      }
+    },
+    {
+      "vertices": 9239,
+      "triangles": 18482,
+      "min_xyz_mm": [
+        -46.0,
+        -9.091882705688477,
+        0.0
+      ],
+      "max_xyz_mm": [
+        12.5,
+        64.0,
+        49.0
+      ],
+      "size_mm": [
+        58.5,
+        73.09188270568848,
+        49.0
+      ],
+      "signed_volume_mm3": 35005.11328897802,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "left_head",
+      "file": "left_head.stl",
+      "path": "design/stl/left_head.stl",
+      "sha256": "13ca4d26d76575cfe80683b708c8f117db190d92c6e79b44fa1e36226e32ad05",
+      "source_encoding": "binary",
+      "volume_mm3": 35005.11328897802,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 9239,
+        "triangle_count": 18482
+      }
+    },
+    {
+      "vertices": 492,
+      "triangles": 988,
+      "min_xyz_mm": [
+        -0.5060958862304688,
+        -35.50609588623047,
+        0.0
+      ],
+      "max_xyz_mm": [
+        43.89188003540039,
+        8.891881942749023,
+        4.0
+      ],
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "signed_volume_mm3": 1453.376398807301,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "right_cap",
+      "file": "right_cap.stl",
+      "path": "design/stl/right_cap.stl",
+      "sha256": "b56365078a83be3f394bf7876eda6bc1f55c32edc96bf2b13a30441ec251790e",
+      "source_encoding": "binary",
+      "volume_mm3": 1453.376398807301,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 492,
+        "triangle_count": 988
+      }
+    },
+    {
+      "vertices": 492,
+      "triangles": 988,
+      "min_xyz_mm": [
+        -43.89188003540039,
+        -35.50609588623047,
+        0.0
+      ],
+      "max_xyz_mm": [
+        0.5060958862304688,
+        8.891881942749023,
+        4.0
+      ],
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "signed_volume_mm3": 1453.3763988073008,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "left_cap",
+      "file": "left_cap.stl",
+      "path": "design/stl/left_cap.stl",
+      "sha256": "d817a41e453641d00cb8ba15dd2548f445817b14e8fccdf743bd5d21d75fefb1",
+      "source_encoding": "binary",
+      "volume_mm3": 1453.3763988073008,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 492,
+        "triangle_count": 988
+      }
+    },
+    {
+      "vertices": 4563,
+      "triangles": 9122,
+      "min_xyz_mm": [
+        -4.9474968910217285,
+        -4.9474968910217285,
+        0.0
+      ],
+      "max_xyz_mm": [
+        4.9474968910217285,
+        4.9474968910217285,
+        14.0
+      ],
+      "size_mm": [
+        9.894993782043457,
+        9.894993782043457,
+        14.0
+      ],
+      "signed_volume_mm3": 451.7443426798706,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "mirror_cap_screw",
+      "file": "mirror_cap_screw.stl",
+      "path": "design/stl/mirror_cap_screw.stl",
+      "sha256": "8fe0170401fc6156fce14bb1b86ae2789e15ec7ea378f33a32d46e251ae61ff6",
+      "source_encoding": "binary",
+      "volume_mm3": 451.7443426798706,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 4563,
+        "triangle_count": 9122
+      }
+    },
+    {
+      "vertices": 5491,
+      "triangles": 10986,
+      "min_xyz_mm": [
+        -12.5,
+        -9.091882705688477,
+        0.0
+      ],
+      "max_xyz_mm": [
+        46.0,
+        64.0,
+        51.70000076293945
+      ],
+      "size_mm": [
+        58.5,
+        73.09188270568848,
+        51.70000076293945
+      ],
+      "signed_volume_mm3": 35539.087506352706,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "right_head_snap",
+      "file": "right_head_snap.stl",
+      "path": "design/stl/right_head_snap.stl",
+      "sha256": "c6af371b3f830141c5152283d05df247650c2bad045a75ca9abd7ab5248748c8",
+      "source_encoding": "binary",
+      "volume_mm3": 35539.087506352706,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 5491,
+        "triangle_count": 10986
+      }
+    },
+    {
+      "vertices": 5491,
+      "triangles": 10986,
+      "min_xyz_mm": [
+        -46.0,
+        -9.091882705688477,
+        0.0
+      ],
+      "max_xyz_mm": [
+        12.5,
+        64.0,
+        51.70000076293945
+      ],
+      "size_mm": [
+        58.5,
+        73.09188270568848,
+        51.70000076293945
+      ],
+      "signed_volume_mm3": 35539.08750096524,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "left_head_snap",
+      "file": "left_head_snap.stl",
+      "path": "design/stl/left_head_snap.stl",
+      "sha256": "7d4696f4fa3a091bdc879d40b408edb5d3295af2a028d13aedb5f1ba942a427b",
+      "source_encoding": "binary",
+      "volume_mm3": 35539.08750096524,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 5491,
+        "triangle_count": 10986
+      }
+    },
+    {
+      "vertices": 676,
+      "triangles": 1348,
+      "min_xyz_mm": [
+        -0.5060958862304688,
+        -35.50609588623047,
+        0.0
+      ],
+      "max_xyz_mm": [
+        43.89188003540039,
+        8.891881942749023,
+        4.0
+      ],
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "signed_volume_mm3": 1424.1516029946274,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "right_cap_snap",
+      "file": "right_cap_snap.stl",
+      "path": "design/stl/right_cap_snap.stl",
+      "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9",
+      "source_encoding": "binary",
+      "volume_mm3": 1424.1516029946274,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 676,
+        "triangle_count": 1348
+      }
+    },
+    {
+      "vertices": 676,
+      "triangles": 1348,
+      "min_xyz_mm": [
+        -43.89188003540039,
+        -35.50609588623047,
+        0.0
+      ],
+      "max_xyz_mm": [
+        0.5060958862304688,
+        8.891881942749023,
+        4.0
+      ],
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "signed_volume_mm3": 1424.1516029946267,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "left_cap_snap",
+      "file": "left_cap_snap.stl",
+      "path": "design/stl/left_cap_snap.stl",
+      "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608",
+      "source_encoding": "binary",
+      "volume_mm3": 1424.1516029946267,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 676,
+        "triangle_count": 1348
+      }
+    },
+    {
+      "vertices": 2710,
+      "triangles": 5420,
+      "min_xyz_mm": [
+        -122.0,
+        -2.0,
+        0.0
+      ],
+      "max_xyz_mm": [
+        122.0,
+        14.0,
+        14.0
+      ],
+      "size_mm": [
+        244.0,
+        16.0,
+        14.0
+      ],
+      "signed_volume_mm3": 23551.985168343377,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "rail",
+      "file": "rail.stl",
+      "path": "design/stl/rail.stl",
+      "sha256": "febf63f2a74d52fe151552621af43b217ddc264dae8461e845e140dea6577ce8",
+      "source_encoding": "binary",
+      "volume_mm3": 23551.985168343377,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 2710,
+        "triangle_count": 5420
+      }
+    },
+    {
+      "vertices": 18015,
+      "triangles": 36026,
+      "min_xyz_mm": [
+        -7.466044902801514,
+        -7.466044902801514,
+        0.0
+      ],
+      "max_xyz_mm": [
+        7.466044902801514,
+        7.466044902801514,
+        19.0
+      ],
+      "size_mm": [
+        14.932089805603027,
+        14.932089805603027,
+        19.0
+      ],
+      "signed_volume_mm3": 1618.7139011675122,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "clamp_screw",
+      "file": "clamp_screw.stl",
+      "path": "design/stl/clamp_screw.stl",
+      "sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7",
+      "source_encoding": "binary",
+      "volume_mm3": 1618.7139011675122,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 18015,
+        "triangle_count": 36026
+      }
+    },
+    {
+      "vertices": 3378,
+      "triangles": 6752,
+      "min_xyz_mm": [
+        -7.9660444259643555,
+        -7.9660444259643555,
+        0.0
+      ],
+      "max_xyz_mm": [
+        7.9660444259643555,
+        7.9660444259643555,
+        11.600000381469727
+      ],
+      "size_mm": [
+        15.932088851928711,
+        15.932088851928711,
+        11.600000381469727
+      ],
+      "signed_volume_mm3": 1081.4206414342796,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "end_stop_screw",
+      "file": "end_stop_screw.stl",
+      "path": "design/stl/end_stop_screw.stl",
+      "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a",
+      "source_encoding": "binary",
+      "volume_mm3": 1081.4206414342796,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 3378,
+        "triangle_count": 6752
+      }
+    },
+    {
+      "vertices": 16000,
+      "triangles": 32020,
+      "min_xyz_mm": [
+        -25.0,
+        -11.0,
+        0.0
+      ],
+      "max_xyz_mm": [
+        55.0,
+        36.0,
+        8.0
+      ],
+      "size_mm": [
+        80.0,
+        47.0,
+        8.0
+      ],
+      "signed_volume_mm3": 27039.519314231613,
+      "boundary_or_nonmanifold_edges": 0,
+      "inconsistent_oriented_edges": 0,
+      "connected_shells": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "topology_pass": true,
+      "id": "thread_fit_block",
+      "file": "thread_fit_block.stl",
+      "path": "design/stl/thread_fit_block.stl",
+      "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08",
+      "source_encoding": "binary",
+      "volume_mm3": 27039.519314231613,
+      "closed_edges": true,
+      "independent_manifold_check": {
+        "status": "PASS",
+        "library_version": [
+          2,
+          5,
+          0
+        ],
+        "is_valid": true,
+        "is_manifold_and_oriented": true,
+        "vertex_count": 16000,
+        "triangle_count": 32020
+      }
+    }
+  ],
+  "limitations": [
+    "Mesh checks do not prove absence of every geometric self-intersection.",
+    "Solid volume is not sliced filament consumption.",
+    "A source hash associates this snapshot with the CAD files; inspect export records when establishing which CAD produced a mesh."
+  ],
+  "publication_context": {
+    "status_record": "testing_status.json at project root",
+    "physical_development": "Maintainer-confirmed physical prototyping/testing through V2–V4.",
+    "clinical_testing": "Not yet performed.",
+    "report_scope": "This report records digital geometry checks. Its physical-testing caveats are about what this report measured, not a denial of the project's physical development."
+  }
+}

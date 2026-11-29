@@ -1,0 +1,360 @@
+{
+  "schema_version": 4,
+  "design_version": "Hertel bench V04 - screw-retained mirror caps",
+  "handoff_date": "2026-11-29",
+  "units": "millimeter",
+  "source_cad": "design/cad/hertel_bench_v04.scad",
+  "source_dependencies": [
+    "design/cad/printed_threads.scad"
+  ],
+  "source_mesh_qa": "design/cad/mesh_qa.json",
+  "scope": "Neutral geometry and part placement for one selected build option; no machine-specific job or printer action is supplied.",
+  "nominal_build_volume_mm": [
+    270,
+    270,
+    270
+  ],
+  "layout_margin_reservation_mm": 5,
+  "layout_status": "One geometry-only arrangement containing eight replacement objects in one by-layer job. Actual U1 profile, keep-outs, supports, brim, tool mapping and toolpaths require local slicing.",
+  "recommended_material": "Use and record a suitable actual material/process. The maintainer physically tested V2–V4, but a complete transferable material/profile record was not supplied.",
+  "expected_instances": {
+    "right_head": 1,
+    "left_head": 1,
+    "right_cap": 1,
+    "left_cap": 1,
+    "mirror_cap_screw": 4
+  },
+  "assembly_instances": 8,
+  "test_instances": 0,
+  "source_inventory_types": 13,
+  "complete_instrument_printed_instances": 12,
+  "quantity_semantics": "quantity_total is the number on the requested upgrade plate; zero retains an optional/reference STL in the verified source inventory without printing it.",
+  "reused_existing_instances": {
+    "rail": 1,
+    "clamp_screw": 2,
+    "end_stop_screw": 1
+  },
+  "parts": [
+    {
+      "id": "right_head",
+      "stl": "design/stl/right_head.stl",
+      "cad_selector": "right_head",
+      "quantity_total": 1,
+      "assembly_part": true,
+      "orientation": "Upright on the authored base. All clamp and mirror-cap bores are right-handed, cut after the body reflection. Import the correct side STL; do not mirror it.",
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "upgrade",
+      "expected_size_mm": [
+        58.5,
+        73.09188270568848,
+        49.0
+      ]
+    },
+    {
+      "id": "left_head",
+      "stl": "design/stl/left_head.stl",
+      "cad_selector": "left_head",
+      "quantity_total": 1,
+      "assembly_part": true,
+      "orientation": "Upright on the authored base. All clamp and mirror-cap bores are right-handed, cut after the body reflection. Import the correct side STL; do not mirror it.",
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "upgrade",
+      "expected_size_mm": [
+        58.5,
+        73.09188270568848,
+        49.0
+      ]
+    },
+    {
+      "id": "right_cap",
+      "stl": "design/stl/right_cap.stl",
+      "cad_selector": "right_cap",
+      "quantity_total": 1,
+      "assembly_part": true,
+      "orientation": "Outside roof on the bed, mirror pocket facing up, as authored. Do not flip the exported cap again.",
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "upgrade",
+      "expected_size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ]
+    },
+    {
+      "id": "left_cap",
+      "stl": "design/stl/left_cap.stl",
+      "cad_selector": "left_cap",
+      "quantity_total": 1,
+      "assembly_part": true,
+      "orientation": "Outside roof on the bed, mirror pocket facing up, as authored. Do not flip the exported cap again.",
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "upgrade",
+      "expected_size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ]
+    },
+    {
+      "id": "mirror_cap_screw",
+      "stl": "design/stl/mirror_cap_screw.stl",
+      "cad_selector": "mirror_cap_screw",
+      "quantity_total": 4,
+      "assembly_part": true,
+      "inventory_role": "upgrade",
+      "orientation": "Knob on the bed and shaft upright, as authored. Four identical right-handed screws with the normal shallow scalloped grip. Do not mirror.",
+      "dimension_tolerance_mm": 2e-05,
+      "expected_size_mm": [
+        9.894993782043457,
+        9.894993782043457,
+        14.0
+      ]
+    },
+    {
+      "id": "right_head_snap",
+      "stl": "design/stl/right_head_snap.stl",
+      "cad_selector": "right_head_snap",
+      "quantity_total": 0,
+      "assembly_part": true,
+      "orientation": "Use the selector-provided print orientation; translations only after STL export. No global flipping, mirroring or scaling.",
+      "expected_size_mm": [
+        58.5,
+        73.09188270568848,
+        51.70000076293945
+      ],
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "optional_snap",
+      "use": "Optional matched snap head/cap pair. Excluded from the default screw-cap upgrade plate."
+    },
+    {
+      "id": "left_head_snap",
+      "stl": "design/stl/left_head_snap.stl",
+      "cad_selector": "left_head_snap",
+      "quantity_total": 0,
+      "assembly_part": true,
+      "orientation": "This selector cuts a right-handed bore after reflecting the unthreaded body. Do not create it by mirroring the right-head STL.",
+      "expected_size_mm": [
+        58.5,
+        73.09188270568848,
+        51.70000076293945
+      ],
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "optional_snap",
+      "use": "Optional matched snap head/cap pair. Excluded from the default screw-cap upgrade plate."
+    },
+    {
+      "id": "right_cap_snap",
+      "stl": "design/stl/right_cap_snap.stl",
+      "cad_selector": "right_cap_snap",
+      "quantity_total": 0,
+      "assembly_part": true,
+      "orientation": "CAD selector already places the outside roof down and mirror pocket up. Do not flip the exported cap again.",
+      "expected_size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "optional_snap",
+      "use": "Optional matched snap head/cap pair. Excluded from the default screw-cap upgrade plate."
+    },
+    {
+      "id": "left_cap_snap",
+      "stl": "design/stl/left_cap_snap.stl",
+      "cad_selector": "left_cap_snap",
+      "quantity_total": 0,
+      "assembly_part": true,
+      "orientation": "CAD selector already places the outside roof down and mirror pocket up. Do not flip the exported cap again.",
+      "expected_size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "optional_snap",
+      "use": "Optional matched snap head/cap pair. Excluded from the default screw-cap upgrade plate."
+    },
+    {
+      "id": "rail",
+      "stl": "design/stl/rail.stl",
+      "cad_selector": "rail",
+      "quantity_total": 0,
+      "assembly_part": true,
+      "orientation": "Use the selector-provided print orientation; translations only after STL export. No global flipping, mirroring or scaling.",
+      "expected_size_mm": [
+        244.0,
+        16.0,
+        14.0
+      ],
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "reused_reference",
+      "use": "Reference only; excluded from the default replacement-parts plate. Reuse the existing V3 part."
+    },
+    {
+      "id": "clamp_screw",
+      "stl": "design/stl/clamp_screw.stl",
+      "cad_selector": "clamp_screw",
+      "quantity_total": 0,
+      "assembly_part": true,
+      "orientation": "CAD selector already places the knob on the bed and shaft upright. Preserve the custom right-handed thread; no reflection.",
+      "expected_size_mm": [
+        14.932089805603027,
+        14.932089805603027,
+        19.0
+      ],
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "reused_reference",
+      "use": "Reference only; excluded from the default replacement-parts plate. Reuse the existing V3 part."
+    },
+    {
+      "id": "end_stop_screw",
+      "stl": "design/stl/end_stop_screw.stl",
+      "cad_selector": "end_stop_screw",
+      "quantity_total": 0,
+      "assembly_part": true,
+      "orientation": "CAD selector already places the knob on the bed and shaft upright. Preserve the custom right-handed thread; no reflection.",
+      "expected_size_mm": [
+        15.932088851928711,
+        15.932088851928711,
+        11.600000381469727
+      ],
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "reused_reference",
+      "use": "Reference only; excluded from the default replacement-parts plate. Reuse the existing V3 part."
+    },
+    {
+      "id": "thread_fit_block",
+      "stl": "design/stl/thread_fit_block.stl",
+      "cad_selector": "thread_fit_block",
+      "quantity_total": 0,
+      "assembly_part": false,
+      "orientation": "Use the selector-provided print orientation; translations only after STL export. No global flipping, mirroring or scaling.",
+      "expected_size_mm": [
+        80.0,
+        47.0,
+        8.0
+      ],
+      "dimension_tolerance_mm": 2e-05,
+      "inventory_role": "reference_test",
+      "use": "Existing D10/D8 thread-fit reference only; not a D6 cap-screw coupon and not printed by default."
+    }
+  ],
+  "plates": [
+    {
+      "id": "V04_mirror_caps_upgrade",
+      "title": "ONE JOB: 2 sliding heads + 2 caps + 4 cap screws",
+      "sequence_mode": "by_layer",
+      "prepare_now": true,
+      "job_intent": "Print only the eight V04 upgrade pieces. Reuse the existing V3 stem, both clamp thumb screws and end-stop.",
+      "post_print_checks": "For each new build, check head sliding and clamping, empty cap/screw seating and absence of bottoming, then mirror retention with clearance above the glass. Record actual material/process and observations. This is prospective guidance for the builder, not a statement that prior prototypes were untested.",
+      "items": [
+        {
+          "part": "right_head",
+          "instance_id": "V04_mirror_caps_upgrade_01_right_head",
+          "min_xy_mm": [
+            34,
+            62
+          ],
+          "z_min_mm": 0,
+          "rotation_deg_z": 0
+        },
+        {
+          "part": "left_head",
+          "instance_id": "V04_mirror_caps_upgrade_02_left_head",
+          "min_xy_mm": [
+            114,
+            62
+          ],
+          "z_min_mm": 0,
+          "rotation_deg_z": 0
+        },
+        {
+          "part": "right_cap",
+          "instance_id": "V04_mirror_caps_upgrade_03_right_cap",
+          "min_xy_mm": [
+            34,
+            164
+          ],
+          "z_min_mm": 0,
+          "rotation_deg_z": 0
+        },
+        {
+          "part": "left_cap",
+          "instance_id": "V04_mirror_caps_upgrade_04_left_cap",
+          "min_xy_mm": [
+            114,
+            164
+          ],
+          "z_min_mm": 0,
+          "rotation_deg_z": 0
+        },
+        {
+          "part": "mirror_cap_screw",
+          "instance_id": "V04_mirror_caps_upgrade_05_mirror_cap_screw",
+          "min_xy_mm": [
+            194,
+            62
+          ],
+          "z_min_mm": 0,
+          "rotation_deg_z": 0,
+          "display_name": "mirror_cap_screw 1 of 4"
+        },
+        {
+          "part": "mirror_cap_screw",
+          "instance_id": "V04_mirror_caps_upgrade_06_mirror_cap_screw",
+          "min_xy_mm": [
+            226,
+            62
+          ],
+          "z_min_mm": 0,
+          "rotation_deg_z": 0,
+          "display_name": "mirror_cap_screw 2 of 4"
+        },
+        {
+          "part": "mirror_cap_screw",
+          "instance_id": "V04_mirror_caps_upgrade_07_mirror_cap_screw",
+          "min_xy_mm": [
+            194,
+            99
+          ],
+          "z_min_mm": 0,
+          "rotation_deg_z": 0,
+          "display_name": "mirror_cap_screw 3 of 4"
+        },
+        {
+          "part": "mirror_cap_screw",
+          "instance_id": "V04_mirror_caps_upgrade_08_mirror_cap_screw",
+          "min_xy_mm": [
+            226,
+            99
+          ],
+          "z_min_mm": 0,
+          "rotation_deg_z": 0,
+          "display_name": "mirror_cap_screw 4 of 4"
+        }
+      ],
+      "layout_note": "Compact centered arrangement; no rotations or reflections. The 5-mm XY reservations are clearance envelopes, not generated brims."
+    }
+  ],
+  "optional_accessories": "Matched *_snap heads and caps are supplied as source/STLs only, not on the default plate. mirror_shim remains source-only for measured-fit use. The removed short-stem fit fixture is not supplied.",
+  "revision_note": "V04 merges the V3.5 grippy-clamp reference and tighter Y guides, adding default screw-retained mirror caps. Four new cap screws use normal scalloping and 0.50-mm diametral female allowance. The requested plate excludes all already-owned parts and alternatives.",
+  "lateral_fit_revision": {
+    "affected_part_types": [
+      "right_head",
+      "left_head"
+    ],
+    "guide_Y_clearance_per_side_mm": 0.15,
+    "guide_Y_opening_mm": 12.3,
+    "guide_Z_clearance_per_side_mm": 0.3,
+    "guide_Z_opening_mm": 8.6,
+    "thread_diametral_allowance_mm": 0.5,
+    "physical_status": "Physical prototype testing and revisions through V2–V4 are confirmed by the maintainer. Quantified residual guide-play data are not supplied in this layout plan."
+  },
+  "cap_fastener_revision": {
+    "nominal_diameter_mm": 6,
+    "pitch_mm": 2,
+    "female_diametral_allowance_mm": 0.5,
+    "screws_per_cap": 2,
+    "physical_status": "Physical development through V04 is confirmed. The 0.50-mm allowance was selected from the recorded D10/D8 preference and requested for D6; no separate quantitative D6 fit/torque series is supplied here."
+  }
+}
