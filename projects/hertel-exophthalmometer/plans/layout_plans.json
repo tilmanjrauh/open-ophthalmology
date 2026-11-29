@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "purpose": "Two alternative one-plate jobs for the same V04 design. Choose complete_build for a new instrument or mirror_caps_upgrade when reusing the V3 rail/clamps/end stop.",
+  "plans": [
+    "plans/print_plan.json",
+    "plans/print_plan_complete.json"
+  ]
+}
