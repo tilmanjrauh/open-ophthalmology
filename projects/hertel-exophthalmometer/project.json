@@ -2,14 +2,14 @@
   "schema_version": 1,
   "id": "hertel-exophthalmometer",
   "title": "Hertel-style exophthalmometer",
-  "version": "0.4.0",
-  "design_version": "V04",
-  "documentation_date": "2026-11-29",
-  "release_tag": "hertel-v0.4.0",
+  "version": "0.5.2",
+  "design_version": "V05.2",
+  "documentation_date": "2026-12-06",
+  "release_tag": "hertel-v0.5.2",
   "publication_state": "prerelease",
-  "release_date": "2026-11-29",
-  "release_url": "https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/hertel-v0.4.0",
-  "tagged_source_url": "https://github.com/tilmanjrauh/open-ophthalmology/tree/hertel-v0.4.0/projects/hertel-exophthalmometer",
+  "release_date": "2026-12-06",
+  "release_url": "https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/hertel-v0.5.2",
+  "tagged_source_url": "https://github.com/tilmanjrauh/open-ophthalmology/tree/hertel-v0.5.2/projects/hertel-exophthalmometer/v0.5.2",
   "source_repository": "https://github.com/tilmanjrauh/open-ophthalmology",
   "repository_path": "projects/hertel-exophthalmometer",
   "maintainer": "Tilman Julian Rauh",
@@ -19,7 +19,7 @@
     "original_documentation_reports_and_illustrations": "CC-BY-SA-4.0"
   },
   "evidence": {
-    "physical_prototyping": "confirmed_maintainer_report_V2_through_V4",
+    "physical_prototyping": "V05.2_printed_frame_photographed_V2_V4_testing_maintainer_reported",
     "clinical_testing": "not_yet_performed",
     "quantified_measurement_accuracy": "not_established_by_supplied_dataset",
     "independent_physical_reproduction": "not_documented",
@@ -31,14 +31,16 @@
     "exact_tested_material": null,
     "qualified_process_profile_supplied": false,
     "gcode_included": false,
-    "source_stl_types": 13,
+    "source_stl_types": 20,
     "full_build_pieces": 12,
-    "existing_V3_upgrade_pieces": 8
+    "existing_V04_upgrade_pieces": 5,
+    "existing_V051_caps_pieces": 2
   },
   "layouts": {
-    "complete": "layouts/V04_complete_build.geometry-only.3mf",
-    "upgrade": "layouts/V04_mirror_caps_upgrade.geometry-only.3mf",
-    "selection": "Alternative jobs; choose one for the intended build."
+    "complete": "v0.5.2/V05_2_complete_build.multimaterial.3mf",
+    "u1": "v0.5.2/U1_complete_marked.3mf",
+    "upgrade": "v0.5.2/V05_2_upgrade.multimaterial.3mf",
+    "caps_only": "v0.5.2/V05_2_caps_only.multimaterial.3mf"
   },
   "external_components": {
     "first_surface_mirrors": {
@@ -49,21 +51,8 @@
         3
       ]
     },
-    "printable_film_and_scales": "Two front strips and two mirror-scale strips; see BOM.md"
+    "printable_film_and_scales": "Two front films and two mirror-scale strips for comparison. See v0.5.2/BUILD.md."
   },
-  "design_parameters": {
-    "rail_section_mm": [
-      12,
-      8
-    ],
-    "head_guide_opening_mm": [
-      12.3,
-      8.6
-    ],
-    "cap_screw_nominal_diameter_mm": 6,
-    "custom_thread_pitch_mm": 2,
-    "female_diametral_allowance_mm": 0.5
-  },
-  "source_cad_sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8",
-  "unchanged_upgrade_3mf_sha256": "8a460a20c985c3606a249d20478053e517335d27fc762054375d2c561c045a1e"
+  "source_cad_sha256": "ff5a571cfba66ed1bcd08d63ecea9f432f0187b139cd9dee95477eb485d56bc1",
+  "previous_release_url": "https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/hertel-v0.4.0"
 }

@@ -1,6 +1,14 @@
 # Testing and validation status
 
-## Current status
+## V05.2
+
+The photographs show a printed and assembled frame. The front-film slots appear empty, and the images do not establish whether either mirror is installed. The builder reported hands-on testing of V2–V4. Those results do not establish how the new scales perform.
+
+The digital checks cover the design and file geometry. Calibration, repeatability, comparison with a reference instrument and clinical validation remain open. **For bench development only. Do not use for patient examinations or clinical decisions.**
+
+[Photographs](v0.5.2/#photographs) · [V05.2 bench checks](v0.5.2/BUILD.md)
+
+## Historical record through V04
 
 **The Hertel project was physically prototyped and tested through V2–V4.** Changes to retention, printed threads, grips, contact geometry, film supports and guide fit were informed by hands-on development feedback. **Clinical testing and validation have not yet been performed.**
 

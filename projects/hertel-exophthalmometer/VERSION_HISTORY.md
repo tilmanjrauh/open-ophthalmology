@@ -1,5 +1,11 @@
 # Hertel prototype version history
 
+## V05.2 · 6 December 2026
+
+[V05.2](v0.5.2/) retains the guarded mirror position, rounded seats and front rail markings of the V05.1 design. It adds two oppositely numbered mirror caps with a separate 18 mm reference stripe. Four photographs document assembly of the printed frame. Optical and clinical performance remain unverified.
+
+## Earlier prototypes
+
 The V2–V4 development sequence included **physical printing, assembly and testing, with revisions driven by hands-on feedback**. This is the maintainer's current account of the project. Clinical testing has not yet been performed. The version history below records the reported observations and the resulting design decisions; it does not convert qualitative feedback into measured accuracy or durability results. See [Testing and validation](TESTING_AND_VALIDATION.md) and the [machine-readable status](testing_status.json).
 
 Version labels refer to design revisions. Dates in the archived design reports identify documentation/export snapshots and must not be read as a complete dated log of the physical builds.
