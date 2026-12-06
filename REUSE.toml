@@ -55,3 +55,34 @@ path = [
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Tilman Julian Rauh"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = [
+  "projects/hertel-exophthalmometer/v0.5.2/*.py",
+  "projects/hertel-exophthalmometer/v0.5.2/*.scad",
+  "projects/hertel-exophthalmometer/v0.5.2/*.stl",
+  "projects/hertel-exophthalmometer/v0.5.2/*.3mf",
+  "projects/hertel-exophthalmometer/v0.5.2/*.svg",
+  "projects/hertel-exophthalmometer/v0.5.2/*.pdf",
+  "projects/hertel-exophthalmometer/v0.5.2/complete.json",
+  "projects/hertel-exophthalmometer/v0.5.2/upgrade.json",
+  "projects/hertel-exophthalmometer/v0.5.2/caps_only.json"
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Tilman Julian Rauh"
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+path = [
+  "projects/hertel-exophthalmometer/v0.5.2/*.md",
+  "projects/hertel-exophthalmometer/v0.5.2/*.webp",
+  "projects/hertel-exophthalmometer/v0.5.2/CITATION.cff",
+  "projects/hertel-exophthalmometer/v0.5.2/SHA256SUMS.txt",
+  "projects/hertel-exophthalmometer/v0.5.2/CARRIED_FORWARD_PARTS.json",
+  "projects/hertel-exophthalmometer/v0.5.2/EXPORT_RECORD.json",
+  "projects/hertel-exophthalmometer/v0.5.2/OPTICAL_SCALE_ARTWORK_QA.json",
+  "projects/hertel-exophthalmometer/v0.5.2/inventory.json"
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Tilman Julian Rauh"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
