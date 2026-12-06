@@ -1,0 +1,273 @@
+{
+  "design_version": "V05.2",
+  "units": "millimeter",
+  "source_files": [
+    "hertel_bench_v05_2.scad",
+    "printed_threads.scad",
+    "rail_scale.scad",
+    "cap_scale.scad"
+  ],
+  "parts": [
+    {
+      "id": "clamp_screw",
+      "file": "clamp_screw.stl",
+      "cad_selector": "clamp_screw",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        14.932089805603027,
+        14.932089805603027,
+        19.0
+      ],
+      "sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7"
+    },
+    {
+      "id": "end_stop_screw",
+      "file": "end_stop_screw.stl",
+      "cad_selector": "end_stop_screw",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        15.932088851928711,
+        15.932088851928711,
+        11.600000381469727
+      ],
+      "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a"
+    },
+    {
+      "id": "left_cap",
+      "file": "left_cap.stl",
+      "cad_selector": "left_cap",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "sha256": "d817a41e453641d00cb8ba15dd2548f445817b14e8fccdf743bd5d21d75fefb1"
+    },
+    {
+      "id": "left_cap_body",
+      "file": "left_cap_body.stl",
+      "cad_selector": "left_cap_body",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "sha256": "b3d00d87d60b57bffd7ce0282a2333c1186cce99f43dc1ece7f5575457281413",
+      "size_mm": [
+        44.39797669649124,
+        44.39797782897949,
+        4.0
+      ]
+    },
+    {
+      "id": "left_cap_markings",
+      "file": "left_cap_markings.stl",
+      "cad_selector": "left_cap_markings",
+      "allow_multiple_shells": true,
+      "expected_min_z_mm": 0.2,
+      "sha256": "eabdca9d5a933233726538161df88e3d92f24b685a75cf3ac619022dd39fecdf",
+      "size_mm": [
+        32.386470079422,
+        32.386470437049866,
+        3.5999908447265625
+      ]
+    },
+    {
+      "id": "left_cap_reference",
+      "file": "left_cap_reference.stl",
+      "cad_selector": "left_cap_reference",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0.2,
+      "sha256": "1ecfcc7ada87da986fbc6fc530386c35d0ce1ac12131d296f5284363116c468a",
+      "size_mm": [
+        0.8485279083251953,
+        0.8485279083251953,
+        3.599999949336052
+      ]
+    },
+    {
+      "id": "left_cap_snap",
+      "file": "left_cap_snap.stl",
+      "cad_selector": "left_cap_snap",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608"
+    },
+    {
+      "id": "left_head",
+      "file": "left_head.stl",
+      "cad_selector": "left_head",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        58.6918830871582,
+        72.9931526184082,
+        38.0
+      ],
+      "sha256": "3a3b596a86e8136da0bbfeab913de9947e22d26d6cc320ea9d5f73fa06916338"
+    },
+    {
+      "id": "left_head_snap",
+      "file": "left_head_snap.stl",
+      "cad_selector": "left_head_snap",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        58.6918830871582,
+        72.9931526184082,
+        40.70000076293945
+      ],
+      "sha256": "79821cd291b20781f98f66fb2f050e27454706fc2b56fa9753e84c642a736be3"
+    },
+    {
+      "id": "mirror_cap_screw",
+      "file": "mirror_cap_screw.stl",
+      "cad_selector": "mirror_cap_screw",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        9.894993782043457,
+        9.894993782043457,
+        14.0
+      ],
+      "sha256": "8fe0170401fc6156fce14bb1b86ae2789e15ec7ea378f33a32d46e251ae61ff6"
+    },
+    {
+      "id": "rail_body",
+      "file": "rail_body.stl",
+      "cad_selector": "rail_body",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        244.0,
+        16.0,
+        14.0
+      ],
+      "sha256": "5796fb6b8561ca76d03a609061ecc5eeda9f6def1de0ee82a6491089b3383508"
+    },
+    {
+      "id": "rail_markings",
+      "file": "rail_markings.stl",
+      "cad_selector": "rail_markings",
+      "allow_multiple_shells": true,
+      "expected_min_z_mm": 0.6,
+      "size_mm": [
+        163.4749755859375,
+        0.6000000089406967,
+        6.8000030517578125
+      ],
+      "sha256": "0210d7c5246f305cba815ebb302081b76e934d3e1f033512644a413d0bbf46f4"
+    },
+    {
+      "id": "right_cap",
+      "file": "right_cap.stl",
+      "cad_selector": "right_cap",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "sha256": "b56365078a83be3f394bf7876eda6bc1f55c32edc96bf2b13a30441ec251790e"
+    },
+    {
+      "id": "right_cap_body",
+      "file": "right_cap_body.stl",
+      "cad_selector": "right_cap_body",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "sha256": "c3cca3b0f06d4183baf7b895db7db29da7339bbf97600c3b44fb6185a2448922",
+      "size_mm": [
+        44.39797669649124,
+        44.39797782897949,
+        4.0
+      ]
+    },
+    {
+      "id": "right_cap_markings",
+      "file": "right_cap_markings.stl",
+      "cad_selector": "right_cap_markings",
+      "allow_multiple_shells": true,
+      "expected_min_z_mm": 0.2,
+      "sha256": "8238643a210e5b63d94f8e0ede4e384fe0600451dab83c51c841729c4a3f20d1",
+      "size_mm": [
+        32.38645935058594,
+        32.38645964860916,
+        3.5999908447265625
+      ]
+    },
+    {
+      "id": "right_cap_reference",
+      "file": "right_cap_reference.stl",
+      "cad_selector": "right_cap_reference",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0.2,
+      "sha256": "eb1aaef3f1ad76dc568b362363f847f13d03cb378f5652a7dc3fb221c1d3139d",
+      "size_mm": [
+        0.8485279083251953,
+        0.8485279083251953,
+        3.599999949336052
+      ]
+    },
+    {
+      "id": "right_cap_snap",
+      "file": "right_cap_snap.stl",
+      "cad_selector": "right_cap_snap",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        44.39797592163086,
+        44.39797782897949,
+        4.0
+      ],
+      "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9"
+    },
+    {
+      "id": "right_head",
+      "file": "right_head.stl",
+      "cad_selector": "right_head",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        58.6918830871582,
+        72.9931526184082,
+        38.0
+      ],
+      "sha256": "03dc37228634bc230c6a7c27fe22508396940d030a08a59e3a4c83993483dfc5"
+    },
+    {
+      "id": "right_head_snap",
+      "file": "right_head_snap.stl",
+      "cad_selector": "right_head_snap",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        58.6918830871582,
+        72.9931526184082,
+        40.70000076293945
+      ],
+      "sha256": "41dd0a50cea935244cf1ab19f2a3f7b80faa3413f10a746b634c396753ff6c82"
+    },
+    {
+      "id": "thread_fit_block",
+      "file": "thread_fit_block.stl",
+      "cad_selector": "thread_fit_block",
+      "allow_multiple_shells": false,
+      "expected_min_z_mm": 0,
+      "size_mm": [
+        80.0,
+        47.0,
+        8.0
+      ],
+      "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08"
+    }
+  ],
+  "note": "Twenty STL source types include optional original plain/snap caps and a thread coupon; plate plans select the needed pieces. Inlay volumes share the cap or rail body coordinate system."
+}

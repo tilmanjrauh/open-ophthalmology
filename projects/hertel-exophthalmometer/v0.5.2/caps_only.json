@@ -1,0 +1,144 @@
+{
+  "design_version": "V05.2",
+  "units": "millimeter",
+  "bed_size_mm": [
+    270,
+    270,
+    270
+  ],
+  "margin_mm": 5,
+  "sequence_mode": "by_layer",
+  "materials": [
+    {
+      "name": "Transparent PLA - rail and marked cap bodies",
+      "displaycolor": "#E1E9EEFF",
+      "logical_extruder": 1
+    },
+    {
+      "name": "Black PLA - measurement inlays and printed fittings",
+      "displaycolor": "#15191DFF",
+      "logical_extruder": 2
+    },
+    {
+      "name": "Golden-yellow PLA - 18 mm cap reference",
+      "displaycolor": "#E3AA24FF",
+      "logical_extruder": 3
+    }
+  ],
+  "keepouts": [
+    {
+      "name": "Optional prime-tower reservation: 40 × 40 mm plus 5 mm margin; verify actual three-material footprint locally",
+      "xy_box_mm": [
+        215,
+        215,
+        265,
+        265
+      ],
+      "nominal_tower_xy_box_mm": [
+        220,
+        220,
+        260,
+        260
+      ],
+      "generated": false
+    }
+  ],
+  "local_filament_mapping": {
+    "logical_1": "Map to currently loaded compatible transparent filament; do not infer physical tool number.",
+    "logical_2": "Map to currently loaded compatible black filament; do not infer physical tool number.",
+    "logical_3": "Map to currently loaded compatible golden-yellow filament. A later red assignment uses the same reference geometry.",
+    "same_polymer_family": true,
+    "current_loaded_spools_verified": false
+  },
+  "source_cad": "hertel_bench_v05_2.scad",
+  "notes": [
+    "Three alternative jobs: five-piece upgrade, two-cap-only replacement, or twelve-piece complete build.",
+    "Each marked cap is one three-material object. Preserve body, black markings and reference stripe at their common origin.",
+    "The rail remains one two-material object with its common origin preserved.",
+    "The golden-yellow reference replaces the black 18 tick; colour is not a geometric centre or universal calibration.",
+    "Five-millimetre part reservations and the empty prime-tower envelope are geometry allowances, not generated supports, brims or a prime tower.",
+    "Local slicing must check actual U1 keep-outs, adhesion settings, material compatibility, registration and tool mapping.",
+    "This layout defines geometry and material roles. See BUILD.md for the photographed V05.2 assembly."
+  ],
+  "title": "V05.2 marked caps only: 2 printed pieces, 6 material component instances",
+  "job": "caps_only",
+  "layout_file": "V05_2_caps_only.multimaterial.3mf",
+  "parts": [
+    {
+      "id": "right_cap_body",
+      "stl": "right_cap_body.stl",
+      "material": 0,
+      "assembly_role": "transparent cap body with recessed measurement pockets"
+    },
+    {
+      "id": "right_cap_markings",
+      "stl": "right_cap_markings.stl",
+      "material": 1,
+      "assembly_role": "black 0–30 measurement ticks/numerals; aligned co-print material",
+      "allow_multiple_shells": true
+    },
+    {
+      "id": "right_cap_reference",
+      "stl": "right_cap_reference.stl",
+      "material": 2,
+      "assembly_role": "golden-yellow 18 reference stripe; aligned co-print material"
+    },
+    {
+      "id": "left_cap_body",
+      "stl": "left_cap_body.stl",
+      "material": 0,
+      "assembly_role": "transparent cap body with recessed measurement pockets"
+    },
+    {
+      "id": "left_cap_markings",
+      "stl": "left_cap_markings.stl",
+      "material": 1,
+      "assembly_role": "black 0–30 measurement ticks/numerals; aligned co-print material",
+      "allow_multiple_shells": true
+    },
+    {
+      "id": "left_cap_reference",
+      "stl": "left_cap_reference.stl",
+      "material": 2,
+      "assembly_role": "golden-yellow 18 reference stripe; aligned co-print material"
+    }
+  ],
+  "objects": [
+    {
+      "name": "V05_2_01_right_marked_cap",
+      "parts": [
+        "right_cap_body",
+        "right_cap_markings",
+        "right_cap_reference"
+      ],
+      "min_xy_mm": [
+        70,
+        95
+      ]
+    },
+    {
+      "name": "V05_2_02_left_marked_cap",
+      "parts": [
+        "left_cap_body",
+        "left_cap_markings",
+        "left_cap_reference"
+      ],
+      "min_xy_mm": [
+        150,
+        95
+      ]
+    }
+  ],
+  "physical_printed_pieces": 2,
+  "material_component_instances": 6,
+  "reuse_from_v04": {
+    "mirror_cap_screw": 4,
+    "clamp_screw": 2,
+    "end_stop_screw": 1
+  },
+  "reuse_from_v05_1": {
+    "right_head": 1,
+    "left_head": 1,
+    "graduated_rail_assembly": 1
+  }
+}
