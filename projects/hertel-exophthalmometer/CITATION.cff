@@ -1,18 +1,18 @@
 cff-version: 1.2.0
-message: "Cite this version when using the V04 design, manufacturing files or project documentation."
-title: "Open Ophthalmology: Hertel-style exophthalmometer V04"
+message: "Cite this version when using the V05.2 design, manufacturing files or project documentation."
+title: "Open Ophthalmology: Hertel-style exophthalmometer V05.2"
 type: dataset
-version: "0.4.0"
-date-released: 2026-11-29
+version: "0.5.2"
+date-released: 2026-12-06
 authors:
   - family-names: "Rauh"
     given-names: "Tilman Julian"
 repository-code: "https://github.com/tilmanjrauh/open-ophthalmology"
-url: "https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/hertel-v0.4.0"
+url: "https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/hertel-v0.5.2"
 license:
   - CERN-OHL-S-2.0
   - CC-BY-SA-4.0
-abstract: "Editable design, printable geometry and documentation for a Hertel-style exophthalmometer prototype. V04 consolidates physical prototype revisions from V2 through V4, including printed screw retention for mirror caps and tighter horizontal guides. Physical prototype testing is designer-reported; clinical validation remains pending."
+abstract: "The V05.2 bench prototype has two graduated mirror caps and an examiner-facing rail scale. Photographs document the printed frame. Optical accuracy and clinical performance remain unverified."
 keywords:
   - ophthalmology
   - exophthalmometry

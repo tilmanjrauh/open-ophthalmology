@@ -1,0 +1,239 @@
+{
+  "source_snapshot": [
+    {
+      "path": "hertel_bench_v05_2.scad",
+      "sha256": "ff5a571cfba66ed1bcd08d63ecea9f432f0187b139cd9dee95477eb485d56bc1",
+      "original_sha256": "e05de11cb2219d51f5c443d0e5cfb65f2b9e5900a04180942386d76aa4a73420",
+      "note": "Only the comment describing the build status changed for publication."
+    },
+    {
+      "path": "printed_threads.scad",
+      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+    },
+    {
+      "path": "rail_scale.scad",
+      "sha256": "da62fb9ee3f8acb10293453b9992f7ee72881b494a6e6199cb191f3ce3a07085"
+    },
+    {
+      "path": "cap_scale.scad",
+      "sha256": "2a9ce72d1fd8e809806089c916eb56efa41a46e32eb11350dfd7c81a03de18a3"
+    }
+  ],
+  "exports": [
+    {
+      "part": "right_cap_body",
+      "file": "right_cap_body.stl",
+      "sha256": "c3cca3b0f06d4183baf7b895db7db29da7339bbf97600c3b44fb6185a2448922",
+      "mesh_checks": {
+        "vertices": 2262,
+        "triangles": 4528,
+        "min_xyz_mm": [
+          -0.5060966610908508,
+          -35.50609588623047,
+          0.0
+        ],
+        "max_xyz_mm": [
+          43.89188003540039,
+          8.891881942749023,
+          4.0
+        ],
+        "size_mm": [
+          44.39797669649124,
+          44.39797782897949,
+          4.0
+        ],
+        "signed_volume_mm3": 1422.498433613916,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true,
+        "single_shell_topology_pass": true,
+        "shell_policy": "One connected shell required"
+      },
+      "openscad_output": "Geometries in cache: 110\nGeometry cache size in bytes: 729424\nCGAL Polyhedrons in cache: 9\nCGAL cache size in bytes: 18608112\nTotal rendering time: 0:00:06.071\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     2262\n   Halfedges:    6938\n   Edges:        3469\n   Halffacets:   2514\n   Facets:       1257\n   Volumes:         2",
+      "face_retriangulation_audit": null
+    },
+    {
+      "part": "right_cap_markings",
+      "file": "right_cap_markings.stl",
+      "sha256": "8238643a210e5b63d94f8e0ede4e384fe0600451dab83c51c841729c4a3f20d1",
+      "mesh_checks": {
+        "vertices": 1006,
+        "triangles": 1860,
+        "min_xyz_mm": [
+          2.2989730834960938,
+          -31.806753158569336,
+          0.20001220703125
+        ],
+        "max_xyz_mm": [
+          34.68543243408203,
+          0.5797064900398254,
+          3.8000030517578125
+        ],
+        "size_mm": [
+          32.38645935058594,
+          32.38645964860916,
+          3.5999908447265625
+        ],
+        "signed_volume_mm3": 21.84263619768586,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 42,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true,
+        "single_shell_topology_pass": false,
+        "shell_policy": "Multiple closed islands explicitly allowed for this material volume"
+      },
+      "openscad_output": "Geometries in cache: 84\nGeometry cache size in bytes: 716744\nCGAL Polyhedrons in cache: 0\nCGAL cache size in bytes: 0\nTotal rendering time: 0:00:00.006\n   Top level object is a 3D object:\n   Facets:       1860",
+      "face_retriangulation_audit": null
+    },
+    {
+      "part": "right_cap_reference",
+      "file": "right_cap_reference.stl",
+      "sha256": "eb1aaef3f1ad76dc568b362363f847f13d03cb378f5652a7dc3fb221c1d3139d",
+      "mesh_checks": {
+        "vertices": 8,
+        "triangles": 12,
+        "min_xyz_mm": [
+          20.687868118286133,
+          -18.657716751098633,
+          0.20000000298023224
+        ],
+        "max_xyz_mm": [
+          21.536396026611328,
+          -17.809188842773438,
+          3.799999952316284
+        ],
+        "size_mm": [
+          0.8485279083251953,
+          0.8485279083251953,
+          3.599999949336052
+        ],
+        "signed_volume_mm3": 1.2959992819331045,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true,
+        "single_shell_topology_pass": true,
+        "shell_policy": "One connected shell required"
+      },
+      "openscad_output": "Geometries in cache: 7\nGeometry cache size in bytes: 5368\nCGAL Polyhedrons in cache: 0\nCGAL cache size in bytes: 0\nTotal rendering time: 0:00:00.000\n   Top level object is a 3D object:\n   Facets:         12",
+      "face_retriangulation_audit": null
+    },
+    {
+      "part": "left_cap_body",
+      "file": "left_cap_body.stl",
+      "sha256": "b3d00d87d60b57bffd7ce0282a2333c1186cce99f43dc1ece7f5575457281413",
+      "mesh_checks": {
+        "vertices": 2283,
+        "triangles": 4570,
+        "min_xyz_mm": [
+          -43.89188003540039,
+          -35.50609588623047,
+          0.0
+        ],
+        "max_xyz_mm": [
+          0.5060966610908508,
+          8.891881942749023,
+          4.0
+        ],
+        "size_mm": [
+          44.39797669649124,
+          44.39797782897949,
+          4.0
+        ],
+        "signed_volume_mm3": 1422.4984128860842,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true,
+        "single_shell_topology_pass": true,
+        "shell_policy": "One connected shell required"
+      },
+      "openscad_output": "Geometries in cache: 110\nGeometry cache size in bytes: 729424\nCGAL Polyhedrons in cache: 10\nCGAL cache size in bytes: 22091936\nTotal rendering time: 0:00:07.623\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:     2283\n   Halfedges:    6988\n   Edges:        3494\n   Halffacets:   2522\n   Facets:       1261\n   Volumes:         2",
+      "face_retriangulation_audit": null
+    },
+    {
+      "part": "left_cap_markings",
+      "file": "left_cap_markings.stl",
+      "sha256": "eabdca9d5a933233726538161df88e3d92f24b685a75cf3ac619022dd39fecdf",
+      "mesh_checks": {
+        "vertices": 1006,
+        "triangles": 1860,
+        "min_xyz_mm": [
+          -34.68543243408203,
+          -31.806753158569336,
+          0.20001220703125
+        ],
+        "max_xyz_mm": [
+          -2.298962354660034,
+          0.5797172784805298,
+          3.8000030517578125
+        ],
+        "size_mm": [
+          32.386470079422,
+          32.386470437049866,
+          3.5999908447265625
+        ],
+        "signed_volume_mm3": 21.842644923588892,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 42,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true,
+        "single_shell_topology_pass": false,
+        "shell_policy": "Multiple closed islands explicitly allowed for this material volume"
+      },
+      "openscad_output": "Geometries in cache: 85\nGeometry cache size in bytes: 850816\nCGAL Polyhedrons in cache: 0\nCGAL cache size in bytes: 0\nTotal rendering time: 0:00:00.007\n   Top level object is a 3D object:\n   Facets:       1860",
+      "face_retriangulation_audit": null
+    },
+    {
+      "part": "left_cap_reference",
+      "file": "left_cap_reference.stl",
+      "sha256": "1ecfcc7ada87da986fbc6fc530386c35d0ce1ac12131d296f5284363116c468a",
+      "mesh_checks": {
+        "vertices": 8,
+        "triangles": 12,
+        "min_xyz_mm": [
+          -21.536396026611328,
+          -18.657716751098633,
+          0.20000000298023224
+        ],
+        "max_xyz_mm": [
+          -20.687868118286133,
+          -17.809188842773438,
+          3.799999952316284
+        ],
+        "size_mm": [
+          0.8485279083251953,
+          0.8485279083251953,
+          3.599999949336052
+        ],
+        "signed_volume_mm3": 1.2959992819331045,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_oriented_edges": 0,
+        "connected_shells": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "topology_pass": true,
+        "single_shell_topology_pass": true,
+        "shell_policy": "One connected shell required"
+      },
+      "openscad_output": "Geometries in cache: 8\nGeometry cache size in bytes: 6384\nCGAL Polyhedrons in cache: 0\nCGAL cache size in bytes: 0\nTotal rendering time: 0:00:00.000\n   Top level object is a 3D object:\n   Facets:         12",
+      "face_retriangulation_audit": null
+    }
+  ],
+  "geometric_repairs": false,
+  "dimension_preserving_front_face_retriangulation": false,
+  "vertex_positions_moved_or_added": false,
+  "scope": "Six new cap-material volumes exported from current frozen V05.2 source; other source STL types retained from V05.1.",
+  "openscad_version": "OpenSCAD version 2021.01"
+}

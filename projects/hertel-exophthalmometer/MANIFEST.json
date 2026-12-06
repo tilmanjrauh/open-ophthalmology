@@ -1,12 +1,62 @@
 {
-  "design_version": "Hertel V04 / publication version 0.4.0",
-  "created_utc": "2026-11-29T19:21:58.921184+00:00",
-  "scope": "Public source and documentation; two alternative single-plate jobs. Manifest excludes itself.",
+  "design_version": "V05.2 and historical V04",
+  "date": "2026-12-06",
+  "scope": "Covers both versions. The unversioned verifier checks legacy geometry. Run v0.5.2/verify_package.py for V05.2.",
   "files": [
     {
       "path": "BOM.md",
       "size_bytes": 5873,
       "sha256": "78fe360491aae9f33541a92216057ff5d55f176934e66082e7f2dbb26edd7164"
+    },
+    {
+      "path": "BUILD_GUIDE.md",
+      "size_bytes": 8878,
+      "sha256": "aafbaf47774e0ddeb9dd5d663c5969552019422a6c23c09689cb74041e664ac9"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 853,
+      "sha256": "a6adc7b83b11ec0f8302d2ceab910024e8329c305dcf33c2d7ce157737347057"
+    },
+    {
+      "path": "DESIGN_AND_DATUMS.md",
+      "size_bytes": 8849,
+      "sha256": "2c4f452bb6bd804a727d95e7fd40a6350906a2cdfe078da0654e4e7179e14cd2"
+    },
+    {
+      "path": "LICENSE.md",
+      "size_bytes": 2571,
+      "sha256": "2495341426f3bdcf5a0d8a139c41bdb5661120edba743b42778e1bdf352d476d"
+    },
+    {
+      "path": "PRINTING.md",
+      "size_bytes": 8076,
+      "sha256": "18d4ac2ece3217fa5e374ef9356b40b3d10958b77fe759ac309e967ad8b7165b"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "size_bytes": 5744,
+      "sha256": "57f7d452494ee4b8627a8a32b4b44624042e7fc852b61278fdea79e46065e6ae"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 8066,
+      "sha256": "a8aa2e6166fc22c8bd9ccd6b2002575bcc64d03bd1b34560bb7e521c76e4f61e"
+    },
+    {
+      "path": "REPRODUCING.md",
+      "size_bytes": 5635,
+      "sha256": "33e1c445aff2881c52db6728b1e5dcd5dbd6f653c93ecac2b8625442ea9ff885"
+    },
+    {
+      "path": "TESTING_AND_VALIDATION.md",
+      "size_bytes": 11310,
+      "sha256": "5d4f406ab63e5f51d3a8ab76563b4a8bca0e8b152fd9a4f15abe6e6acab2f659"
+    },
+    {
+      "path": "VERSION_HISTORY.md",
+      "size_bytes": 7029,
+      "sha256": "f4b2af0179b46ddc1601e9cb5d8766389fbfe43c300e565f90cc79a0bb2ba650"
     },
     {
       "path": "brief/CHANGES_V04.md",
@@ -17,46 +67,6 @@
       "path": "brief/OPTICS_AND_DATUMS.md",
       "size_bytes": 4057,
       "sha256": "151c72174a71fbc637808afbba3d36a2a166a41338598f23febbc7722032c3e0"
-    },
-    {
-      "path": "BUILD_GUIDE.md",
-      "size_bytes": 8878,
-      "sha256": "aafbaf47774e0ddeb9dd5d663c5969552019422a6c23c09689cb74041e664ac9"
-    },
-    {
-      "path": "CITATION.cff",
-      "size_bytes": 991,
-      "sha256": "7dde8c4c809f06cdacb86890ef57c5b77f7142fb743027f0c035b673a202437e"
-    },
-    {
-      "path": "design/cad/hertel_bench_v04.scad",
-      "size_bytes": 19605,
-      "sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8"
-    },
-    {
-      "path": "design/cad/mesh_qa.json",
-      "size_bytes": 16463,
-      "sha256": "eea11a4a3a037601ccec346dd54128218d2c16208d884e30a54a0637ddc66717"
-    },
-    {
-      "path": "design/cad/printed_threads.scad",
-      "size_bytes": 15295,
-      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
-    },
-    {
-      "path": "design/cad/render_full_assembly.py",
-      "size_bytes": 13584,
-      "sha256": "72eef20b913792a802d6e71d46037259ed208ec8fed9ba322b900ae0dea4823f"
-    },
-    {
-      "path": "design/cad/render_v04_cap_detail.py",
-      "size_bytes": 9346,
-      "sha256": "b4ab93e2bbc246cdbd60108eac676fe90af59d92ab23eac1f18535b0cb6f34cf"
-    },
-    {
-      "path": "design/docs/optics_check.md",
-      "size_bytes": 8607,
-      "sha256": "9c54186fb7b907f72123f9d96aa5039b3b53c4c309c73691b3c972bd5c4d2154"
     },
     {
       "path": "design/Hertel_V03_5_Grip_Comparison.png",
@@ -94,14 +104,49 @@
       "sha256": "1c2daf93261e025fa48033bc587dad371ab361d35da3de132baa3dcbf3913584"
     },
     {
+      "path": "design/README.md",
+      "size_bytes": 1291,
+      "sha256": "957b247b26859a2877340a8373c68c47b053ce73cb6a83730cd153ad884f4ca4"
+    },
+    {
+      "path": "design/cad/hertel_bench_v04.scad",
+      "size_bytes": 19605,
+      "sha256": "aefa4fc7b299b5728d781b11e514062db4cafeb5826daf45632b1cb10e1900c8"
+    },
+    {
+      "path": "design/cad/mesh_qa.json",
+      "size_bytes": 16463,
+      "sha256": "eea11a4a3a037601ccec346dd54128218d2c16208d884e30a54a0637ddc66717"
+    },
+    {
+      "path": "design/cad/printed_threads.scad",
+      "size_bytes": 15295,
+      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+    },
+    {
+      "path": "design/cad/render_full_assembly.py",
+      "size_bytes": 13584,
+      "sha256": "72eef20b913792a802d6e71d46037259ed208ec8fed9ba322b900ae0dea4823f"
+    },
+    {
+      "path": "design/cad/render_v04_cap_detail.py",
+      "size_bytes": 9346,
+      "sha256": "b4ab93e2bbc246cdbd60108eac676fe90af59d92ab23eac1f18535b0cb6f34cf"
+    },
+    {
+      "path": "design/docs/optics_check.md",
+      "size_bytes": 8607,
+      "sha256": "9c54186fb7b907f72123f9d96aa5039b3b53c4c309c73691b3c972bd5c4d2154"
+    },
+    {
       "path": "design/make_scale_assets.py",
       "size_bytes": 5831,
       "sha256": "93665716fa0b633667d7c74d5344db3608015927df05977be16784471da90615"
     },
     {
-      "path": "design/README.md",
-      "size_bytes": 1291,
-      "sha256": "957b247b26859a2877340a8373c68c47b053ce73cb6a83730cd153ad884f4ca4"
+      "path": "design/scales/Skalenblatt_V01.pdf",
+      "size_bytes": 47755,
+      "sha256": "4852a5da17d8d448414b0600f7cf6e7e94343a3acb17d535e5c63f9c6d599e25"
     },
     {
       "path": "design/scales/front_scale_ascending.svg",
@@ -124,9 +169,9 @@
       "sha256": "bd7756552ce3e4b43738f38420f91b45d56a499dc45cd0bbd1226f84dac239b7"
     },
     {
-      "path": "design/scales/Skalenblatt_V01.pdf",
-      "size_bytes": 47755,
-      "sha256": "4852a5da17d8d448414b0600f7cf6e7e94343a3acb17d535e5c63f9c6d599e25"
+      "path": "design/stl/EXPORT_RECORD.json",
+      "size_bytes": 36106,
+      "sha256": "9408fcd526e3702350f2ccf93ccffcd42a4c4eb2b6f11924b385d7d4175353e5"
     },
     {
       "path": "design/stl/clamp_screw.stl",
@@ -137,11 +182,6 @@
       "path": "design/stl/end_stop_screw.stl",
       "size_bytes": 337684,
       "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a"
-    },
-    {
-      "path": "design/stl/EXPORT_RECORD.json",
-      "size_bytes": 36106,
-      "sha256": "9408fcd526e3702350f2ccf93ccffcd42a4c4eb2b6f11924b385d7d4175353e5"
     },
     {
       "path": "design/stl/left_cap.stl",
@@ -204,11 +244,6 @@
       "sha256": "08f84e39c1452d1e857730651ba648e554872c0f46b7172d88bd7738700793f3"
     },
     {
-      "path": "DESIGN_AND_DATUMS.md",
-      "size_bytes": 8849,
-      "sha256": "2c4f452bb6bd804a727d95e7fd40a6350906a2cdfe078da0654e4e7179e14cd2"
-    },
-    {
       "path": "layouts/V04_complete_build.geometry-only.3mf",
       "size_bytes": 1924798,
       "sha256": "9ce6c65e17814a529219b8e41a3d22861eebad156f18b04b31ede9a061e5a218"
@@ -239,11 +274,6 @@
       "sha256": "49887b5ab9667afbacd24e557b0513f99ffde29a14b53c50a51a6e9c64c6fdba"
     },
     {
-      "path": "LICENSE.md",
-      "size_bytes": 2462,
-      "sha256": "2a8d013d97b2f873a83882cb669e5e82c058fdde23b5784af12951d1fa1145de"
-    },
-    {
       "path": "plans/layout_plans.json",
       "size_bytes": 290,
       "sha256": "f661a99518b6795128c0da98d70c6105a18834d4ff6808da17ac908fd61c3440"
@@ -259,59 +289,9 @@
       "sha256": "0369b7bc434b938afcd0d8300bab0a2f671ed91e368ba266bb647b57a62037be"
     },
     {
-      "path": "PRINTING.md",
-      "size_bytes": 8076,
-      "sha256": "18d4ac2ece3217fa5e374ef9356b40b3d10958b77fe759ac309e967ad8b7165b"
-    },
-    {
       "path": "project.json",
-      "size_bytes": 2462,
-      "sha256": "aee4123fc2dfdcc7b55979d274d2e9ac5567b8b953224e587f8ea8bc82c56293"
-    },
-    {
-      "path": "PROVENANCE.md",
-      "size_bytes": 5744,
-      "sha256": "57f7d452494ee4b8627a8a32b4b44624042e7fc852b61278fdea79e46065e6ae"
-    },
-    {
-      "path": "README.md",
-      "size_bytes": 7136,
-      "sha256": "20847c0d63f8d7f759aca8f71659e01f6011ef5c23c0980b04bb741bcfca3518"
-    },
-    {
-      "path": "reports/baseline_v03/CHANGES_V03.md",
-      "size_bytes": 4129,
-      "sha256": "b9459f8fedc0c7e3c795550583310264ccaa6d1c30d4fa8c3c030e73cc42de7b"
-    },
-    {
-      "path": "reports/baseline_v03/MECHANICAL_CHECKS.json",
-      "size_bytes": 5471,
-      "sha256": "6723dabeb210f9b01d529fc0d5b4e0b8e3ac9891ff83fb93eec6e9d96b1a6ea7"
-    },
-    {
-      "path": "reports/baseline_v03/MECHANICAL_REVIEW.md",
-      "size_bytes": 11474,
-      "sha256": "e49e6c0393f2b1035fc60abd8fe36a25851c2387429e7d1ba76bda336175898d"
-    },
-    {
-      "path": "reports/baseline_v03_5/CHANGES_V03_5.md",
-      "size_bytes": 3193,
-      "sha256": "d1336577f6d5544745efed780f7d2af6bcc176b6136930f47b0501f4d5a43576"
-    },
-    {
-      "path": "reports/baseline_v03_5/MECHANICAL_REVIEW.md",
-      "size_bytes": 1855,
-      "sha256": "4336bb77259b4b216df542de0b914b49c621d9e44dc47cb4d63715d85247a176"
-    },
-    {
-      "path": "reports/baseline_v03_5/README.md",
-      "size_bytes": 590,
-      "sha256": "3e5bcddb18e434eba47ccf049ce5ddb69f28cfb280031cc99990cda563c5b171"
-    },
-    {
-      "path": "reports/baseline_v03_5/RELEASE_STATUS.json",
-      "size_bytes": 5673,
-      "sha256": "d8da4231fe5779f8169ebd7c898aa5f0bfd7323b1e24c8788146c742c4d2b3f7"
+      "size_bytes": 2328,
+      "sha256": "9d047df16b87bf749c00138bddf83df035189782325e24e33ab7e3c001b63ca5"
     },
     {
       "path": "reports/COMPLETE_LAYOUT_QA.json",
@@ -347,11 +327,6 @@
       "path": "reports/MECHANICAL_REVIEW.md",
       "size_bytes": 1615,
       "sha256": "2339406c475479e34ce86efdbcfdb8b9e5e607952b4a8ad050bf4f105df71729"
-    },
-    {
-      "path": "reports/mirror_cap_checks.scad",
-      "size_bytes": 2724,
-      "sha256": "8c74987ab020bb68d037a070bd165c8d07b72bb7f08896a070cc3f8f6edfa8b4"
     },
     {
       "path": "reports/MIRROR_CAP_REVIEW.md",
@@ -392,6 +367,56 @@
       "path": "reports/SCALE_SOURCE_CHECK.json",
       "size_bytes": 1142,
       "sha256": "d40952a7475acb5078f86465b320c7b4cf39322646de7b1724bde38c4ee69aba"
+    },
+    {
+      "path": "reports/baseline_v03/CHANGES_V03.md",
+      "size_bytes": 4129,
+      "sha256": "b9459f8fedc0c7e3c795550583310264ccaa6d1c30d4fa8c3c030e73cc42de7b"
+    },
+    {
+      "path": "reports/baseline_v03/MECHANICAL_CHECKS.json",
+      "size_bytes": 5471,
+      "sha256": "6723dabeb210f9b01d529fc0d5b4e0b8e3ac9891ff83fb93eec6e9d96b1a6ea7"
+    },
+    {
+      "path": "reports/baseline_v03/MECHANICAL_REVIEW.md",
+      "size_bytes": 11474,
+      "sha256": "e49e6c0393f2b1035fc60abd8fe36a25851c2387429e7d1ba76bda336175898d"
+    },
+    {
+      "path": "reports/baseline_v03_5/CHANGES_V03_5.md",
+      "size_bytes": 3193,
+      "sha256": "d1336577f6d5544745efed780f7d2af6bcc176b6136930f47b0501f4d5a43576"
+    },
+    {
+      "path": "reports/baseline_v03_5/MECHANICAL_REVIEW.md",
+      "size_bytes": 1855,
+      "sha256": "4336bb77259b4b216df542de0b914b49c621d9e44dc47cb4d63715d85247a176"
+    },
+    {
+      "path": "reports/baseline_v03_5/README.md",
+      "size_bytes": 590,
+      "sha256": "3e5bcddb18e434eba47ccf049ce5ddb69f28cfb280031cc99990cda563c5b171"
+    },
+    {
+      "path": "reports/baseline_v03_5/RELEASE_STATUS.json",
+      "size_bytes": 5673,
+      "sha256": "d8da4231fe5779f8169ebd7c898aa5f0bfd7323b1e24c8788146c742c4d2b3f7"
+    },
+    {
+      "path": "reports/mirror_cap_checks.scad",
+      "size_bytes": 2724,
+      "sha256": "8c74987ab020bb68d037a070bd165c8d07b72bb7f08896a070cc3f8f6edfa8b4"
+    },
+    {
+      "path": "reports/thread_tests/README.md",
+      "size_bytes": 2477,
+      "sha256": "42fede1d83857aafd80676b85df27f8c479056010439e220ec7be3a420acf850"
+    },
+    {
+      "path": "reports/thread_tests/THREAD_TEST_REPORT.md",
+      "size_bytes": 8511,
+      "sha256": "0611c42d1ced66fd52f7587a49c6785bae0feaf5e6987051cdde27549bb1e568"
     },
     {
       "path": "reports/thread_tests/cases.json",
@@ -504,24 +529,14 @@
       "sha256": "140a0405838a85690e5924c31c3896c9cbb13fc2040ba45f068d826bb06d1a47"
     },
     {
-      "path": "reports/thread_tests/README.md",
-      "size_bytes": 2477,
-      "sha256": "42fede1d83857aafd80676b85df27f8c479056010439e220ec7be3a420acf850"
-    },
-    {
       "path": "reports/thread_tests/run_probes.py",
       "size_bytes": 2472,
       "sha256": "24ce13d12a52e8223b735dbafcde22162be1ef8fb719f7b2656ea88db3baed4e"
     },
     {
-      "path": "reports/thread_tests/THREAD_TEST_REPORT.md",
-      "size_bytes": 8511,
-      "sha256": "0611c42d1ced66fd52f7587a49c6785bae0feaf5e6987051cdde27549bb1e568"
-    },
-    {
-      "path": "REPRODUCING.md",
-      "size_bytes": 5635,
-      "sha256": "33e1c445aff2881c52db6728b1e5dcd5dbd6f653c93ecac2b8625442ea9ff885"
+      "path": "scripts/README.md",
+      "size_bytes": 8309,
+      "sha256": "28c3a295d4c15bfec081853639b58ad9c95a1ce929ff6cd6b7767794e57f6919"
     },
     {
       "path": "scripts/build_layouts.py",
@@ -534,11 +549,6 @@
       "sha256": "5fd5638fe6c05e07570a0741035873df2a68b25c4bc55d4cd6dcdc20b771ddee"
     },
     {
-      "path": "scripts/README.md",
-      "size_bytes": 8309,
-      "sha256": "28c3a295d4c15bfec081853639b58ad9c95a1ce929ff6cd6b7767794e57f6919"
-    },
-    {
       "path": "scripts/reexport_stls.py",
       "size_bytes": 7339,
       "sha256": "a760f725898aec254554131498d298eb9c92920fcddbb167dd50b377e7f5023b"
@@ -549,19 +559,304 @@
       "sha256": "aa5cf7f6220465a054c9881c6dd8a91877d5c5055913f808d514a6b2aa465b70"
     },
     {
-      "path": "TESTING_AND_VALIDATION.md",
-      "size_bytes": 10692,
-      "sha256": "e3c32a206e97cd8ed16dcd42e1d098401482742adcebe30444b95b506f912f53"
-    },
-    {
       "path": "testing_status.json",
-      "size_bytes": 7507,
-      "sha256": "dcb86ee7362af5e48a37e826aeb3fabc567104eb6a41b615f2d00d160dce4b82"
+      "size_bytes": 7891,
+      "sha256": "891e611d584c547ba598aad5fd380ffbc92f2c8530fa495ba58e65affefd54e0"
     },
     {
-      "path": "VERSION_HISTORY.md",
-      "size_bytes": 6670,
-      "sha256": "74929419e3101857e70aa92911cbab6e7b446752dc73e62e2087cf847bbc8a55"
+      "path": "v0.5.2/BUILD.md",
+      "size_bytes": 7158,
+      "sha256": "ab98b73580c9f24e07b4fba950881de19e419f070e11d1e704b56e60e3192141"
+    },
+    {
+      "path": "v0.5.2/CARRIED_FORWARD_PARTS.json",
+      "size_bytes": 3441,
+      "sha256": "d2fd2c60fe5e08b38c8a4aea8fcd6f06dbd7e67721c4392fe2866730cfe845a8"
+    },
+    {
+      "path": "v0.5.2/CITATION.cff",
+      "size_bytes": 853,
+      "sha256": "a6adc7b83b11ec0f8302d2ceab910024e8329c305dcf33c2d7ce157737347057"
+    },
+    {
+      "path": "v0.5.2/EXPORT_RECORD.json",
+      "size_bytes": 8924,
+      "sha256": "9fd956e8012cd360f0d494351c7aff76b61bdb0bcaea969fa30161d7bf61aeae"
+    },
+    {
+      "path": "v0.5.2/LICENSE.md",
+      "size_bytes": 1059,
+      "sha256": "117dcf79a01ff5cc02e1aec2d4a57c1cfd7f0acb26182a64e9fad22491ff308f"
+    },
+    {
+      "path": "v0.5.2/OPTICAL_SCALE_ARTWORK_QA.json",
+      "size_bytes": 1646,
+      "sha256": "18d0aae8eed53b13f2b0f2f112cd033f776bf0874a1f55871c5e30f9b7fe083d"
+    },
+    {
+      "path": "v0.5.2/README.md",
+      "size_bytes": 3539,
+      "sha256": "70f2041e8a8ed2680bc21d0f2614674345f23d71aa57ca01e51cbb1b09335575"
+    },
+    {
+      "path": "v0.5.2/SHA256SUMS.txt",
+      "size_bytes": 5007,
+      "sha256": "4871117baee8879267ad7911bbfd782803772da7932ef1f6f9bbda9dafb1b02f"
+    },
+    {
+      "path": "v0.5.2/Skalenblatt_V05_1.pdf",
+      "size_bytes": 47769,
+      "sha256": "b660ec342e084fe7bd71e5b2b1b4943593077c8eac52c5601e248b0033d4285b"
+    },
+    {
+      "path": "v0.5.2/U1_complete_marked.3mf",
+      "size_bytes": 2100955,
+      "sha256": "18b7d61d064b6771cb2d43855bd7dcf19afe9f49a344c5f9fce575c8933a67ce"
+    },
+    {
+      "path": "v0.5.2/V05_2_caps_only.multimaterial.3mf",
+      "size_bytes": 165599,
+      "sha256": "a0ab7eacc8e0853e07a08575e4f5ab17f5dca5f00cb2880dcce9734970fcfd7b"
+    },
+    {
+      "path": "v0.5.2/V05_2_complete_build.multimaterial.3mf",
+      "size_bytes": 1525433,
+      "sha256": "014f2c2e6f437e778239cf7eb38bfcae493ef9e5986f231b09060861f953fd46"
+    },
+    {
+      "path": "v0.5.2/V05_2_upgrade.multimaterial.3mf",
+      "size_bytes": 828769,
+      "sha256": "bbd51ad7f2606a23b0f91e2524f113d00bccb79553b1f6f9f8a6288fb89405c4"
+    },
+    {
+      "path": "v0.5.2/build_multimaterial_3mf.py",
+      "size_bytes": 24362,
+      "sha256": "52b1d2ae53b03575531ffa8d9b93366c971f6445b84d83de0309f42d6746d31d"
+    },
+    {
+      "path": "v0.5.2/build_plates.py",
+      "size_bytes": 10151,
+      "sha256": "a52050e5f526f8d6c6f64f87172e54e53fba8ce4805d2c6b4be234988df20668"
+    },
+    {
+      "path": "v0.5.2/cap_scale.scad",
+      "size_bytes": 7752,
+      "sha256": "2a9ce72d1fd8e809806089c916eb56efa41a46e32eb11350dfd7c81a03de18a3"
+    },
+    {
+      "path": "v0.5.2/caps_only.json",
+      "size_bytes": 4426,
+      "sha256": "a1e0597c532cd49950bd6f4c270e41a85aea4a38148a6e49379766e55fe86d55"
+    },
+    {
+      "path": "v0.5.2/check_cap_scale.py",
+      "size_bytes": 14252,
+      "sha256": "9b680d20eeb90214adfa205eac41e22b164696de2b751d8531c5895012275b1c"
+    },
+    {
+      "path": "v0.5.2/check_corrected_geometry.py",
+      "size_bytes": 8836,
+      "sha256": "ef94ce6a975f88674ecb6a4d79d35078fd210b84052522aa320123433bab1fbd"
+    },
+    {
+      "path": "v0.5.2/check_optics.py",
+      "size_bytes": 5200,
+      "sha256": "08f84e39c1452d1e857730651ba648e554872c0f46b7172d88bd7738700793f3"
+    },
+    {
+      "path": "v0.5.2/check_scale.py",
+      "size_bytes": 11507,
+      "sha256": "921f06d336da5bc21b604c19b16a214d00b0da29109a70c7d5103f6919f00fe2"
+    },
+    {
+      "path": "v0.5.2/clamp_screw.stl",
+      "size_bytes": 1801384,
+      "sha256": "6ebb808cfabe5308876d5315a5c6e44afdd3ac13e07659368a9324f13b97e2a7"
+    },
+    {
+      "path": "v0.5.2/complete.json",
+      "size_bytes": 6853,
+      "sha256": "f38f0e23c62dd19b8a9a00e9b4380427c56f9c225f7f12fc6a40f99bbabb0bb5"
+    },
+    {
+      "path": "v0.5.2/end_stop_screw.stl",
+      "size_bytes": 337684,
+      "sha256": "3c476dc1124c6cd2cb68534313027b7c3eb41a770b21df15406f9781e5bcf72a"
+    },
+    {
+      "path": "v0.5.2/export_parts.py",
+      "size_bytes": 5416,
+      "sha256": "931b4d489d650502e45657eb7aa3092a9be63870d350691ed54e9fe2e6967f5b"
+    },
+    {
+      "path": "v0.5.2/front_scale_ascending.svg",
+      "size_bytes": 4145,
+      "sha256": "e56b269bbe2ba73417ad45a25d1d11260ab529c44793beff7efd814513a918b0"
+    },
+    {
+      "path": "v0.5.2/front_scale_descending.svg",
+      "size_bytes": 4145,
+      "sha256": "c6e57bba1b659e86859bc9bfde08c8e40226f00055a90e74a92c86bfb2b69250"
+    },
+    {
+      "path": "v0.5.2/hertel-v052-assembly.webp",
+      "size_bytes": 2371770,
+      "sha256": "c214009e5103f607f26373c37029be8f3ce9a0763413f3d0af40b49f6c123479"
+    },
+    {
+      "path": "v0.5.2/hertel-v052-base.webp",
+      "size_bytes": 1254618,
+      "sha256": "dc02b9ee9956973c4fff55726d87f0bb640f73f5925afdfe807bf549a9cf6c92"
+    },
+    {
+      "path": "v0.5.2/hertel-v052-fixed.webp",
+      "size_bytes": 1057528,
+      "sha256": "496abd89e10962157d26ae4da2331e04df825d05ae49bd930339a223636cafb9"
+    },
+    {
+      "path": "v0.5.2/hertel-v052-slider.webp",
+      "size_bytes": 1149654,
+      "sha256": "22667c6a198ec2b38ce12bc7e1fea7b0f0b2d395014b81e448ef8a6dd256090f"
+    },
+    {
+      "path": "v0.5.2/hertel_bench_v05_2.scad",
+      "size_bytes": 24020,
+      "sha256": "ff5a571cfba66ed1bcd08d63ecea9f432f0187b139cd9dee95477eb485d56bc1"
+    },
+    {
+      "path": "v0.5.2/inventory.json",
+      "size_bytes": 7727,
+      "sha256": "cb4175099534173490edbbeb682c517e5fe442c37deffdb458a30d0bac4b3b71"
+    },
+    {
+      "path": "v0.5.2/left_cap.stl",
+      "size_bytes": 49484,
+      "sha256": "d817a41e453641d00cb8ba15dd2548f445817b14e8fccdf743bd5d21d75fefb1"
+    },
+    {
+      "path": "v0.5.2/left_cap_body.stl",
+      "size_bytes": 228584,
+      "sha256": "b3d00d87d60b57bffd7ce0282a2333c1186cce99f43dc1ece7f5575457281413"
+    },
+    {
+      "path": "v0.5.2/left_cap_markings.stl",
+      "size_bytes": 93084,
+      "sha256": "eabdca9d5a933233726538161df88e3d92f24b685a75cf3ac619022dd39fecdf"
+    },
+    {
+      "path": "v0.5.2/left_cap_reference.stl",
+      "size_bytes": 684,
+      "sha256": "1ecfcc7ada87da986fbc6fc530386c35d0ce1ac12131d296f5284363116c468a"
+    },
+    {
+      "path": "v0.5.2/left_cap_snap.stl",
+      "size_bytes": 67484,
+      "sha256": "20c032a5281059173e29d2f5b5a93153316bf734f053ade8729b87693e1a6608"
+    },
+    {
+      "path": "v0.5.2/left_head.stl",
+      "size_bytes": 993884,
+      "sha256": "3a3b596a86e8136da0bbfeab913de9947e22d26d6cc320ea9d5f73fa06916338"
+    },
+    {
+      "path": "v0.5.2/left_head_snap.stl",
+      "size_bytes": 619084,
+      "sha256": "79821cd291b20781f98f66fb2f050e27454706fc2b56fa9753e84c642a736be3"
+    },
+    {
+      "path": "v0.5.2/make_scale_assets.py",
+      "size_bytes": 5948,
+      "sha256": "338d4d33a4bfecdf174f24a52b3e470e05da07f12a8dfdef24c8d9f5fd37520d"
+    },
+    {
+      "path": "v0.5.2/mirror_cap_screw.stl",
+      "size_bytes": 456184,
+      "sha256": "8fe0170401fc6156fce14bb1b86ae2789e15ec7ea378f33a32d46e251ae61ff6"
+    },
+    {
+      "path": "v0.5.2/mirror_scale_ascending.svg",
+      "size_bytes": 4138,
+      "sha256": "3f2df42ff1ce278edc829d45b52dc44d1c99104146da13d08ff5e25d11292460"
+    },
+    {
+      "path": "v0.5.2/mirror_scale_descending.svg",
+      "size_bytes": 4147,
+      "sha256": "d73bebabb7bc8a6d47d967dc9558aec9c72c344ce3fa875b4e8581cd5d3d3cdf"
+    },
+    {
+      "path": "v0.5.2/printed_threads.scad",
+      "size_bytes": 15295,
+      "sha256": "b1e65407cb5afcf753b13000f93ab8634b815083af650019360dbe3ce907a058"
+    },
+    {
+      "path": "v0.5.2/rail_body.stl",
+      "size_bytes": 614084,
+      "sha256": "5796fb6b8561ca76d03a609061ecc5eeda9f6def1de0ee82a6491089b3383508"
+    },
+    {
+      "path": "v0.5.2/rail_markings.stl",
+      "size_bytes": 307484,
+      "sha256": "0210d7c5246f305cba815ebb302081b76e934d3e1f033512644a413d0bbf46f4"
+    },
+    {
+      "path": "v0.5.2/rail_scale.scad",
+      "size_bytes": 7958,
+      "sha256": "da62fb9ee3f8acb10293453b9992f7ee72881b494a6e6199cb191f3ce3a07085"
+    },
+    {
+      "path": "v0.5.2/retriangulate_scale_face.py",
+      "size_bytes": 6944,
+      "sha256": "7811d281cb1f3f814b7918ba653d852070007f5f30aa18f31173a4f51f5274e6"
+    },
+    {
+      "path": "v0.5.2/right_cap.stl",
+      "size_bytes": 49484,
+      "sha256": "b56365078a83be3f394bf7876eda6bc1f55c32edc96bf2b13a30441ec251790e"
+    },
+    {
+      "path": "v0.5.2/right_cap_body.stl",
+      "size_bytes": 226484,
+      "sha256": "c3cca3b0f06d4183baf7b895db7db29da7339bbf97600c3b44fb6185a2448922"
+    },
+    {
+      "path": "v0.5.2/right_cap_markings.stl",
+      "size_bytes": 93084,
+      "sha256": "8238643a210e5b63d94f8e0ede4e384fe0600451dab83c51c841729c4a3f20d1"
+    },
+    {
+      "path": "v0.5.2/right_cap_reference.stl",
+      "size_bytes": 684,
+      "sha256": "eb1aaef3f1ad76dc568b362363f847f13d03cb378f5652a7dc3fb221c1d3139d"
+    },
+    {
+      "path": "v0.5.2/right_cap_snap.stl",
+      "size_bytes": 67484,
+      "sha256": "599df44cbf3a2ec8e8fa206d1e6d3ccf496dc870e802c00d1f7a6821d6dfafa9"
+    },
+    {
+      "path": "v0.5.2/right_head.stl",
+      "size_bytes": 960284,
+      "sha256": "03dc37228634bc230c6a7c27fe22508396940d030a08a59e3a4c83993483dfc5"
+    },
+    {
+      "path": "v0.5.2/right_head_snap.stl",
+      "size_bytes": 585484,
+      "sha256": "41dd0a50cea935244cf1ab19f2a3f7b80faa3413f10a746b634c396753ff6c82"
+    },
+    {
+      "path": "v0.5.2/thread_fit_block.stl",
+      "size_bytes": 1601084,
+      "sha256": "b99d4c9681edfc479dbed88ab9615a91744612c9674d773a0ab334a2f9742a08"
+    },
+    {
+      "path": "v0.5.2/upgrade.json",
+      "size_bytes": 5334,
+      "sha256": "5ae006066e90d0cbc36ab317eba16114d656e867a0048ee80274e2632e93aca5"
+    },
+    {
+      "path": "v0.5.2/verify_package.py",
+      "size_bytes": 5339,
+      "sha256": "37a1e3f9dca8e3e0bfb4f90b49e3cecff2165ce9be023372e319685a72ec9ee8"
     }
   ]
 }

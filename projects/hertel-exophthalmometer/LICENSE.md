@@ -1,5 +1,7 @@
 # Hertel project licence scope
 
+[V05.2 file-level scope](v0.5.2/LICENSE.md) covers the new source and photographs. The V04 mapping follows.
+
 Copyright 2026 Tilman Julian Rauh, Open Ophthalmology, to the extent copyright subsists in the original material.
 
 This project follows the repository’s existing two-licence policy. It introduces no new standalone software licence. The repository’s `REUSE.toml` supplies file-level notices without changing the frozen CAD, mesh or artwork bytes.

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "project": "Hertel-principle exophthalmometer prototype",
-  "current_design_version": "V04",
-  "documentation_status_updated_on": "2026-11-29",
+  "current_design_version": "V05.2",
+  "documentation_status_updated_on": "2026-12-06",
   "date_scope": "Date of the publication-status clarification, not the dates of all physical prints or tests.",
-  "publication_status": "Physically prototyped and tested through iterative development from V2 to V4; clinical validation pending.",
+  "publication_status": "The V05.2 bench prototype has two graduated mirror caps and an examiner-facing rail scale. Photographs document the printed frame. Optical accuracy and clinical performance remain unverified.",
   "physical_prototyping": {
     "confirmed": true,
     "version_scope": "V2–V4 development sequence",
@@ -132,7 +132,7 @@
       "Do not invent per-feature V04 measurements or exact dates of physical builds."
     ]
   },
-  "recommended_short_description": "Physically prototyped and tested through iterative development from V2 to V4. Digital geometry and assembly checks are documented. Clinical validation is pending; no quantified measurement-accuracy specification is claimed.",
+  "recommended_short_description": "The V05.2 bench prototype has two graduated mirror caps and an examiner-facing rail scale. Photographs document the printed frame. Optical accuracy and clinical performance remain unverified.",
   "digital_geometry_identity": {
     "scope": "Identity of the preserved V04 digital release; no exact source hash was supplied with the retrospective physical-testing statement.",
     "files": [
@@ -149,5 +149,16 @@
         "sha256": "8a460a20c985c3606a249d20478053e517335d27fc762054375d2c561c045a1e"
       }
     ]
+  },
+  "v05_2": {
+    "photographs": [
+      "v0.5.2/hertel-v052-assembly.webp",
+      "v0.5.2/hertel-v052-fixed.webp",
+      "v0.5.2/hertel-v052-slider.webp",
+      "v0.5.2/hertel-v052-base.webp"
+    ],
+    "mirror_and_film_assembly_verified": false,
+    "calibration_reported": false,
+    "clinical_validation_reported": false
   }
 }

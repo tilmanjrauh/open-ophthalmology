@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "version": "V05.1",
+  "pdf_pages": 1,
+  "page_mm": [
+    210,
+    297
+  ],
+  "control_line_mm": 100,
+  "control_square_mm": [
+    10,
+    10
+  ],
+  "scale_files": [
+    {
+      "file": "mirror_scale_ascending.svg",
+      "tick_count": 31,
+      "zero_position_mm": 0.8169481,
+      "30_position_mm": 43.243355,
+      "maximum_coordinate_error_mm": 4.57931648156773e-08,
+      "sha256": "3f2df42ff1ce278edc829d45b52dc44d1c99104146da13d08ff5e25d11292460"
+    },
+    {
+      "file": "mirror_scale_descending.svg",
+      "tick_count": 31,
+      "zero_position_mm": 49.1830519,
+      "30_position_mm": 6.756645,
+      "maximum_coordinate_error_mm": 4.57931648156773e-08,
+      "sha256": "d73bebabb7bc8a6d47d967dc9558aec9c72c344ce3fa875b4e8581cd5d3d3cdf"
+    },
+    {
+      "file": "front_scale_ascending.svg",
+      "tick_count": 31,
+      "zero_position_mm": 6.0,
+      "30_position_mm": 36.0,
+      "maximum_coordinate_error_mm": 0.0,
+      "sha256": "e56b269bbe2ba73417ad45a25d1d11260ab529c44793beff7efd814513a918b0"
+    },
+    {
+      "file": "front_scale_descending.svg",
+      "tick_count": 31,
+      "zero_position_mm": 36.0,
+      "30_position_mm": 6.0,
+      "maximum_coordinate_error_mm": 0.0,
+      "sha256": "c6e57bba1b659e86859bc9bfde08c8e40226f00055a90e74a92c86bfb2b69250"
+    }
+  ],
+  "pdf_sha256": "b660ec342e084fe7bd71e5b2b1b4943593077c8eac52c5601e248b0033d4285b",
+  "visual_check": "Rendered full A4 page reviewed; ascending and descending near-edge zero labels visible without clipping.",
+  "limitations": "Checks electronic artwork only; actual-size output must be independently measured after printing."
+}

@@ -12,7 +12,7 @@ The collection includes trial-frame accessories and a Hertel-style exophthalmome
 | --- | --- |
 | [Trial-frame accessory collection](projects/trial-frame-accessories/) | 20 inserts, including slits, grids and field masks, plus three sizes of carrier for loose round lenses. [Illustrated file guide](https://github.com/tilmanjrauh/open-ophthalmology/releases/download/trial-frame-accessories-v0.1.0/occluder-file-guide.pdf) |
 | [Single pinhole insert](projects/pinhole-occluder/) | A 1.25 mm aperture insert with a parametric design and a ten-part print layout. |
-| [Hertel-style exophthalmometer V04](projects/hertel-exophthalmometer/) | A printable mirror-based prototype with screw-retained mirror caps, editable CAD and assembly instructions. V2–V4 underwent physical prototype testing; clinical validation is pending. |
+| [Hertel-style exophthalmometer V05.2](projects/hertel-exophthalmometer/v0.5.2/) | Two printed housings on a graduated rail, with marked mirror caps. [Download the prototype](https://github.com/tilmanjrauh/open-ophthalmology/releases/tag/hertel-v0.5.2) or [view the printed frame](projects/hertel-exophthalmometer/v0.5.2/#photographs). Calibration and clinical validation are pending. |
 
 [Browse all releases](https://github.com/tilmanjrauh/open-ophthalmology/releases) · [Explore the roadmap](ROADMAP.md)
 
